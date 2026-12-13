@@ -123,3 +123,7 @@ summary{cursor:pointer;font-weight:700}
 .aula-corpo summary{cursor:pointer;font-weight:700;color:var(--verde-escuro)}
 .modulo-titulo{margin-top:1.8em}
 .em-breve{opacity:.65}
+
+.comentarios{margin-top:2.5rem}
+.comentarios-ep{margin-top:1rem}
+.comentarios-ep summary{cursor:pointer;font-weight:600;padding:.4rem 0}

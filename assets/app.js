@@ -185,6 +185,34 @@ function paginaSimulacao(id){
   render();
 }
 
+
+/* ---------- comentários (giscus) ---------- */
+function blocoComentarios(termo){
+  return '<section class="comentarios"><h2>💬 Comentários</h2><div class="giscus" data-termo="'+esc(termo)+'"></div></section>';
+}
+function montarComentarios(){
+  document.querySelectorAll('.giscus[data-termo]').forEach(function(el){
+    if(el.dataset.montado)return; el.dataset.montado='1';
+    var sc=document.createElement('script');
+    sc.src='https://giscus.app/client.js';
+    sc.setAttribute('data-repo','zambria/espaco-sst');
+    sc.setAttribute('data-repo-id','R_kgDOWRu1fw');
+    sc.setAttribute('data-category','Comentários');
+    sc.setAttribute('data-category-id','DIC_kwDOWRu1f84DNXQK');
+    sc.setAttribute('data-mapping','specific');
+    sc.setAttribute('data-term',el.dataset.termo);
+    sc.setAttribute('data-strict','1');
+    sc.setAttribute('data-reactions-enabled','1');
+    sc.setAttribute('data-emit-metadata','0');
+    sc.setAttribute('data-input-position','bottom');
+    sc.setAttribute('data-theme','preferred_color_scheme');
+    sc.setAttribute('data-lang','pt');
+    sc.setAttribute('crossorigin','anonymous');
+    sc.async=true;
+    el.appendChild(sc);
+  });
+}
+
 function paginaPodcast(){
   titulo("Podcast Segurança em Cinco Minutos");
   var eps=window.PODCAST.episodios||[];
@@ -195,7 +223,7 @@ function paginaPodcast(){
     '<p class="meta">'+esc(ep.duracao)+' · publicado em '+dataBR(ep.data)+(temResumo?' · <a href="#/nr/'+ep.nr+'">Resumo da NR-'+ep.nr+'</a>':' · episódio histórico: norma revogada, sem resumo vigente')+'</p>'+
     '<audio controls preload="metadata" src="'+esc(ep.arquivo)+'"></audio>'+
     '<h3>Neste episódio</h3><ul class="pontos">'+ep.topicos.map(function(t){return "<li>"+esc(t)+"</li>";}).join("")+'</ul>'+
-    '<h3>Perguntas de revisão</h3><ol class="pontos">'+ep.perguntas.map(function(t){return "<li>"+esc(t)+"</li>";}).join("")+'</ol></article>';
+    '<h3>Perguntas de revisão</h3><ol class="pontos">'+ep.perguntas.map(function(t){return "<li>"+esc(t)+"</li>";}).join("")+'</ol><details class="comentarios-ep"><summary>💬 Comentários deste episódio</summary><div class="giscus" data-termo="podcast-nr-'+ep.nr+'"></div></details></article>';
   }).join("")+
   ((window.NRS||[]).some(function(nr){return !episodioDaNR(nr.n);})?'<h2>Próximos episódios</h2><p class="contagem">Um episódio para cada NR vigente. Os próximos estão em produção:</p>':'<h2>Série completa</h2><p class="contagem">Os 38 episódios estão no ar: as 36 NRs vigentes e as 2 revogadas (NR-2 e NR-27), com o motivo de cada revogação.</p>')+
   '<div class="nr-grade">'+(window.NRS||[]).filter(function(nr){return !episodioDaNR(nr.n);}).map(function(nr){
@@ -307,6 +335,10 @@ function paginaPosts(){
   (window.POSTS||[]).map(cartaoPost).join("");
 }
 
+document.addEventListener('toggle',function(e){
+  if(e.target.classList&&e.target.classList.contains('comentarios-ep')&&e.target.open)montarComentarios();
+},true);
+
 function paginaPost(slug){
   var post=(window.POSTS||[]).filter(function(p){return p.slug===slug;})[0];
   if(!post){paginaNaoEncontrada();return;}
@@ -316,7 +348,9 @@ function paginaPost(slug){
   '<h1>'+esc(post.titulo)+'</h1>'+
   (post.imagem?'<img class="post-img" src="'+esc(post.imagem)+'" alt="Imagem ilustrativa do post: '+esc(post.titulo)+'">':"")+
   post.corpo.map(function(par){return "<p>"+esc(par)+"</p>";}).join("")+
-  '<p class="tags">'+esc((post.tags||[]).map(function(t){return "#"+t.replace(/\s+/g,"");}).join(" "))+'</p></article>';
+  '<p class="tags">'+esc((post.tags||[]).map(function(t){return "#"+t.replace(/\s+/g,"");}).join(" "))+'</p></article>'+
+  blocoComentarios('post-'+post.slug);
+  montarComentarios();
 }
 
 function paginaSobre(){

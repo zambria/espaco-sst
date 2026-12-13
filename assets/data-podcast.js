@@ -1,10 +1,10 @@
-// Podcast "Segurança em Cinco Minutos" — um episódio por NR (série completa: 36 episódios).
+// Podcast "Segurança em Cinco Minutos" — um episódio por NR (série completa: 38 episódios, incluindo as revogadas NR-2 e NR-27).
 // Para adicionar um episódio novo: copie o mp3 para a pasta audio/ e
 // acrescente um objeto nesta lista. As NRs sem episódio aparecem
 // automaticamente como "em breve" na página do podcast.
 window.PODCAST = {
   serie: "Segurança em Cinco Minutos",
-  descricao: "Um episódio curto para cada Norma Regulamentadora, direto ao ponto, do jeito que cai em prova e em entrevista. Com Sombra e Marina.",
+  descricao: "Um episódio curto para cada Norma Regulamentadora — as 36 vigentes e as 2 revogadas, com o motivo da revogação — direto ao ponto, do jeito que cai em prova e em entrevista. Com Sombra e Marina.",
   episodios: [
     {
       nr: 1,
@@ -25,6 +25,27 @@ window.PODCAST = {
         "Qual é a diferença entre GRO e PGR?",
         "Quais são as duas peças principais do PGR, e para que serve cada uma?",
         "Em que situação o trabalhador pode exercer o direito de recusa, e ele pode ser punido por isso?"
+      ]
+    },
+    {
+      nr: 2,
+      revogada: true,
+      titulo: "NR-2 (revogada): a inspeção prévia que acabou",
+      arquivo: "audio/nr02-seguranca-em-cinco-minutos.mp3",
+      duracao: "6min06s",
+      data: "2026-12-13",
+      topicos: [
+        "O que era a Inspeção Prévia: aprovação das instalações antes de abrir",
+        "Certificado de Aprovação de Instalações (CAI) e declaração de instalações",
+        "Por que caiu: norma parada desde 1983 e sem estrutura para inspecionar todo estabelecimento novo",
+        "Revogação pela Portaria SEPRT nº 915/2019, na revisão e desburocratização das NRs",
+        "O que vale hoje: GRO/PGR da NR-1 desde o primeiro dia, levantamento preliminar de perigos",
+        "Pegadinha: CAI não é obrigação atual; são 36 NRs vigentes de 38 numeradas"
+      ],
+      perguntas: [
+        "O que a NR-2 exigia, e qual documento era emitido depois da inspeção?",
+        "Qual portaria revogou a NR-2, em que ano, e em que contexto?",
+        "Hoje, o que substitui a inspeção prévia quando um estabelecimento novo vai começar a funcionar?"
       ]
     },
     {
@@ -528,6 +549,27 @@ window.PODCAST = {
         "onde está a tabela de cores que a NR-26 manda seguir, e o que significam vermelho, laranja, amarelo, verde e azul?",
         "quais elementos o rótulo preventivo do produto perigoso deve conter, e quem elabora a ficha de dados de segurança?",
         "sobre o que o trabalhador deve ser treinado, e a norma fixa a carga horária desse treinamento?"
+      ]
+    },
+    {
+      nr: 27,
+      revogada: true,
+      titulo: "NR-27 (revogada): o registro do técnico continua",
+      arquivo: "audio/nr27-seguranca-em-cinco-minutos.mp3",
+      duracao: "6min47s",
+      data: "2026-12-13",
+      topicos: [
+        "O que era a NR-27: registro profissional prévio do técnico de segurança no Ministério do Trabalho",
+        "Por que caiu: procedimento administrativo não é regra de prevenção para as empresas",
+        "Revogação pela Portaria MTE nº 262/2008, que manteve a obrigação e mudou o balcão do registro",
+        "Base atual: Lei nº 7.410/1985 e Portaria MTP nº 671/2021",
+        "Hoje o registro é pelo SIRPWEB, gratuito, com cartão digital após o deferimento",
+        "Pegadinhas: não existe conselho profissional de técnicos; diploma sem registro não habilita"
+      ],
+      perguntas: [
+        "O que a NR-27 regulamentava, e por que ela era diferente das outras normas?",
+        "Qual portaria revogou a NR-27, em que ano, e o que ela fez com o registro?",
+        "Hoje, onde e como o técnico de segurança faz o registro profissional?"
       ]
     },
     {

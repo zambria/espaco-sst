@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zambria.github.io/espaco-sst/sitemap.xml

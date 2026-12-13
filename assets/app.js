@@ -20,6 +20,7 @@ function paginaInicio(){
   '<p class="lead">SST na prática: as Normas Regulamentadoras resumidas sem juridiquês, siglas explicadas, quiz, simulações de atuação dentro da empresa, um podcast de cinco minutos por NR e posts diários. Feito por quem estuda a área, para quem quer entrar nela preparado.</p>'+
   '<p><a class="botao" href="#/nrs">Estudar as NRs</a> <a class="botao secundario" href="#/podcast">Ouvir o podcast</a></p></section>'+
   '<div class="grade">'+
+    cartaoLink("#/aulao","🎓 Aulão SST","Aulas completas das matérias de SST — fundamentos, higiene ocupacional, ergonomia, acidentes, riscos críticos — com exemplos práticos e perguntas de revisão.")+
     cartaoLink("#/nrs","📋 NRs resumidas","As 36 Normas Regulamentadoras vigentes: o que regulamentam, pontos-chave e as pegadinhas de prova e entrevista.")+
     cartaoLink("#/podcast","🎧 Segurança em Cinco Minutos","Um episódio curto para cada NR, direto ao ponto. Comece pela NR-1, a norma que organiza o jogo.")+
     cartaoLink("#/quiz","❓ Quiz de SST","Perguntas com feedback e explicação para testar o que você sabe — e descobrir o que revisar.")+
@@ -190,16 +191,115 @@ function paginaPodcast(){
   var eps=window.PODCAST.episodios||[];
   main.innerHTML='<h1>🎧 '+esc(window.PODCAST.serie)+'</h1><p class="lead">'+esc(window.PODCAST.descricao)+'</p>'+
   eps.map(function(ep){
-    return '<article class="cartao episodio"><span class="nr-num">NR-'+ep.nr+'</span><h2 style="margin-top:.4em">'+esc(ep.titulo)+'</h2>'+
-    '<p class="meta">'+esc(ep.duracao)+' · publicado em '+dataBR(ep.data)+' · <a href="#/nr/'+ep.nr+'">Resumo da NR-'+ep.nr+'</a></p>'+
+    var temResumo=(window.NRS||[]).some(function(nr){return nr.n===ep.nr;});
+    return '<article class="cartao episodio"><span class="nr-num">NR-'+ep.nr+(ep.revogada?' · revogada':'')+'</span><h2 style="margin-top:.4em">'+esc(ep.titulo)+'</h2>'+
+    '<p class="meta">'+esc(ep.duracao)+' · publicado em '+dataBR(ep.data)+(temResumo?' · <a href="#/nr/'+ep.nr+'">Resumo da NR-'+ep.nr+'</a>':' · episódio histórico: norma revogada, sem resumo vigente')+'</p>'+
     '<audio controls preload="metadata" src="'+esc(ep.arquivo)+'"></audio>'+
     '<h3>Neste episódio</h3><ul class="pontos">'+ep.topicos.map(function(t){return "<li>"+esc(t)+"</li>";}).join("")+'</ul>'+
     '<h3>Perguntas de revisão</h3><ol class="pontos">'+ep.perguntas.map(function(t){return "<li>"+esc(t)+"</li>";}).join("")+'</ol></article>';
   }).join("")+
-  '<h2>Próximos episódios</h2><p class="contagem">Um episódio para cada NR vigente. Os próximos estão em produção:</p>'+
+  ((window.NRS||[]).some(function(nr){return !episodioDaNR(nr.n);})?'<h2>Próximos episódios</h2><p class="contagem">Um episódio para cada NR vigente. Os próximos estão em produção:</p>':'<h2>Série completa</h2><p class="contagem">Os 38 episódios estão no ar: as 36 NRs vigentes e as 2 revogadas (NR-2 e NR-27), com o motivo de cada revogação.</p>')+
   '<div class="nr-grade">'+(window.NRS||[]).filter(function(nr){return !episodioDaNR(nr.n);}).map(function(nr){
     return '<div class="cartao em-breve"><span class="nr-num">NR-'+nr.n+'</span><h3>'+esc(nr.titulo)+'</h3><p>Episódio em breve.</p></div>';
   }).join("")+'</div>';
+}
+
+/* ---------- aulão ---------- */
+function mdInline(s){
+  return esc(s)
+    .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>')
+    .replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>")
+    .replace(/(^|[^*])\*([^*\n]+)\*/g,"$1<em>$2</em>")
+    .replace(/`([^`]+)`/g,"<code>$1</code>");
+}
+function mdParaHtml(md){
+  var linhas=String(md||"").split("\n"),html="",i=0;
+  function ehTabela(l){return /^\s*\|.*\|\s*$/.test(l);}
+  function celulas(l){return l.trim().replace(/^\||\|$/g,"").split("|").map(function(c){return c.trim();});}
+  while(i<linhas.length){
+    var l=linhas[i];
+    if(!l.trim()){i++;continue;}
+    if(/^###\s/.test(l)){html+="<h3>"+mdInline(l.replace(/^###\s/,""))+"</h3>";i++;continue;}
+    if(/^##\s/.test(l)){html+="<h2>"+mdInline(l.replace(/^##\s/,""))+"</h2>";i++;continue;}
+    if(/^#\s/.test(l)){html+="<h2>"+mdInline(l.replace(/^#\s/,""))+"</h2>";i++;continue;}
+    if(/^\s*(-{3,}|\*{3,})\s*$/.test(l)){html+="<hr>";i++;continue;}
+    if(ehTabela(l)&&i+1<linhas.length&&/^\s*\|[\s:|-]+\|\s*$/.test(linhas[i+1])){
+      var cab=celulas(l);i+=2;var corpo="";
+      while(i<linhas.length&&ehTabela(linhas[i])){
+        corpo+="<tr>"+celulas(linhas[i]).map(function(c){return "<td>"+mdInline(c)+"</td>";}).join("")+"</tr>";i++;
+      }
+      html+="<table><thead><tr>"+cab.map(function(c){return "<th>"+mdInline(c)+"</th>";}).join("")+"</tr></thead><tbody>"+corpo+"</tbody></table>";
+      continue;
+    }
+    if(/^\s*>\s?/.test(l)){
+      var cit=[];
+      while(i<linhas.length&&/^\s*>\s?/.test(linhas[i])){cit.push(linhas[i].replace(/^\s*>\s?/,""));i++;}
+      html+="<blockquote>"+mdParaHtml(cit.join("\n"))+"</blockquote>";continue;
+    }
+    if(/^\*\*Resposta:\*\*/.test(l.trim())){
+      var resp=[l.trim().replace(/^\*\*Resposta:\*\*\s*/,"")];i++;
+      while(i<linhas.length&&linhas[i].trim()&&!/^\d+\.\s/.test(linhas[i].trim())&&!/^##\s/.test(linhas[i])){
+        resp.push(linhas[i].trim());i++;
+      }
+      html+="<details><summary>Ver resposta</summary><p>"+mdInline(resp.join(" "))+"</p></details>";continue;
+    }
+    if(/^\s*[-*]\s+/.test(l)){
+      var itens="";
+      while(i<linhas.length&&/^\s*[-*]\s+/.test(linhas[i])){
+        itens+="<li>"+mdInline(linhas[i].replace(/^\s*[-*]\s+/,""))+"</li>";i++;
+      }
+      html+="<ul class=\"pontos\">"+itens+"</ul>";continue;
+    }
+    if(/^\s*\d+\.\s+/.test(l)){
+      var itensN="";
+      while(i<linhas.length&&/^\s*\d+\.\s+/.test(linhas[i])){
+        itensN+="<li>"+mdInline(linhas[i].replace(/^\s*\d+\.\s+/,""))+"</li>";i++;
+        if(i<linhas.length&&/^\*\*Resposta:\*\*/.test(linhas[i].trim()))break;
+      }
+      html+="<ol class=\"pontos\">"+itensN+"</ol>";continue;
+    }
+    var par=[l.trim()];i++;
+    while(i<linhas.length&&linhas[i].trim()&&!/^#{2,3}\s/.test(linhas[i])&&!/^\s*[-*]\s+/.test(linhas[i])&&!/^\s*\d+\.\s+/.test(linhas[i])&&!ehTabela(linhas[i])&&!/^\s*>/.test(linhas[i])&&!/^\*\*Resposta:\*\*/.test(linhas[i].trim())){
+      par.push(linhas[i].trim());i++;
+    }
+    html+="<p>"+mdInline(par.join(" "))+"</p>";
+  }
+  return html;
+}
+function paginaAulao(){
+  titulo("Aulão SST");
+  var dados=window.AULAO||{aulas:[]};
+  var aulas=dados.aulas||[];
+  var prontas=aulas.filter(function(a){return !a.emBreve;}).length;
+  var modulos=[];
+  aulas.forEach(function(a){if(modulos.indexOf(a.modulo)<0)modulos.push(a.modulo);});
+  main.innerHTML='<h1>🎓 Aulão SST</h1><p class="lead">'+esc(dados.descricao||"")+'</p>'+
+  '<p class="contagem">'+prontas+' de '+aulas.length+' aulas no ar · siga a ordem dos módulos ou pule direto para a matéria que você precisa.</p>'+
+  modulos.map(function(mod){
+    return '<h2 class="modulo-titulo">'+esc(mod)+'</h2><div class="grade">'+
+    aulas.filter(function(a){return a.modulo===mod;}).map(function(a){
+      if(a.emBreve)return '<div class="cartao em-breve"><h3>'+esc(a.titulo)+'</h3><p>Aula em breve.</p></div>';
+      return '<a class="cartao" href="#/aula/'+esc(a.slug)+'"><h3>'+esc(a.titulo)+'</h3><p>'+esc(a.resumo)+'</p>'+
+      '<p class="meta">⏱ '+a.tempo+' min de leitura'+(a.nrs&&a.nrs.length?' · '+esc(a.nrs.join(", ")):"")+'</p><p><strong>Começar a aula →</strong></p></a>';
+    }).join("")+'</div>';
+  }).join("");
+}
+function paginaAula(slug){
+  var aulas=(window.AULAO&&window.AULAO.aulas)||[];
+  var aula=aulas.filter(function(a){return a.slug===slug&&!a.emBreve;})[0];
+  if(!aula){paginaNaoEncontrada();return;}
+  titulo(aula.titulo+" — Aulão SST");
+  var idx=aulas.indexOf(aula);
+  var ant=null,prox=null;
+  for(var i=idx-1;i>=0;i--){if(!aulas[i].emBreve){ant=aulas[i];break;}}
+  for(var j=idx+1;j<aulas.length;j++){if(!aulas[j].emBreve){prox=aulas[j];break;}}
+  main.innerHTML='<p><a href="#/aulao">← Todas as aulas do Aulão</a></p>'+
+  '<span class="nr-num">'+esc(aula.modulo)+'</span><h1>'+esc(aula.titulo)+'</h1>'+
+  '<p class="lead">'+esc(aula.resumo)+'</p>'+
+  '<p class="meta">⏱ '+aula.tempo+' min de leitura'+(aula.nrs&&aula.nrs.length?' · Normas relacionadas: '+esc(aula.nrs.join(", ")):"")+'</p>'+
+  '<article class="aula-corpo">'+mdParaHtml(aula.corpo)+'</article>'+
+  '<p>'+(ant?'<a href="#/aula/'+esc(ant.slug)+'">← Aula anterior: '+esc(ant.titulo)+'</a><br>':"")+
+  (prox?'<a href="#/aula/'+esc(prox.slug)+'">Próxima aula: '+esc(prox.titulo)+' →</a>':"")+'</p>';
 }
 
 function paginaPosts(){
@@ -225,7 +325,7 @@ function paginaSobre(){
   main.innerHTML='<h1>Sobre o Espaço SST</h1>'+
   '<p class="lead">O Espaço SST nasceu de uma necessidade simples: estudar Segurança e Saúde no Trabalho sem se perder no juridiquês — e sem depender de material solto pela internet.</p>'+
   '<p>Quem escreve é <strong>Érico Vinícius</strong>, estudante do curso superior de tecnologia em Segurança do Trabalho na Anhanguera, em Brasília. A ideia é transformar o próprio estudo em conteúdo útil: cada norma resumida, cada sigla explicada, cada episódio do podcast e cada post diário são parte da preparação para atuar na área — e ficam aqui, abertos, para quem estiver no mesmo caminho.</p>'+
-  '<p>Aqui você encontra as 36 Normas Regulamentadoras vigentes resumidas, um glossário de siglas, quiz com explicações, simulações de situações reais dentro da empresa, o podcast <em>Segurança em Cinco Minutos</em> (um episódio por NR) e posts diários sobre atualizações e prática de SST.</p>'+
+  '<p>Aqui você encontra o <a href="#/aulao">Aulão SST</a>, com aulas completas das matérias da área, as 36 Normas Regulamentadoras vigentes resumidas, um glossário de siglas, quiz com explicações, simulações de situações reais dentro da empresa, o podcast <em>Segurança em Cinco Minutos</em> (um episódio por NR) e posts diários sobre atualizações e prática de SST.</p>'+
   '<p>Um aviso importante: este é um material de estudo. Os resumos ajudam a entender e revisar, mas não substituem o texto oficial das normas, publicado pelo <a href="'+OFICIAL+'" target="_blank" rel="noopener">Ministério do Trabalho e Emprego</a>. Na dúvida, vale sempre a norma oficial.</p>'+
   '<p><a class="botao" href="https://www.linkedin.com/in/erico-vinicius-b75bb9a4" target="_blank" rel="noopener">Érico Vinícius no LinkedIn ↗</a></p>';
 }
@@ -244,7 +344,7 @@ function rota(){
   menu.classList.remove("aberto");
   document.getElementById("menuBtn").setAttribute("aria-expanded","false");
   menu.querySelectorAll("a").forEach(function(a){
-    a.classList.toggle("ativo",a.getAttribute("href")==="#/"+(partes[0]||"")||(partes[0]==="nr"&&a.getAttribute("href")==="#/nrs")||(partes[0]==="simulacao"&&a.getAttribute("href")==="#/simulacoes")||(partes[0]==="post"&&a.getAttribute("href")==="#/posts"));
+    a.classList.toggle("ativo",a.getAttribute("href")==="#/"+(partes[0]||"")||(partes[0]==="nr"&&a.getAttribute("href")==="#/nrs")||(partes[0]==="simulacao"&&a.getAttribute("href")==="#/simulacoes")||(partes[0]==="post"&&a.getAttribute("href")==="#/posts")||(partes[0]==="aula"&&a.getAttribute("href")==="#/aulao"));
   });
   if(!partes.length)paginaInicio();
   else if(partes[0]==="nrs")paginaNRs();
@@ -254,6 +354,8 @@ function rota(){
   else if(partes[0]==="simulacoes")paginaSimulacoes();
   else if(partes[0]==="simulacao")paginaSimulacao(partes[1]);
   else if(partes[0]==="podcast")paginaPodcast();
+  else if(partes[0]==="aulao")paginaAulao();
+  else if(partes[0]==="aula")paginaAula(partes[1]);
   else if(partes[0]==="posts")paginaPosts();
   else if(partes[0]==="post")paginaPost(partes[1]);
   else if(partes[0]==="sobre")paginaSobre();

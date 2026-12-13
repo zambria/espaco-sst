@@ -15,6 +15,7 @@ HTML/CSS/JS puro, sem build: é só publicar esta pasta no GitHub Pages
 - `assets/data-cenarios.js` — simulações
 - `assets/data-podcast.js` — episódios do podcast
 - `assets/data-posts.js` — posts (mais recente primeiro)
+- `assets/data-aulao.js` — aulas do Aulão SST (gerado, não editar à mão)
 - `audio/` — mp3 dos episódios · `img/posts/` — imagens dos posts
 
 ## Como adicionar um post novo (rotina diária)
@@ -35,6 +36,18 @@ HTML/CSS/JS puro, sem build: é só publicar esta pasta no GitHub Pages
    `nr`, `titulo`, `arquivo`, `duracao`, `data`, `topicos` e `perguntas`.
 3. Commit e push. O episódio entra na página do podcast e na página da NR;
    a NR sai automaticamente da lista "em breve".
+
+## Como adicionar/editar uma aula do Aulão
+
+As aulas nascem em Markdown em `~/workspace/aulao-sst/aulas/<slug>.md`
+(cabeçalho com slug/modulo/resumo/tempo/nrs + corpo em Markdown).
+Depois de escrever ou editar, rode:
+
+    python3 ~/workspace/aulao-sst/gerar-dados.py
+
+Isso regenera `assets/data-aulao.js`. Commit e push: a aula aparece em
+`#/aulao` e `#/aula/<slug>` automaticamente. Currículo e plano em
+`~/workspace/aulao-sst/plano-aulao.md`.
 
 ## Aviso
 

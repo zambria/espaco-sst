@@ -17,12 +17,11 @@ function paginaInicio(){
   main.innerHTML=
   '<section class="hero"><span class="selo">Segurança e Saúde no Trabalho</span>'+
   '<h1>Espaço SST</h1>'+
-  '<p class="lead">SST na prática: as Normas Regulamentadoras resumidas sem juridiquês, siglas explicadas, quiz, simulações de atuação dentro da empresa, um podcast de cinco minutos por NR e posts diários. Feito por quem estuda a área, para quem quer entrar nela preparado.</p>'+
-  '<p><a class="botao" href="#/nrs">Estudar as NRs</a> <a class="botao secundario" href="#/podcast">Ouvir o podcast</a></p></section>'+
+  '<p class="lead">SST na prática: as Normas Regulamentadoras resumidas sem juridiquês, siglas explicadas, quiz, simulações de atuação dentro da empresa, aulões completos das matérias e posts diários. Feito por quem estuda a área, para quem quer entrar nela preparado.</p>'+
+  '<p><a class="botao" href="#/nrs">Estudar as NRs</a> <a class="botao secundario" href="#/aulao">Ir para o Aulão</a></p></section>'+
   '<div class="grade">'+
     cartaoLink("#/aulao","🎓 Aulão SST","Aulas completas das matérias de SST — fundamentos, higiene ocupacional, ergonomia, acidentes, riscos críticos — com exemplos práticos e perguntas de revisão.")+
     cartaoLink("#/nrs","📋 NRs resumidas","As 36 Normas Regulamentadoras vigentes: o que regulamentam, pontos-chave e as pegadinhas de prova e entrevista.")+
-    cartaoLink("#/podcast","🎧 Segurança em Cinco Minutos","Um episódio curto para cada NR, direto ao ponto. Comece pela NR-1, a norma que organiza o jogo.")+
     cartaoLink("#/quiz","❓ Quiz de SST","Perguntas com feedback e explicação para testar o que você sabe — e descobrir o que revisar.")+
     cartaoLink("#/simulacoes","🦺 Simulações na empresa","Situações reais do dia a dia do profissional de SST: você decide, e recebe o retorno na hora.")+
     cartaoLink("#/siglas","🔤 Glossário de siglas","PGR, GRO, PCMSO, CIPA, ASO... as siglas da área explicadas em uma frase cada.")+
@@ -73,7 +72,7 @@ function paginaNR(n){
   '<h2>Pontos-chave</h2><ul class="pontos">'+nr.pontos.map(function(p){return "<li>"+esc(p)+"</li>";}).join("")+'</ul>'+
   '<div class="pegadinha"><strong>⚠️ Pegadinha de prova e entrevista</strong>'+esc(nr.pegadinha)+'</div>'+
   (ep?'<h2>🎧 Ouça o episódio desta NR</h2><div class="cartao episodio"><h3>'+esc(ep.titulo)+'</h3><p class="meta">Segurança em Cinco Minutos · '+esc(ep.duracao)+'</p><audio controls preload="none" src="'+esc(ep.arquivo)+'"></audio><p><a href="#/podcast">Todos os episódios →</a></p></div>'
-     :'<p>🎧 O episódio do podcast sobre a NR-'+nr.n+' está em produção. <a href="#/podcast">Acompanhe a série →</a></p>')+
+     :'')+
   '<p><a class="botao secundario" href="'+OFICIAL+'" target="_blank" rel="noopener">Texto oficial no Ministério do Trabalho e Emprego ↗</a></p>'+
   '<p>'+(ant?'<a href="#/nr/'+ant.n+'">← NR-'+ant.n+'</a> ':"")+(prox?' <a href="#/nr/'+prox.n+'">NR-'+prox.n+' →</a>':"")+'</p>';
 }
@@ -108,7 +107,7 @@ function paginaQuiz(){
   function render(){
     if(atual>=perguntas.length){
       var pct=Math.round(acertos/perguntas.length*100);
-      var msg=pct>=80?"Excelente — você está pronto para a entrevista.":pct>=50?"Bom caminho. Revise as NRs dos temas que errou e tente de novo.":"Sem desanimar: volte às NRs resumidas e ao podcast, depois refaça o quiz.";
+      var msg=pct>=80?"Excelente — você está pronto para a entrevista.":pct>=50?"Bom caminho. Revise as NRs dos temas que errou e tente de novo.":"Sem desanimar: volte às NRs resumidas e ao Aulão, depois refaça o quiz.";
       main.innerHTML='<h1>Resultado do quiz</h1><p class="placar">Você acertou '+acertos+' de '+perguntas.length+' ('+pct+'%)</p><p class="lead">'+msg+'</p>'+
       '<p><button class="botao" id="refazer">Refazer o quiz</button> <a class="botao secundario" href="#/nrs">Revisar as NRs</a></p>';
       document.getElementById("refazer").addEventListener("click",paginaQuiz);
@@ -324,15 +323,15 @@ function paginaSobre(){
   titulo("Sobre");
   main.innerHTML='<h1>Sobre o Espaço SST</h1>'+
   '<p class="lead">O Espaço SST nasceu de uma necessidade simples: estudar Segurança e Saúde no Trabalho sem se perder no juridiquês — e sem depender de material solto pela internet.</p>'+
-  '<p>Quem escreve é <strong>Érico Vinícius</strong>, estudante do curso superior de tecnologia em Segurança do Trabalho na Anhanguera, em Brasília. A ideia é transformar o próprio estudo em conteúdo útil: cada norma resumida, cada sigla explicada, cada episódio do podcast e cada post diário são parte da preparação para atuar na área — e ficam aqui, abertos, para quem estiver no mesmo caminho.</p>'+
-  '<p>Aqui você encontra o <a href="#/aulao">Aulão SST</a>, com aulas completas das matérias da área, as 36 Normas Regulamentadoras vigentes resumidas, um glossário de siglas, quiz com explicações, simulações de situações reais dentro da empresa, o podcast <em>Segurança em Cinco Minutos</em> (um episódio por NR) e posts diários sobre atualizações e prática de SST.</p>'+
+  '<p>Quem escreve é <strong>Érico Vinícius</strong>, estudante do curso superior de tecnologia em Segurança do Trabalho na Anhanguera, em Brasília. A ideia é transformar o próprio estudo em conteúdo útil: cada norma resumida, cada sigla explicada, cada aula e cada post diário são parte da preparação para atuar na área — e ficam aqui, abertos, para quem estiver no mesmo caminho.</p>'+
+  '<p>Aqui você encontra o <a href="#/aulao">Aulão SST</a>, com aulas completas das matérias da área, as 36 Normas Regulamentadoras vigentes resumidas, um glossário de siglas, quiz com explicações, simulações de situações reais dentro da empresa e posts diários sobre atualizações e prática de SST.</p>'+
   '<p>Um aviso importante: este é um material de estudo. Os resumos ajudam a entender e revisar, mas não substituem o texto oficial das normas, publicado pelo <a href="'+OFICIAL+'" target="_blank" rel="noopener">Ministério do Trabalho e Emprego</a>. Na dúvida, vale sempre a norma oficial.</p>'+
   '<p><a class="botao" href="https://www.linkedin.com/in/erico-vinicius-b75bb9a4" target="_blank" rel="noopener">Érico Vinícius no LinkedIn ↗</a></p>';
 }
 
 function paginaNaoEncontrada(){
   titulo("Página não encontrada");
-  main.innerHTML='<h1>Página não encontrada</h1><p class="lead">O endereço que você acessou não existe neste espaço. Que tal começar pelas NRs ou pelo podcast?</p>'+
+  main.innerHTML='<h1>Página não encontrada</h1><p class="lead">O endereço que você acessou não existe neste espaço. Que tal começar pelas NRs ou pelo Aulão?</p>'+
   '<p><a class="botao" href="#/nrs">Ver as NRs</a> <a class="botao secundario" href="#/">Página inicial</a></p>';
 }
 

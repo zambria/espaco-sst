@@ -4,6 +4,38 @@
 // titulo, resumo, imagem (caminho ou ""), tags: [], corpo: [parágrafos]
 window.POSTS = [
   {
+    slug: "nr7-exame-ocupacional-nao-e-carimbo",
+    data: "2026-12-15",
+    titulo: "NR-7: exame ocupacional não é carimbo, é acompanhamento",
+    resumo: "O PCMSO nasce colado no PGR e prevê exames em cinco momentos. Exame feito só para cumprir tabela não protege ninguém.",
+    imagem: "img/posts/2026-12-15-nr7.svg",
+    tags: ["NR-7", "PCMSO", "Saúde Ocupacional"],
+    corpo: [
+      "Muita gente só lembra do PCMSO no dia do exame admissional. Mas a NR-7 vai bem além disso.",
+      "O Programa de Controle Médico de Saúde Ocupacional existe para proteger e preservar a saúde de quem trabalha em relação aos riscos do trabalho — e ele nasce colado no PGR: é a avaliação de riscos que diz o que precisa ser acompanhado, em quem e com que frequência.",
+      "Na prática, a NR-7 prevê exames obrigatórios em cinco momentos: admissional, antes de assumir as atividades; periódico, no ritmo que o risco pede; retorno ao trabalho, após afastamento de 30 dias ou mais; mudança de riscos ocupacionais, quando a função muda o risco; e demissional, no encerramento do vínculo.",
+      "E não é só o exame clínico: entram também os complementares que a norma indica para cada exposição — audiometria para quem vive no ruído, por exemplo.",
+      "Exame feito só para cumprir tabela não protege ninguém. PCMSO bom é o que enxerga o risco antes de ele virar doença.",
+      "Na sua empresa, o exame periódico é acompanhamento de verdade ou só um papel assinado?"
+    ]
+  },
+  {
+    slug: "nr6-epi-mais-caro-e-o-que-fica-na-gaveta",
+    data: "2026-12-15",
+    titulo: "NR-6: o EPI mais caro é o que fica na gaveta",
+    resumo: "Entregar o EPI é só metade do trabalho: a NR-6 exige CA, fornecimento gratuito e registrado, treinamento e substituição do danificado.",
+    imagem: "img/posts/2026-12-15-nr6.svg",
+    tags: ["NR-6", "EPI", "Prevenção"],
+    corpo: [
+      "Capacete guardado, luva no bolso, protetor auricular pendurado no pescoço. Todo mundo que já pisou num depósito ou numa obra já viu essa cena.",
+      "A NR-6 trata dos Equipamentos de Proteção Individual e deixa uma coisa bem clara: entregar o EPI é só metade do trabalho.",
+      "Só vale EPI com Certificado de Aprovação (CA) — sem CA, não pode ser vendido nem utilizado. A organização fornece gratuitamente, adequado ao risco e em perfeito estado, registra a entrega, orienta e treina quem vai usar, exige o uso e substitui o equipamento danificado ou extraviado, sem remendo.",
+      "Do outro lado, quem usa também tem sua parte: usar para a finalidade certa, cuidar da guarda e da conservação e avisar quando algo não estiver prestando.",
+      "No fim, EPI bom é o que está no corpo, do jeito certo, na hora do risco. O resto é enfeite caro.",
+      "Na sua empresa, o EPI é usado de verdade ou só aparece quando a fiscalização chega?"
+    ]
+  },
+  {
     slug: "nr18-andaime-guarda-corpo-rodape",
     data: "2026-12-13",
     titulo: "NR-18: um andaime sem rodapé parece detalhe",

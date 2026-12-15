@@ -127,3 +127,6 @@ summary{cursor:pointer;font-weight:700}
 .comentarios{margin-top:2.5rem}
 .comentarios-ep{margin-top:1rem}
 .comentarios-ep summary{cursor:pointer;font-weight:600;padding:.4rem 0}
+.dupla img{width:100%;max-height:340px;object-fit:cover;border-radius:10px;display:block;margin-bottom:.8em}
+.player-longo .botao{cursor:pointer;border:0;font:inherit}
+.player-longo audio{width:100%}

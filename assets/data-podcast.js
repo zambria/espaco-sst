@@ -804,3 +804,51 @@ window.PODCAST = {
     }
   ]
 };
+
+// Séries longas com Rafael e Marina. Os áudios ficam em audio-longo/ em
+// partes de texto (base64 de Opus) e o player monta o arquivo ao clicar,
+// para a página não carregar dezenas de MB de uma vez.
+window.PODCAST_SERIES = [
+  {
+    id: "conversa",
+    serie: "SST em Conversa",
+    descricao: "Bate-papo livre sobre o que move a Segurança e Saúde no Trabalho: portarias, debates da área, cultura de prevenção e os temas do momento, com exemplos práticos.",
+    episodios: [
+      {
+        titulo: "SST em Conversa 03: calor extremo não é só desconforto — verão, NR-9 e o direito à sombra e à água fresca",
+        duracao: "28min04s",
+        data: "2026-12-15",
+        descricao: "Com o calor forte do verão, a conversa é sobre exposição ao calor como risco ocupacional: avaliação pela NR-9, aclimatização, sombra, água fresca e a diferença entre pagar adicional e prevenir de verdade.",
+        partes: ["audio-longo/conversa-03.parte1.b64.txt", "audio-longo/conversa-03.parte2.b64.txt", "audio-longo/conversa-03.parte3.b64.txt"]
+      },
+      {
+        titulo: "SST em Conversa 02: descanso também é prevenção — a nova jornada que começa em 16 de dezembro",
+        duracao: "31min27s",
+        data: "2026-12-14",
+        descricao: "Descanso, fadiga e jornada de trabalho como temas de prevenção: o que muda com a nova jornada, por que pausa é medida de controle e como isso conversa com o PGR e com a ergonomia.",
+        partes: ["audio-longo/conversa-02.parte1.b64.txt", "audio-longo/conversa-02.parte2.b64.txt", "audio-longo/conversa-02.parte3.b64.txt", "audio-longo/conversa-02.parte4.b64.txt"]
+      },
+      {
+        titulo: "SST em Conversa 01: saúde mental no PGR, normas novas e o futuro da prevenção",
+        duracao: "31min51s",
+        data: "2026-12-13",
+        descricao: "Estreia da série: saúde mental e riscos psicossociais no gerenciamento de riscos, atualizações recentes das normas e para onde caminha a prevenção nas empresas.",
+        partes: ["audio-longo/conversa-01.parte1.b64.txt", "audio-longo/conversa-01.parte2.b64.txt", "audio-longo/conversa-01.parte3.b64.txt", "audio-longo/conversa-01.parte4.b64.txt"]
+      }
+    ]
+  },
+  {
+    id: "profundidade",
+    serie: "NR em Profundidade",
+    descricao: "Uma Norma Regulamentadora por episódio, sem pressa: história, conceitos, exemplos de campo e as armadilhas que mais aparecem na prática e em prova.",
+    episodios: [
+      {
+        titulo: "NR-9 em profundidade: avaliação e controle das exposições ocupacionais",
+        duracao: "49min03s",
+        data: "2026-12-13",
+        descricao: "Mergulho completo na NR-9: agentes físicos, químicos e biológicos, avaliação qualitativa e quantitativa, limites de tolerância, hierarquia de controles e a ligação com o PGR e com o PCMSO.",
+        partes: ["audio-longo/nr9-profundidade.parte1.b64.txt", "audio-longo/nr9-profundidade.parte2.b64.txt", "audio-longo/nr9-profundidade.parte3.b64.txt", "audio-longo/nr9-profundidade.parte4.b64.txt", "audio-longo/nr9-profundidade.parte5.b64.txt"]
+      }
+    ]
+  }
+];

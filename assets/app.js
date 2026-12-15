@@ -213,10 +213,44 @@ function montarComentarios(){
   });
 }
 
+function playerLongo(ep){
+  return '<div class="player-longo"><button type="button" class="botao ouvir-longo" data-partes="'+esc((ep.partes||[]).join(","))+'">▶ Ouvir episódio ('+esc(ep.duracao)+')</button></div>';
+}
+function ligarPlayersLongos(){
+  Array.prototype.forEach.call(document.querySelectorAll(".ouvir-longo"),function(btn){
+    btn.addEventListener("click",function(){
+      var partes=btn.dataset.partes.split(",").filter(Boolean);
+      btn.disabled=true;btn.textContent="Carregando episódio…";
+      Promise.all(partes.map(function(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u);return r.text();});}))
+      .then(function(textos){
+        var b64=textos.join("").replace(/\s+/g,"");
+        var bin=atob(b64);var bytes=new Uint8Array(bin.length);
+        for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+        var url=URL.createObjectURL(new Blob([bytes],{type:"audio/ogg; codecs=opus"}));
+        var audio=document.createElement("audio");
+        audio.controls=true;audio.src=url;audio.style.width="100%";
+        btn.parentNode.replaceChild(audio,btn);
+        audio.play();
+      })
+      .catch(function(){btn.disabled=false;btn.textContent="Não carregou — tocar para tentar de novo";});
+    });
+  });
+}
 function paginaPodcast(){
-  titulo("Podcast Segurança em Cinco Minutos");
+  titulo("Podcasts do Espaço SST");
   var eps=window.PODCAST.episodios||[];
-  main.innerHTML='<h1>🎧 '+esc(window.PODCAST.serie)+'</h1><p class="lead">'+esc(window.PODCAST.descricao)+'</p>'+
+  var series=(window.PODCAST_SERIES||[]).map(function(serie){
+    return '<h2>🎙️ '+esc(serie.serie)+'</h2><p class="lead">'+esc(serie.descricao)+'</p>'+
+    serie.episodios.map(function(ep){
+      return '<article class="cartao episodio"><span class="nr-num">'+esc(serie.serie)+'</span><h3 style="margin-top:.4em">'+esc(ep.titulo)+'</h3>'+
+      '<p class="meta">'+esc(ep.duracao)+' · publicado em '+dataBR(ep.data)+'</p><p>'+esc(ep.descricao)+'</p>'+playerLongo(ep)+'</article>';
+    }).join("");
+  }).join("");
+  main.innerHTML='<h1>🎧 Podcasts do Espaço SST</h1>'+
+  '<div class="cartao dupla"><img src="img/rafael-e-marina.svg" alt="Rafael e Marina, apresentadores dos podcasts do Espaço SST" loading="lazy">'+
+  '<p><strong>Rafael e Marina</strong> apresentam os podcasts da casa. Os dois são entusiastas e comentaristas de Segurança e Saúde no Trabalho — estudam e pesquisam o assunto para conversar sobre ele, sem serem formados na área. O conteúdo é de estudo e divulgação e não substitui profissionais habilitados nem o texto oficial das normas.</p></div>'+
+  series+
+  '<h2>🎧 '+esc(window.PODCAST.serie)+'</h2><p class="lead">'+esc(window.PODCAST.descricao)+'</p>'+
   eps.map(function(ep){
     var temResumo=(window.NRS||[]).some(function(nr){return nr.n===ep.nr;});
     return '<article class="cartao episodio"><span class="nr-num">NR-'+ep.nr+(ep.revogada?' · revogada':'')+'</span><h2 style="margin-top:.4em">'+esc(ep.titulo)+'</h2>'+
@@ -229,6 +263,7 @@ function paginaPodcast(){
   '<div class="nr-grade">'+(window.NRS||[]).filter(function(nr){return !episodioDaNR(nr.n);}).map(function(nr){
     return '<div class="cartao em-breve"><span class="nr-num">NR-'+nr.n+'</span><h3>'+esc(nr.titulo)+'</h3><p>Episódio em breve.</p></div>';
   }).join("")+'</div>';
+  ligarPlayersLongos();
 }
 
 /* ---------- aulão ---------- */

@@ -4,6 +4,22 @@
 window.NOTICIAS = [
   {
     data: "2026-12-16",
+    categoria: "Fiscalização",
+    titulo: "Obra de ampliação da ETA de São Roque é interditada por falhas graves de segurança",
+    resumo: "O Sintaema interditou nesta quarta-feira (16) a obra de ampliação da Estação de Tratamento de Água de São Roque (SP) após flagrar trabalhador sob o raio de ação de uma retroescavadeira, equipamento próximo à borda da escavação e vala com mais de 1,25 metro sem escoramento nem contenção dos taludes, além de escada de acesso irregular. A Cipa acompanha o caso, e a retomada depende da correção das irregularidades; o sindicato cobrou da Sabesp, como contratante, a fiscalização do cumprimento das Normas Regulamentadoras mesmo com serviço terceirizado.",
+    fonte: "Correio do Interior",
+    url: "https://correiodointerior.com.br/obra-eta-sao-roque-interditada-sindicato/"
+  },
+  {
+    data: "2026-12-16",
+    categoria: "Acidentes",
+    titulo: "Maquinista morre em descarrilamento de locomotiva na fábrica de cal da CSN, em Volta Redonda",
+    resumo: "Edmílson Silva Júnior, de 31 anos, maquinista de locomotiva, morreu pouco depois da meia-noite desta quarta-feira (16) no descarrilamento de uma composição ferroviária na fábrica de cal da CSN, em Volta Redonda (RJ). A empresa lamentou a morte, informou apoio à família e afirmou que as circunstâncias e as causas do acidente estão sendo investigadas; até a publicação, não havia conclusão oficial.",
+    fonte: "RPC FM",
+    url: "https://www.rpcfm.com.br/news/viewAuto/maquinista-morre-apos-trem-descarrilar-em-fabrica-de-volta-redonda"
+  },
+  {
+    data: "2026-12-16",
     categoria: "Jornada",
     titulo: "MTE lança canal da 5x2 e aponta 46,4% dos acordos ainda incompatíveis",
     resumo: "No primeiro dia da jornada de 42 horas, o Ministério do Trabalho e Emprego lançou um site oficial com a Emenda Constitucional nº 141/2026, decretos, portarias e a decisão do STF, além de orientações para trabalhadores e empresas. Segundo o levantamento apresentado pelo ministro Luiz Marinho, 17.365 dos 37.405 acordos e convenções coletivas vigentes (46,4%) ainda têm cláusulas incompatíveis com a nova regra; a indústria concentra o maior número, com 4.950. Quem mantiver 44 horas semanais deverá pagar duas horas extras por semana, e a Inspeção do Trabalho atuará de forma orientadora e educativa nesta fase de adaptação.",

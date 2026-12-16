@@ -4,6 +4,43 @@
 // titulo, resumo, imagem (caminho ou ""), tags: [], corpo: [parágrafos]
 window.POSTS = [
   {
+    slug: "checklist-rapido-inspecao-de-epi",
+    data: "2026-12-16",
+    titulo: "Checklist rápido: inspecione o EPI antes de usar",
+    resumo: "Oito conferências de menos de um minuto antes do uso: CA válido, sem dano, ajuste firme e higiene. Se algum item falhar, não use — separe e peça a troca.",
+    imagem: "img/posts/2026-12-16-checklist-epi.svg",
+    tags: ["EPI", "NR-6", "Checklist", "Prevenção"],
+    corpo: [
+      "EPI danificado não protege — só dá falsa sensação de segurança. Antes de começar a tarefa, passe por esta conferência rápida:",
+      "☐ EPI certo para o risco da tarefa (NR-6)",
+      "☐ Certificado de Aprovação (CA) válido e legível",
+      "☐ Sem rachadura, corte, deformação ou desgaste excessivo",
+      "☐ Tiras, fivelas e ajustes firmes e funcionando",
+      "☐ Limpo e higienizado (principalmente máscara, óculos e protetor auricular)",
+      "☐ Tamanho e ajuste confortáveis, sem folga nem aperto",
+      "☐ Guardado em local limpo e seco após o uso",
+      "☐ Troca registrada na ficha de entrega quando substituído",
+      "Se algum item falhar: não usar, separar o EPI e pedir a troca. Pela NR-6, a organização substitui o equipamento danificado ou extraviado — e quem usa tem o dever de avisar quando algo não estiver prestando.",
+      "Material de estudo e apoio prático: não substitui o profissional habilitado nem o texto oficial da norma."
+    ]
+  },
+  {
+    slug: "nr8-predio-tambem-e-equipamento-de-protecao",
+    data: "2026-12-16",
+    titulo: "NR-8: o prédio também é equipamento de proteção",
+    resumo: "Piso sem saliência, escada com corrimão e abertura protegida: a NR-8 cuida das edificações para o ambiente não virar armadilha.",
+    imagem: "img/posts/2026-12-16-nr8.svg",
+    tags: ["NR-8", "Edificações", "Prevenção"],
+    corpo: [
+      "A gente fala de capacete, luva e cinto — mas esquece que o chão onde pisamos, a escada que subimos e o telhado sobre a nossa cabeça também fazem parte da segurança.",
+      "A NR-8 trata das edificações: estabelece requisitos mínimos para os locais de trabalho, como pisos sem saliências ou depressões que provoquem tropeço, escadas e rampas com corrimão, proteção contra quedas em aberturas no piso e nas paredes e cuidados com coberturas e telhados.",
+      "Na prática, muita queda \"boba\" nasce de um piso irregular, uma escada sem corrimão ou uma abertura sem proteção. Não é falta de atenção do trabalhador — é o ambiente pedindo o acidente.",
+      "Por isso a inspeção do ambiente entra na rotina de prevenção: piso, escada, rampa, abertura, telhado e circulação precisam ser olhados com o mesmo cuidado que se olha um EPI.",
+      "Prevenção também se constrói: literalmente.",
+      "Você já reparou nas escadas e pisos do seu local de trabalho hoje?"
+    ]
+  },
+  {
     slug: "nr7-exame-ocupacional-nao-e-carimbo",
     data: "2026-12-15",
     titulo: "NR-7: exame ocupacional não é carimbo, é acompanhamento",

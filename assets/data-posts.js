@@ -4,6 +4,30 @@
 // titulo, resumo, imagem (caminho ou ""), tags: [], corpo: [parágrafos]
 window.POSTS = [
   {
+    slug: "nr11-carga-nao-cai-por-azar",
+    data: "2026-12-16",
+    titulo: "NR-11: carga não cai por azar, cai por falta de método",
+    resumo: "Transporte, movimentação, armazenagem e manuseio de materiais: carga máxima visível, operador identificado, 0,50 m de afastamento e saco no braço só até 60 metros.",
+    imagem: "img/posts/2026-12-16-nr11.svg",
+    tags: ["NR-11", "Logística", "Armazenagem", "Prevenção"],
+    corpo: [
+      "Quem trabalha em depósito, almoxarifado ou centro de distribuição conhece a cena: pilha alta demais, corredor apertado, empilhadeira passando onde gente também passa. A NR-11 existe para essa cena não terminar em acidente — ela trata do transporte, da movimentação, da armazenagem e do manuseio de materiais, em quatro blocos.",
+      "1) Equipamentos de movimentação: a carga máxima de trabalho precisa estar indicada em lugar visível no equipamento — e respeitada. Quem opera equipamento motorizado, como empilhadeira, deve receber treinamento específico e usar cartão de identificação com foto, válido por um ano, em lugar visível.",
+      "2) Transporte de sacos: o corpo também tem limite. O transporte manual de saco tem distância máxima de 60 metros; passou disso, a movimentação deve ser mecanizada ou apoiada por equipamento adequado.",
+      "3) Armazenamento: material armazenado não pode passar da capacidade de carga do piso, deve ficar a pelo menos 0,50 m de afastamento das estruturas laterais e nunca obstruir portas, saídas de emergência e equipamentos de combate a incêndio. Pilha estável, alinhada e sem invadir o corredor.",
+      "4) Chapas de rochas ornamentais (Anexo I): o manuseio e a armazenagem de chapas de mármore, granito e similares têm regras próprias de apoio, amarração e movimentação, porque chapa que tomba não dá segunda chance.",
+      "Checklist rápido de corredor, pilha e saída livre:",
+      "☐ Corredor livre, demarcado e sem material invadindo a passagem",
+      "☐ Pilha estável, alinhada e dentro da capacidade do piso",
+      "☐ Afastamento de 0,50 m das estruturas laterais respeitado",
+      "☐ Saídas, portas e extintores desobstruídos",
+      "☐ Carga máxima do equipamento visível e respeitada",
+      "☐ Operador treinado, com cartão de identificação válido e visível",
+      "Organização de estoque não é só logística: é prevenção. No seu trabalho, a armazenagem é pensada para a segurança de quem passa — ou só para caber mais?",
+      "Material de estudo: não substitui o profissional habilitado nem o texto oficial da norma."
+    ]
+  },
+  {
     slug: "checklist-rapido-inspecao-de-epi",
     data: "2026-12-16",
     titulo: "Checklist rápido: inspecione o EPI antes de usar",

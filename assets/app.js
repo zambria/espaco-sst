@@ -26,7 +26,9 @@ function paginaInicio(){
     cartaoLink("#/simulacoes","🦺 Simulações na empresa","Situações reais do dia a dia do profissional de SST: você decide, e recebe o retorno na hora.")+
     cartaoLink("#/siglas","🔤 Glossário de siglas","PGR, GRO, PCMSO, CIPA, ASO... as siglas da área explicadas em uma frase cada.")+
     cartaoLink("#/posts","📰 Posts diários","Atualizações das normas e temas práticos de SST, um post novo por dia.")+
+    cartaoLink("#/noticias","🗞️ Notícias de SST","Portarias, alterações de NRs, fiscalização e debates da área, atualizados três vezes ao dia, sempre com a fonte.")+
   '</div>'+
+  ((window.NOTICIAS||[]).length?'<h2>Notícias recentes de SST</h2>'+window.NOTICIAS.slice(0,3).map(cartaoNoticia).join("")+'<p><a href="#/noticias">Todas as notícias →</a></p>':"")+
   (ultimo?'<h2>Último post</h2>'+cartaoPost(ultimo):"")+
   (ep?'<h2>Episódio mais recente do podcast</h2><div class="cartao episodio"><span class="nr-num">NR-'+ep.nr+'</span><h3>'+esc(ep.titulo)+'</h3><p class="meta">'+esc(ep.duracao)+' · '+dataBR(ep.data)+'</p><audio controls preload="none" src="'+esc(ep.arquivo)+'"></audio><p><a href="#/podcast">Ver a série completa →</a></p></div>':"");
 }
@@ -370,6 +372,19 @@ function paginaPosts(){
   (window.POSTS||[]).map(cartaoPost).join("");
 }
 
+function cartaoNoticia(n){
+  return '<article class="cartao noticia"><p class="post-meta">'+dataBR(n.data)+' · '+esc(n.categoria||"SST")+'</p>'+
+  '<h3><a href="'+esc(n.url)+'" target="_blank" rel="noopener">'+esc(n.titulo)+'</a></h3><p>'+esc(n.resumo)+'</p>'+
+  '<p class="meta">Fonte: <a href="'+esc(n.url)+'" target="_blank" rel="noopener">'+esc(n.fonte)+' ↗</a></p></article>';
+}
+
+function paginaNoticias(){
+  titulo("Notícias de SST");
+  main.innerHTML='<h1>Notícias de SST</h1><p class="lead">Portarias do Ministério do Trabalho e Emprego, alterações das Normas Regulamentadoras, fiscalização, Fundacentro e os debates que mexem com a área — atualizado três vezes ao dia, sempre com link para a fonte. Fonte oficial principal: a página de <a href=\"https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/areas-de-atuacao/seguranca-e-saude-no-trabalho\" target=\"_blank\" rel=\"noopener\">Segurança e Saúde no Trabalho do gov.br (MTE)</a>.</p>'+
+  ((window.NOTICIAS||[]).length?(window.NOTICIAS||[]).map(cartaoNoticia).join(""):'<p>Nenhuma notícia publicada ainda.</p>')+
+  '<p class="meta">Resumo de estudo a partir das fontes citadas. Para decisão e cumprimento, vale sempre o texto oficial publicado no Diário Oficial da União e nos canais do MTE.</p>';
+}
+
 document.addEventListener('toggle',function(e){
   if(e.target.classList&&e.target.classList.contains('comentarios-ep')&&e.target.open)montarComentarios();
 },true);
@@ -425,6 +440,7 @@ function rota(){
   else if(partes[0]==="aulao")paginaAulao();
   else if(partes[0]==="aula")paginaAula(partes[1]);
   else if(partes[0]==="posts")paginaPosts();
+  else if(partes[0]==="noticias")paginaNoticias();
   else if(partes[0]==="post")paginaPost(partes[1]);
   else if(partes[0]==="sobre")paginaSobre();
   else paginaNaoEncontrada();

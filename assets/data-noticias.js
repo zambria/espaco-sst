@@ -1,0 +1,85 @@
+// Notícias de SST do Espaço SST — mais recentes primeiro.
+// Para atualizar: adicione objetos NO TOPO desta lista.
+// Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
+window.NOTICIAS = [
+  {
+    data: "2026-12-15",
+    categoria: "Fiscalização",
+    titulo: "MTE investiga condições de trabalho em barco que naufragou no RS",
+    resumo: "A Auditoria-Fiscal do Trabalho apura o naufrágio do pesqueiro Alalunga V, com 25 tripulantes, como acidente de trabalho. A investigação verifica jornada, descanso, treinamento para emergências e medidas de prevenção, com referência na NR-30, do trabalho aquaviário.",
+    fonte: "Rádio JT",
+    url: "https://radiojt.redederadio.com.br/news/viewAuto/ministerio-do-trabalho-investiga-condicoes-de-trabalho-em-barco-com-25-tripulantes-que-naufragou-no-rs"
+  },
+  {
+    data: "2026-12-15",
+    categoria: "Fundacentro",
+    titulo: "Fundacentro realiza a XIII Semana da Pesquisa, de 15 a 17 de dezembro",
+    resumo: "Evento gratuito e híbrido em São Paulo, com transmissão pelo YouTube. A programação inclui saúde mental e riscos psicossociais na NR-1, organização do trabalho, clima, construção e formação em SST.",
+    fonte: "Fundacentro (gov.br)",
+    url: "https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2026/dezembro/fundacentro-realiza-xiii-semana-da-pesquisa"
+  },
+  {
+    data: "2026-12-14",
+    categoria: "Jornada",
+    titulo: "Escala 5x2 começa em 16 de dezembro: 42 horas e duas folgas",
+    resumo: "A partir de 16 de dezembro de 2026, a jornada normal cai de 44 para 42 horas semanais, sem redução de salário, com dois dias de repouso remunerado. Em dezembro de 2027, o limite passa a 40 horas. O STF manteve o início da transição.",
+    fonte: "UOL Economia",
+    url: "https://economia.uol.com.br/noticias/redacao/2026/12/14/escala-5x2-comeca-nesta-semana-veja-regras-para-salario-folgas-e-plantoes.htm"
+  },
+  {
+    data: "2026-12-14",
+    categoria: "Fiscalização",
+    titulo: "Operação resgata 29 trabalhadores de pedreiras e da construção civil no RN",
+    resumo: "Força-tarefa do MPT, da Auditoria-Fiscal do Trabalho, da Polícia Federal e da DPU resgatou trabalhadores em condições degradantes em quatro municípios do Rio Grande do Norte. Em Natal, riscos de acidente levaram à interdição de andaime e ao embargo de obra.",
+    fonte: "Ministério Público do Trabalho — RN",
+    url: "https://www.prt21.mpt.mp.br/procuradorias/prt-natal/1407-operacao-conjunta-resgata-29-trabalhadores-de-pedreiras-e-da-construcao-civil-no-rn"
+  },
+  {
+    data: "2026-12-14",
+    categoria: "Acidentes",
+    titulo: "Queda de torre de transmissão mata seis trabalhadores no Norte de Minas",
+    resumo: "Seis trabalhadores morreram em 9 de dezembro na queda de uma torre de transmissão em montagem, na divisa entre Engenheiro Navarro e Bocaiúva. Auditores-fiscais iniciaram vistoria nas obras e o MTE apura as causas; ainda não há conclusão oficial.",
+    fonte: "Blog GNRx",
+    url: "https://www.gnrx.com.br/blog/queda-de-torre-de-transmissao-mata-seis-no-norte-de-minas"
+  },
+  {
+    data: "2026-12-13",
+    categoria: "NR-1",
+    titulo: "Multa da NR-1 por riscos psicossociais segue suspensa no STF; obrigação continua",
+    resumo: "O STF suspendeu temporariamente multas e sanções ligadas aos itens de risco psicossocial da NR-1, mas não suspendeu a norma: identificar, avaliar e controlar esses riscos no PGR continua obrigatório. A prorrogação atual termina no fim de dezembro de 2026, salvo nova decisão.",
+    fonte: "Portal Sigilo",
+    url: "https://portalsigilo.com.br/blog/nr-1-multa-suspensa-stf"
+  },
+  {
+    data: "2026-12-11",
+    categoria: "NRs",
+    titulo: "CTPP aprova mudanças na NR-18 e na NR-38 e define agenda 2027-2028",
+    resumo: "A Comissão Tripartite Paritária Permanente aprovou alterações técnicas na NR-38 (calçados de segurança na limpeza urbana) e na NR-18 (argamassadeiras e instalações elétricas na construção), prorrogou por seis meses o prazo de cabines em máquinas de pavimentação e fechou as prioridades normativas de 2027 e 2028. Os textos ainda serão publicados por portaria no Diário Oficial.",
+    fonte: "Ministério do Trabalho e Emprego (gov.br)",
+    url: "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/ctpp-aprova-mudancas-em-normas-de-seguranca-e-saude-no-trabalho"
+  },
+  {
+    data: "2026-12-07",
+    categoria: "Fundacentro",
+    titulo: "Nota técnica propõe grau máximo de risco para atividades com potencial de grandes acidentes",
+    resumo: "A Nota Técnica nº 2/2026 da Fundacentro propõe classificar no grau de risco 4 da NR-4 atividades com potencial de acidentes ampliados, como petróleo e gás, minério de ferro, químicos, explosivos e combustíveis. O estudo subsidia a revisão do Anexo I da NR-4, que ajuda a dimensionar o Sesmt.",
+    fonte: "Fundacentro (gov.br)",
+    url: "https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2026/dezembro/nota-tecnica-propoe-grau-maximo-de-risco-para-atividades-com-potencial-de-grandes-acidentes"
+  },
+  {
+    data: "2026-12-04",
+    categoria: "Portarias",
+    titulo: "Portaria MTE nº 2.141/2026 regulamenta regimes especiais e altera a NR-17",
+    resumo: "Publicada em 3 de dezembro, a portaria trata da jornada e do repouso em regimes especiais e de trabalhadores fora da base contratual. Também altera o Anexo II da NR-17: no teleatendimento, compensação de até 7h12 por dia e 36h semanais no primeiro ano da transição, com duas folgas.",
+    fonte: "Ministério do Trabalho e Emprego (gov.br)",
+    url: "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais"
+  },
+  {
+    data: "2026-11-23",
+    categoria: "Portarias",
+    titulo: "Portaria MTE nº 2.041/2026 detalha a escala 5x2 e manda rever o PGR",
+    resumo: "A portaria regulamenta a Emenda Constitucional nº 141/2026: dois repousos semanais, 42 horas a partir de 16 de dezembro e divisor 210. Para a SST, o ponto central é que prorrogação ou compensação de jornada deve considerar os riscos ocupacionais e, quando cabível, atualizar o PGR nos termos da NR-1.",
+    fonte: "Ministério do Trabalho e Emprego (gov.br)",
+    url: "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+  }
+];

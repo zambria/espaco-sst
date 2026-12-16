@@ -5,6 +5,14 @@ window.NOTICIAS = [
   {
     data: "2026-12-16",
     categoria: "Jornada",
+    titulo: "MTE lança canal da 5x2 e aponta 46,4% dos acordos ainda incompatíveis",
+    resumo: "No primeiro dia da jornada de 42 horas, o Ministério do Trabalho e Emprego lançou um site oficial com a Emenda Constitucional nº 141/2026, decretos, portarias e a decisão do STF, além de orientações para trabalhadores e empresas. Segundo o levantamento apresentado pelo ministro Luiz Marinho, 17.365 dos 37.405 acordos e convenções coletivas vigentes (46,4%) ainda têm cláusulas incompatíveis com a nova regra; a indústria concentra o maior número, com 4.950. Quem mantiver 44 horas semanais deverá pagar duas horas extras por semana, e a Inspeção do Trabalho atuará de forma orientadora e educativa nesta fase de adaptação.",
+    fonte: "UOL Economia",
+    url: "https://economia.uol.com.br/noticias/redacao/2026/12/16/ministerio-do-trabalho-lanca-plataforma-sobre-a-nova-jornada-5x2.ghtm"
+  },
+  {
+    data: "2026-12-16",
+    categoria: "Jornada",
     titulo: "Escala 5x2 começa hoje: STF manteve o início e a jornada cai para 42 horas",
     resumo: "Por 8 votos a 2, o STF manteve o cronograma da Emenda Constitucional nº 141/2026: a partir de hoje, a jornada semanal máxima cai de 44 para 42 horas, com dois dias de descanso remunerado e sem corte de salário. Sem acordo coletivo firmado até 15 de dezembro, as 42 horas podem ser distribuídas em cinco dias de até 8h24, sem hora extra pelos 24 minutos, até 15 de dezembro de 2027. Em dezembro de 2027, o limite passa a 40 horas.",
     fonte: "UOL Notícias",

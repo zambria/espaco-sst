@@ -26,6 +26,7 @@ function paginaInicio(){
     cartaoLink("#/simulacoes","🦺 Simulações na empresa","Situações reais do dia a dia do profissional de SST: você decide, e recebe o retorno na hora.")+
     cartaoLink("#/siglas","🔤 Glossário de siglas","PGR, GRO, PCMSO, CIPA, ASO... as siglas da área explicadas em uma frase cada.")+
     cartaoLink("#/posts","📰 Posts diários","Atualizações das normas e temas práticos de SST, um post novo por dia.")+
+    cartaoLink("#/equipamentos","🦺 Equipamentos de SST","Curadoria de EPIs com CA para conhecer e comparar — a compra é no site do distribuidor.")+
     cartaoLink("#/noticias","🗞️ Notícias de SST","Portarias, alterações de NRs, fiscalização e debates da área, atualizados três vezes ao dia, sempre com a fonte.")+
   '</div>'+
   ((window.NOTICIAS||[]).length?'<h2>Notícias recentes de SST</h2>'+window.NOTICIAS.slice(0,3).map(cartaoNoticia).join("")+'<p><a href="#/noticias">Todas as notícias →</a></p>':"")+
@@ -385,6 +386,22 @@ function paginaNoticias(){
   '<p class="meta">Resumo de estudo a partir das fontes citadas. Para decisão e cumprimento, vale sempre o texto oficial publicado no Diário Oficial da União e nos canais do MTE.</p>';
 }
 
+function cartaoEquipamento(e){
+  return '<article class="cartao"><p class="post-meta">'+esc(e.categoria)+' · CA '+esc(e.ca)+'</p>'+
+  '<h3><a href="'+esc(e.url)+'" target="_blank" rel="noopener">'+esc(e.nome)+'</a></h3><p>'+esc(e.uso)+'</p>'+
+  '<p class="meta">'+esc(e.preco)+' · '+esc(e.distribuidor)+' · preço consultado em '+dataBR(e.consulta)+'</p>'+
+  '<p><a href="'+esc(e.url)+'" target="_blank" rel="noopener">Ver no distribuidor ↗</a></p></article>';
+}
+function paginaEquipamentos(){
+  titulo("Equipamentos de SST");
+  var cats=[];
+  (window.EQUIPAMENTOS||[]).forEach(function(e){if(cats.indexOf(e.categoria)<0)cats.push(e.categoria);});
+  main.innerHTML='<h1>Equipamentos de SST</h1>'+
+  '<p class="lead">Curadoria de EPIs para conhecer, comparar e entender para que serve cada um. <strong>O Espaço SST não vende estes produtos:</strong> o link leva ao site do distribuidor, que responde pela venda, entrega, nota fiscal e troca.</p>'+
+  '<p>Antes de comprar, confira o <strong>CA (Certificado de Aprovação)</strong> e a especificação na página do distribuidor e se o equipamento é o indicado para o risco da atividade. EPI certo depende da avaliação do risco — esta página é material de estudo e não substitui profissional habilitado nem o PGR da empresa. Preços consultados em 15/12/2026 e sujeitos a mudança.</p>'+
+  cats.map(function(c){return '<h2>'+esc(c)+'</h2><div class="grade">'+(window.EQUIPAMENTOS||[]).filter(function(e){return e.categoria===c;}).map(cartaoEquipamento).join("")+'</div>';}).join("");
+}
+
 document.addEventListener('toggle',function(e){
   if(e.target.classList&&e.target.classList.contains('comentarios-ep')&&e.target.open)montarComentarios();
 },true);
@@ -441,6 +458,7 @@ function rota(){
   else if(partes[0]==="aula")paginaAula(partes[1]);
   else if(partes[0]==="posts")paginaPosts();
   else if(partes[0]==="noticias")paginaNoticias();
+  else if(partes[0]==="equipamentos")paginaEquipamentos();
   else if(partes[0]==="post")paginaPost(partes[1]);
   else if(partes[0]==="sobre")paginaSobre();
   else paginaNaoEncontrada();

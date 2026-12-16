@@ -3,6 +3,14 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-16",
+    categoria: "Jornada",
+    titulo: "Escala 5x2 começa hoje: STF manteve o início e a jornada cai para 42 horas",
+    resumo: "Por 8 votos a 2, o STF manteve o cronograma da Emenda Constitucional nº 141/2026: a partir de hoje, a jornada semanal máxima cai de 44 para 42 horas, com dois dias de descanso remunerado e sem corte de salário. Sem acordo coletivo firmado até 15 de dezembro, as 42 horas podem ser distribuídas em cinco dias de até 8h24, sem hora extra pelos 24 minutos, até 15 de dezembro de 2027. Em dezembro de 2027, o limite passa a 40 horas.",
+    fonte: "UOL Notícias",
+    url: "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/stf-tem-maioria-para-transicao-a-escala-5x2-comecar-na-quarta-feira.ghtm"
+  },
+  {
     data: "2026-12-15",
     categoria: "Fiscalização",
     titulo: "MTE investiga condições de trabalho em barco que naufragou no RS",
@@ -52,11 +60,27 @@ window.NOTICIAS = [
   },
   {
     data: "2026-12-11",
+    categoria: "Portarias",
+    titulo: "Portaria MTE nº 2.184/2026 estende a compensação de folgas a mais categorias",
+    resumo: "Publicada em 11 de dezembro, a portaria altera as Portarias MTE nº 2.041 e nº 2.141/2026: outras categorias podem adotar, por acordo ou convenção coletiva, a compensação dos dois repousos quando as condições técnicas ou operacionais impedirem, temporariamente, as duas folgas na mesma semana, em janela de 180 dias. Também fixa o repouso do trabalhador avulso em acréscimo de 19,05% por engajamento até 15 de dezembro de 2027 e de 20% depois disso.",
+    fonte: "Ministério do Trabalho e Emprego (gov.br)",
+    url: "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/portaria-do-mte-estende-a-mais-categorias-a-compensacao-de-folgas"
+  },
+  {
+    data: "2026-12-11",
     categoria: "NRs",
     titulo: "CTPP aprova mudanças na NR-18 e na NR-38 e define agenda 2027-2028",
     resumo: "A Comissão Tripartite Paritária Permanente aprovou alterações técnicas na NR-38 (calçados de segurança na limpeza urbana) e na NR-18 (argamassadeiras e instalações elétricas na construção), prorrogou por seis meses o prazo de cabines em máquinas de pavimentação e fechou as prioridades normativas de 2027 e 2028. Os textos ainda serão publicados por portaria no Diário Oficial.",
     fonte: "Ministério do Trabalho e Emprego (gov.br)",
     url: "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/ctpp-aprova-mudancas-em-normas-de-seguranca-e-saude-no-trabalho"
+  },
+  {
+    data: "2026-12-08",
+    categoria: "Prevenção",
+    titulo: "MTE lança a CANPAT Construção 2027, com foco em pequenas e médias obras",
+    resumo: "A campanha de prevenção de acidentes na construção prevê dez lives nacionais em 2027, uma por mês entre fevereiro e novembro, traduzindo as exigências da NR-18 em orientações práticas para pequenas e médias obras. O público inclui pequenos construtores, mestres de obras, MEIs, estudantes e profissionais de SST.",
+    fonte: "Ministério do Trabalho e Emprego (gov.br)",
+    url: "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/mte-lanca-canpat-construcao-2027-para-reforcar-a-prevencao-de-acidentes-em-pequenas-e-medias-obras"
   },
   {
     data: "2026-12-07",

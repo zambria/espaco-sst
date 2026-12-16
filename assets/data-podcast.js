@@ -815,6 +815,13 @@ window.PODCAST_SERIES = [
     descricao: "Bate-papo livre sobre o que move a Segurança e Saúde no Trabalho: portarias, debates da área, cultura de prevenção e os temas do momento, com exemplos práticos.",
     episodios: [
       {
+        titulo: "SST em Conversa 04: um número de um a quatro pode mudar a equipe de segurança — grau de risco, NR-4 e o futuro do SESMT",
+        duracao: "30min28s",
+        data: "2026-12-16",
+        descricao: "Como o grau de risco de 1 a 4, no Anexo I da NR-4, dimensiona o SESMT e muda a estrutura de prevenção de uma empresa: o que já vale hoje, o que as Notas Técnicas da Fundacentro propõem para atividades com potencial de acidentes ampliados e substâncias cancerígenas, e a distância entre a tabela e a prática.",
+        partes: ["audio-longo/conversa-04.parte1.b64.txt", "audio-longo/conversa-04.parte2.b64.txt", "audio-longo/conversa-04.parte3.b64.txt", "audio-longo/conversa-04.parte4.b64.txt"]
+      },
+      {
         titulo: "SST em Conversa 03: calor extremo não é só desconforto — verão, NR-9 e o direito à sombra e à água fresca",
         duracao: "28min04s",
         data: "2026-12-15",

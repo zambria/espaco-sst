@@ -381,7 +381,16 @@ function cartaoNoticia(n){
 
 function paginaNoticias(){
   titulo("Notícias de SST");
-  main.innerHTML='<h1>Notícias de SST</h1><p class="lead">Portarias do Ministério do Trabalho e Emprego, alterações das Normas Regulamentadoras, fiscalização, Fundacentro e os debates que mexem com a área — atualizado três vezes ao dia, sempre com link para a fonte. Fonte oficial principal: a página de <a href=\"https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/areas-de-atuacao/seguranca-e-saude-no-trabalho\" target=\"_blank\" rel=\"noopener\">Segurança e Saúde no Trabalho do gov.br (MTE)</a>.</p>'+
+  main.innerHTML='<h1>Notícias de SST</h1><p class="lead">Portarias do Ministério do Trabalho e Emprego, alterações das Normas Regulamentadoras, fiscalização, Fundacentro e os debates que mexem com a área — atualizado três vezes ao dia, sempre com link para a fonte.</p>'+
+  '<h2>Fontes oficiais</h2><p>'+
+  '<a href="https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/areas-de-atuacao/seguranca-e-saude-no-trabalho" target="_blank" rel="noopener">gov.br/MTE</a> · '+
+  '<a href="https://www.in.gov.br" target="_blank" rel="noopener">Diário Oficial da União</a> · '+
+  '<a href="https://www.gov.br/fundacentro/pt-br" target="_blank" rel="noopener">Fundacentro</a> · '+
+  '<a href="https://mpt.mp.br" target="_blank" rel="noopener">MPT</a> · '+
+  '<a href="https://protecao.com.br" target="_blank" rel="noopener">Revista Proteção</a> · '+
+  '<a href="https://www.anamt.org.br" target="_blank" rel="noopener">ANAMT</a> · '+
+  '<a href="https://abho.org.br" target="_blank" rel="noopener">ABHO</a> · '+
+  '<a href="https://www.ilo.org/pt-pt/regions-and-countries/latin-america-and-caribbean/brasil" target="_blank" rel="noopener">OIT Brasil</a></p>'+
   ((window.NOTICIAS||[]).length?(window.NOTICIAS||[]).map(cartaoNoticia).join(""):'<p>Nenhuma notícia publicada ainda.</p>')+
   '<p class="meta">Resumo de estudo a partir das fontes citadas. Para decisão e cumprimento, vale sempre o texto oficial publicado no Diário Oficial da União e nos canais do MTE.</p>';
 }

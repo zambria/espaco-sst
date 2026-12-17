@@ -4,6 +4,14 @@
 window.NOTICIAS = [
   {
     data: "2026-12-16",
+    categoria: "NR-20",
+    titulo: "MTE aprova revisão da NR-20 para operações com caminhões-tanque",
+    resumo: "O Ministério do Trabalho e Emprego publicou em 16 de dezembro o relatório de Análise de Impacto Regulatório da NR-20, aprovando revisar a norma para criar requisitos específicos de segurança e saúde no carregamento e descarregamento de combustíveis com caminhões-tanque. O estudo aponta exposição dos motoristas a vapores de combustíveis, inclusive benzeno, contato dérmico, esforço físico e riscos de transbordamento, incêndio e explosão. A proposta prevê regras de gerenciamento de riscos, acompanhamento médico e definição de responsabilidades entre as empresas envolvidas, além de capacitação de auditores-fiscais e campanhas educativas. Ainda não há data para a mudança valer: o tema está programado para a reunião da CTPP de setembro de 2027.",
+    fonte: "Revista Proteção",
+    url: "https://protecao.com.br/destaque/nr-20-mte-aprova-revisao-para-operacoes-com-caminhoes-tanque/"
+  },
+  {
+    data: "2026-12-16",
     categoria: "Fiscalização",
     titulo: "Obra de ampliação da ETA de São Roque é interditada por falhas graves de segurança",
     resumo: "O Sintaema interditou nesta quarta-feira (16) a obra de ampliação da Estação de Tratamento de Água de São Roque (SP) após flagrar trabalhador sob o raio de ação de uma retroescavadeira, equipamento próximo à borda da escavação e vala com mais de 1,25 metro sem escoramento nem contenção dos taludes, além de escada de acesso irregular. A Cipa acompanha o caso, e a retomada depende da correção das irregularidades; o sindicato cobrou da Sabesp, como contratante, a fiscalização do cumprimento das Normas Regulamentadoras mesmo com serviço terceirizado.",

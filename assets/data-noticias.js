@@ -3,6 +3,22 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-17",
+    categoria: "Fiscalização",
+    titulo: "BYD rompe com terceirizada em Camaçari após denúncias de jornada de até 81 horas e acidentes sem CAT",
+    resumo: "A BYD rescindiu o contrato com a Falcão Engenharia, responsável por parte das obras de expansão do complexo de Camaçari (BA), e paralisou temporariamente as frentes da construtora, dando 48 horas para solucionar as pendências. As denúncias dos trabalhadores chineses incluem jornadas de até 80 ou 81 horas semanais, alojamentos superlotados e acidentes sem emissão da Comunicação de Acidente de Trabalho (CAT), ainda sob apuração. A Auditoria-Fiscal do Trabalho investiga indícios de adoecimento, exposição a riscos, assédio e retenção de documentos no canteiro e na fábrica, e o MPT na Bahia acompanha possíveis irregularidades de saúde e segurança. Os três operários que protestaram no telhado em 11 de dezembro foram localizados em Sergipe e levados de volta a Camaçari em 16 de dezembro para serem ouvidos.",
+    fonte: "Brasil do Trecho",
+    url: "https://brasildotrecho.com.br/2026/12/byd-rompe-contrato-terceirizada-protesto-trabalhadores-chineses-camacari/"
+  },
+  {
+    data: "2026-12-16",
+    categoria: "Fiscalização",
+    titulo: "Acordo com o MPT estabelece 33 medidas de SST em unidades de saúde do Amazonas",
+    resumo: "O Ministério Público do Trabalho e o Estado do Amazonas firmaram acordo judicial com 33 obrigações para adequar a saúde e a segurança no Hospital e Pronto-Socorro da Criança Zona Sul e no SPA São Raimundo, em Manaus. Entre as medidas estão implantar o PGR, constituir SESMT e CIPA, fornecer EPIs gratuitos com registro do CA, realizar exames ocupacionais com emissão de ASOs, prevenir riscos biológicos e acidentes com perfurocortantes e fiscalizar as terceirizadas. Na proteção radiológica, haverá plano aprovado pela CNEN, profissional habilitado por área e dosimetria mensal dos trabalhadores expostos. O descumprimento gera multa de R$ 30 mil por obrigação, renovável mensalmente; o acordo vale a partir da homologação judicial.",
+    fonte: "Ministério Público do Trabalho — AM/RR",
+    url: "https://www.prt11.mpt.mp.br/procuradorias/prt-manaus/2190-acordo-com-o-mpt-estabelece-33-medidas-para-proteger-trabalhadores-de-unidades-de-saude-do-amazonas"
+  },
+  {
     data: "2026-12-16",
     categoria: "NR-20",
     titulo: "MTE aprova revisão da NR-20 para operações com caminhões-tanque",

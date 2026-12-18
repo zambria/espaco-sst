@@ -4,6 +4,22 @@
 window.NOTICIAS = [
   {
     data: "2026-12-18",
+    categoria: "Fiscalização",
+    titulo: "Trecho da Ponte do Futuro embargado após morte de operário é liberado na Paraíba",
+    resumo: "A Superintendência Regional do Trabalho e Emprego liberou o trecho da obra da Ponte do Futuro, na Grande João Pessoa, embargado desde 24 de setembro após a queda de uma estrutura metálica que matou um montador e feriu outros dois trabalhadores em Cabedelo. Segundo a superintendência, foram instalados guarda-corpos e os acessos operacionais foram regularizados. No embargo, a Auditoria-Fiscal do Trabalho havia apontado ausência ou inadequação de proteção contra quedas, problemas de ancoragem, irregularidades em andaimes e escadas, plataformas flutuantes sem proteção adequada e falta de coletes salva-vidas em quantidade suficiente, com risco de morte considerado provável no trabalho em altura sobre a água. O DER informou que a obra segue em ritmo acelerado e que um novo prazo de conclusão ainda será divulgado.",
+    fonte: "The Insider (com informações da TV Cabo Branco)",
+    url: "https://www.theinsider.com.br/brasil/trecho-da-obra-da-ponte-do-futuro-embargado-apos-morte-de-operario-e-liberado"
+  },
+  {
+    data: "2026-12-18",
+    categoria: "Fiscalização",
+    titulo: "Sindipetro-RJ cobra comissões de investigação de acidentes no Complexo Boaventura",
+    resumo: "O Sindipetro-RJ cobrou da Petrobras a instauração imediata de comissão de investigação sobre a morte do trabalhador terceirizado Willames da Silva Santos, de 34 anos, em agosto, após colisão de motocicleta com um cavalo na estrada de acesso à portaria do Complexo de Energias Boaventura. Segundo o sindicato, a empresa não pretende abrir a comissão por considerar o caso acidente de trajeto, enquanto a entidade sustenta que se trata de acidente típico de trabalho, por ter ocorrido em via administrada pela Petrobras. O sindicato afirma ter denunciado o caso ao Ministério do Trabalho e reforçado o pedido por ofício nesta semana, e cita ainda outras ocorrências sem investigação conhecida, como a queda de piso suspenso no CIC, sem CAT recebida pela entidade.",
+    fonte: "Sindipetro-RJ",
+    url: "https://sindipetro.org.br/petrobras-nao-abre-comissoes-de-investigacao-sobre-acidentes-um-deles-com-morte-no-boaventura/"
+  },
+  {
+    data: "2026-12-18",
     categoria: "Acidentes",
     titulo: "Trabalhador morre atingido por tronco durante corte de árvores em Alegrete (RS)",
     resumo: "Um trabalhador de 44 anos morreu na quinta-feira (17) ao ser atingido por um tronco derrubado por um colega de equipe durante o corte de árvores em uma propriedade rural na localidade de São João, a cerca de 50 quilômetros de Alegrete (RS), ficando prensado contra uma pedra. O Corpo de Bombeiros percorreu mais de um quilômetro de mata até a vítima, que morreu durante o trajeto para atendimento. Não foram divulgados quem contratou a equipe nem se havia registro em carteira; a Polícia Civil apura as circunstâncias e ouviria o colega de equipe.",

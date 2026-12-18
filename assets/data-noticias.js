@@ -4,6 +4,30 @@
 window.NOTICIAS = [
   {
     data: "2026-12-18",
+    categoria: "NRs",
+    titulo: "CTPP traz pautas sobre escala 5x2 e NRs 18 e 38",
+    resumo: "A Fundacentro detalhou a última reunião da Comissão Tripartite Paritária Permanente (CTPP) de 2026, realizada em 8 e 9 de dezembro em Brasília, com debates sobre a escala 5x2 e itens das NRs 18 e 38. Na NR-18, a CTPP deliberou prazo de 18 meses para a proteção de argamassadeiras já em operação e de três a seis meses para equipamentos novos, além da nova redação do item 18.10.1.2.1, que exige proteção contra correntes residuais por dispositivo diferencial residual (DR) ou equivalente nos circuitos de máquinas estacionárias. Na NR-38, foi deliberada redação mais ampla para calçados de proteção na limpeza urbana, com oito meses para implementação. A matéria também traz a agenda regulatória de 2027, com pautas como NR-01, NR-04 e NR-22 em março; NR-15, NR-31 e anexos de químicos em junho; revisão geral da NR-11 e da NR-20 em setembro; e calor, NR-6, NR-09 e NR-15 em dezembro.",
+    fonte: "Fundacentro",
+    url: "https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2026/dezembro/ctpp-traz-pautas-sobre-escala-5x2-e-nrs-18-e-38"
+  },
+  {
+    data: "2026-12-18",
+    categoria: "Fiscalização",
+    titulo: "Auditoria-Fiscal do Trabalho e Polícia Federal vistoriam alojamentos de trabalhadores chineses da BYD em Camaçari",
+    resumo: "A Auditoria-Fiscal do Trabalho e a Polícia Federal fiscalizaram nesta sexta-feira (18) os alojamentos de trabalhadores chineses da obra do complexo industrial da BYD em Camaçari (BA), entrando nos locais onde dormem, se alimentam e lavam roupas, e ouviram cerca de 15 trabalhadores. No mesmo dia, outro grupo de dez funcionários procurou o Sindticcc, que acompanha denúncias de jornadas de até 80 horas semanais, ameaças e atrasos salariais. A BYD informou que os trabalhadores são da construção civil, contratados pela terceirizada Falcão Engenharia, cujo contrato foi rescindido, e que as obras sob responsabilidade da empresa foram paralisadas temporariamente. A Auditoria-Fiscal já investigava as denúncias desde quarta-feira (16).",
+    fonte: "TV Fênix Bahia (com informações do g1 Bahia)",
+    url: "https://www.tvfenixbahia.com.br/news/viewAuto/auditoria-fiscal-do-trabalho-e-policia-federal-vao-ate-alojamentos-de-funcionarios-chineses-da-byd-na-bahia"
+  },
+  {
+    data: "2026-12-18",
+    categoria: "Fiscalização",
+    titulo: "MPT-MS irá investigar condições de trabalho na comunidade Guató, em Corumbá",
+    resumo: "O Ministério Público do Trabalho em Mato Grosso do Sul instaurou dois procedimentos para investigar as condições de trabalho de profissionais da saúde, do saneamento e da educação indígena na Aldeia Uberaba, na Terra Indígena do Povo Guató, a cerca de 350 quilômetros de Corumbá. A apuração sobre saúde e saneamento vai examinar infraestrutura, alojamentos, instalações sanitárias, segurança das instalações elétricas, fornecimento de equipamentos de proteção e exposição a riscos ocupacionais, tendo como investigada a Agência Brasileira de Apoio à Gestão do SUS. O segundo procedimento, voltado aos profissionais da educação indígena, apura alojamentos, condições sanitárias e conforto térmico nos espaços de descanso e nas salas de aula, com a Secretaria de Estado de Educação como investigada.",
+    fonte: "Ministério Público do Trabalho — MS",
+    url: "https://www.prt24.mpt.mp.br/2-uncategorised/2379-escuta-do-povo-guato-de-corumba-realizada-pelo-mpt-ms-expoe-isolamento-e-ausencia-de-saude-e-educacao"
+  },
+  {
+    data: "2026-12-18",
     categoria: "Fiscalização",
     titulo: "Trecho da Ponte do Futuro embargado após morte de operário é liberado na Paraíba",
     resumo: "A Superintendência Regional do Trabalho e Emprego liberou o trecho da obra da Ponte do Futuro, na Grande João Pessoa, embargado desde 24 de setembro após a queda de uma estrutura metálica que matou um montador e feriu outros dois trabalhadores em Cabedelo. Segundo a superintendência, foram instalados guarda-corpos e os acessos operacionais foram regularizados. No embargo, a Auditoria-Fiscal do Trabalho havia apontado ausência ou inadequação de proteção contra quedas, problemas de ancoragem, irregularidades em andaimes e escadas, plataformas flutuantes sem proteção adequada e falta de coletes salva-vidas em quantidade suficiente, com risco de morte considerado provável no trabalho em altura sobre a água. O DER informou que a obra segue em ritmo acelerado e que um novo prazo de conclusão ainda será divulgado.",
@@ -33,6 +57,14 @@ window.NOTICIAS = [
     resumo: "Um trabalhador morreu na tarde de quinta-feira (17) após cair de cerca de 10 metros de altura dentro de uma empresa na Rua Pedro Wanzuita, em Itajaí (SC), onde fazia manutenção nas luminárias do local. O Corpo de Bombeiros foi acionado por volta das 14h e encontrou a vítima inconsciente e sem sinais vitais; apesar das manobras de reanimação, com apoio do Samu, a morte foi confirmada no local. Polícia Militar e Polícia Científica foram acionadas e as circunstâncias do acidente deverão ser apuradas.",
     fonte: "SCTODODIA",
     url: "https://sctd.com.br/seguranca/trabalhador-morre-apos-cair-de-telhado-de-aproximadamente-10-metros-em-itajai/"
+  },
+  {
+    data: "2026-12-17",
+    categoria: "Acidentes",
+    titulo: "Trabalhador de 21 anos morre após soterramento durante obra em Cravinhos (SP)",
+    resumo: "Um trabalhador de 21 anos morreu na quinta-feira (17) após ser soterrado durante um serviço de escavação com escavadeira em uma empresa às margens da rodovia Anhanguera, em Cravinhos, na região de Ribeirão Preto. Corpo de Bombeiros, equipes da concessionária da rodovia e da prefeitura atuaram no resgate, encerrado ainda pela manhã, mas a vítima não resistiu. Entre as hipóteses levantadas estão o tombamento da escavadeira em uma vala e o deslizamento de terra sobre o trabalhador; a perícia esteve no local e a dinâmica do acidente ainda não tinha confirmação oficial, nem o nome da vítima havia sido divulgado.",
+    fonte: "Portal RPSP",
+    url: "https://www.portalrpsp.com.br/noticia/trabalhador-de-21-anos-morre-apos-soterramento-durante-obra-em-cravinhos"
   },
   {
     data: "2026-12-17",

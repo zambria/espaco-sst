@@ -4,11 +4,27 @@
 window.NOTICIAS = [
   {
     data: "2026-12-17",
+    categoria: "NR-17",
+    titulo: "NR-17, cinco anos depois: o que revelam 12.511 autos de infração de ergonomia",
+    resumo: "Levantamento de autores da ABERGO e do MTE, a partir do Sistema Auditor, reuniu 12.511 autos de infração confirmados da NR-17 entre 3 de janeiro de 2022 e 14 de novembro de 2026, média de 214 por mês. Três ementas concentram 34,1% dos autos e o capítulo mais autuado é o 17.3, da avaliação das situações de trabalho, com 28%: deixar de realizar a AEP (1.404 autos) e deixar de realizar a AET ou fazê-la sem as etapas obrigatórias (1.345) somam 22% de toda a base. A ementa mais autuada é a dos assentos, com 1.516 autos; levantamento e transporte manual de cargas respondem por 8,4%. A redação atual da NR-17, da Portaria MTP nº 423/2021, completa cinco anos de vigência em 3 de janeiro de 2027.",
+    fonte: "Revista Proteção",
+    url: "https://protecao.com.br/noticias/geral/nr-17-cinco-anos-depois-o-que-revelam-12-511-autos-de-infracao-de-ergonomia/"
+  },
+  {
+    data: "2026-12-17",
     categoria: "Fiscalização",
     titulo: "BYD rompe com terceirizada em Camaçari após denúncias de jornada de até 81 horas e acidentes sem CAT",
     resumo: "A BYD rescindiu o contrato com a Falcão Engenharia, responsável por parte das obras de expansão do complexo de Camaçari (BA), e paralisou temporariamente as frentes da construtora, dando 48 horas para solucionar as pendências. As denúncias dos trabalhadores chineses incluem jornadas de até 80 ou 81 horas semanais, alojamentos superlotados e acidentes sem emissão da Comunicação de Acidente de Trabalho (CAT), ainda sob apuração. A Auditoria-Fiscal do Trabalho investiga indícios de adoecimento, exposição a riscos, assédio e retenção de documentos no canteiro e na fábrica, e o MPT na Bahia acompanha possíveis irregularidades de saúde e segurança. Os três operários que protestaram no telhado em 11 de dezembro foram localizados em Sergipe e levados de volta a Camaçari em 16 de dezembro para serem ouvidos.",
     fonte: "Brasil do Trecho",
     url: "https://brasildotrecho.com.br/2026/12/byd-rompe-contrato-terceirizada-protesto-trabalhadores-chineses-camacari/"
+  },
+  {
+    data: "2026-12-16",
+    categoria: "NR-1",
+    titulo: "STF prorroga por mais 90 dias a suspensão das multas da NR-1 sobre riscos psicossociais",
+    resumo: "O ministro André Mendonça, relator no STF das três ações que contestam as regras da NR-1 sobre fatores de risco psicossocial relacionados ao trabalho (ADPFs 1316, 1340 e 1333), prorrogou por mais 90 dias a suspensão de multas e outras sanções, atendendo a pedido da Confenen. A nova suspensão começa a valer em 23 de dezembro e vai até março de 2027. A controvérsia segue em tentativa de conciliação: a tomada de subsídios da Sejan/AGU terminou em 2 de dezembro e, até 15 de dezembro, o material sistematizado ainda não havia sido enviado ao STF. A obrigação de identificar, avaliar e controlar os riscos psicossociais no PGR continua valendo; o que segue suspenso é a punição.",
+    fonte: "JOTA, republicado por Servelatti & Sanchez",
+    url: "https://advogadoembirigui.com.br/jota-jornalismo-feedmendonca-prorroga-suspensao-de-multas-por-descumprimento-de-norma-sobre-saude-mentallucas-mendes/"
   },
   {
     data: "2026-12-16",

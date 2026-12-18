@@ -3,6 +3,30 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-18",
+    categoria: "Acidentes",
+    titulo: "Trabalhador morre atingido por tronco durante corte de árvores em Alegrete (RS)",
+    resumo: "Um trabalhador de 44 anos morreu na quinta-feira (17) ao ser atingido por um tronco derrubado por um colega de equipe durante o corte de árvores em uma propriedade rural na localidade de São João, a cerca de 50 quilômetros de Alegrete (RS), ficando prensado contra uma pedra. O Corpo de Bombeiros percorreu mais de um quilômetro de mata até a vítima, que morreu durante o trajeto para atendimento. Não foram divulgados quem contratou a equipe nem se havia registro em carteira; a Polícia Civil apura as circunstâncias e ouviria o colega de equipe.",
+    fonte: "O Bairrista",
+    url: "https://obairrista.news/materia/alegrete-trabalhador-de-44-anos-morre-atingido-por-arvore-em-corte-na-zona-rural-084d94"
+  },
+  {
+    data: "2026-12-18",
+    categoria: "Acidentes",
+    titulo: "Trabalhador morre após cair de telhado de cerca de 10 metros em Itajaí (SC)",
+    resumo: "Um trabalhador morreu na tarde de quinta-feira (17) após cair de cerca de 10 metros de altura dentro de uma empresa na Rua Pedro Wanzuita, em Itajaí (SC), onde fazia manutenção nas luminárias do local. O Corpo de Bombeiros foi acionado por volta das 14h e encontrou a vítima inconsciente e sem sinais vitais; apesar das manobras de reanimação, com apoio do Samu, a morte foi confirmada no local. Polícia Militar e Polícia Científica foram acionadas e as circunstâncias do acidente deverão ser apuradas.",
+    fonte: "SCTODODIA",
+    url: "https://sctd.com.br/seguranca/trabalhador-morre-apos-cair-de-telhado-de-aproximadamente-10-metros-em-itajai/"
+  },
+  {
+    data: "2026-12-17",
+    categoria: "Fiscalização",
+    titulo: "MPT, Fundacentro e SRTE-AM inspecionam a Videolar-Innova após vazamento de estireno",
+    resumo: "O Ministério Público do Trabalho no Amazonas e Roraima, a Fundacentro e a Superintendência Regional do Trabalho no Amazonas inspecionaram em 15 de dezembro as instalações da Videolar-Innova, no Distrito Industrial de Manaus, na investigação do acidente industrial de julho de 2026, quando um tanque de estireno superaqueceu e liberou vapores na atmosfera. A diligência verificou possíveis causas, o funcionamento do processo industrial e as melhorias de segurança implementadas desde o episódio. A investigação do MPT segue em andamento, com apoio técnico da Fundacentro, análise de documentos e oitiva de testemunhas.",
+    fonte: "Ministério Público do Trabalho — AM/RR",
+    url: "https://www.prt11.mpt.mp.br/procuradorias/prt-manaus/2191-mpt-fundacentro-e-srte-am-realizam-inspecao-na-videolar-innova-para-investigar-causas-de-acidente-com-vazamento-de-estireno"
+  },
+  {
     data: "2026-12-17",
     categoria: "NR-17",
     titulo: "NR-17, cinco anos depois: o que revelam 12.511 autos de infração de ergonomia",

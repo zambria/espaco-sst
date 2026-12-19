@@ -4,6 +4,30 @@
 window.NOTICIAS = [
   {
     data: "2026-12-19",
+    categoria: "Acidentes",
+    titulo: "Dois motoristas morrem após batida entre carreta e caminhão na Rodovia Marechal Rondon em São Manuel (SP)",
+    resumo: "Dois motoristas morreram neste sábado (19) em uma colisão entre uma carreta e um caminhão na Rodovia Marechal Rondon (SP-300), em São Manuel (SP), na altura do quilômetro 281, perto de uma alça de acesso. Segundo a Polícia Rodoviária, o caminhão atingiu a traseira da carreta, carregada com toras de madeira e parada no acostamento, e o motorista do veículo atingido, que estava do lado de fora, acabou atropelado. Os dois motoristas morreram no local, de acordo com a concessionária Rodovias do Tietê, e a pista ficou totalmente interditada no sentido oeste, com cerca de um quilômetro de congestionamento.",
+    fonte: "g1 Bauru e Marília",
+    url: "https://radiowebparanaensederiubonitopr.suamidia.net/news/viewAuto/dois-motoristas-morrem-apos-batida-entre-carreta-e-caminhao-na-rodovia-marechal-rondon-em-sao-manuel"
+  },
+  {
+    data: "2026-12-19",
+    categoria: "Acidentes",
+    titulo: "Batida de frente entre caminhão e carreta deixa dois motoristas mortos na BR-251 em Francisco Sá (MG)",
+    resumo: "Dois motoristas morreram e um passageiro ficou ferido em uma colisão frontal entre um caminhão-baú e uma carreta na BR-251, em Francisco Sá, no norte de Minas Gerais, na manhã deste sábado (19). O Corpo de Bombeiros foi acionado por volta das 6h30 e encontrou os dois condutores presos às ferragens: o motorista do caminhão, de 58 anos, e o da carreta, de 28, morreram no local. O passageiro do caminhão, de 50 anos, foi socorrido pelo Samu e encaminhado para atendimento médico em Montes Claros. A rodovia foi interditada pela Polícia Rodoviária Federal e pela concessionária Ecovias durante o resgate, e as circunstâncias da colisão ainda serão esclarecidas.",
+    fonte: "The Insider",
+    url: "https://www.theinsider.com.br/brasil/batida-de-frente-entre-caminhao-e-carreta-deixa-2-mortos-na-br-251-em-minas"
+  },
+  {
+    data: "2026-12-19",
+    categoria: "NRs",
+    titulo: "NRs: empresas devem se preparar para mudanças em 2027",
+    resumo: "Empresas de diferentes setores precisarão acompanhar as atualizações das Normas Regulamentadoras ao longo de 2027: as mudanças aprovadas pela CTPP para a NR-18 (argamassadeiras, instalações elétricas alinhadas à NR-10 e mais seis meses para cabines em quatro máquinas de pavimentação) e para a NR-38 (especificações dos calçados de segurança da limpeza urbana) ainda passarão pelos trâmites do Ministério do Trabalho e Emprego e só valerão após publicação em portarias no Diário Oficial da União. Na NR-35, a Portaria MTE nº 1.259/2026 exige treinamentos presenciais e dá até 16 de julho de 2027 para regularizar capacitações iniciais feitas total ou parcialmente a distância. Já na NR-1, os fatores de risco psicossociais seguem no Gerenciamento de Riscos Ocupacionais, com avaliação integrada à Avaliação Ergonômica Preliminar da NR-17, e a CTPP consolidou a agenda de revisão das NRs para 2027 e 2028.",
+    fonte: "Contábeis",
+    url: "https://www.contabeis.com.br/noticias/81871/nrs-empresas-devem-se-preparar-para-mudancas-em-2027/"
+  },
+  {
+    data: "2026-12-19",
     categoria: "Fiscalização",
     titulo: "Governo inicia fiscalização da 5x2 com déficit de pelo menos 1.000 fiscais",
     resumo: "A fiscalização da escala 5x2 começa com 28,5% dos cargos de auditor-fiscal do trabalho vagos: são 1.032 postos sem ocupantes e 2.592 profissionais para o país inteiro, segundo o Painel Estatístico de Pessoal do governo federal, enquanto a legislação prevê 3.644 fiscais e a OIT recomenda pelo menos 5,5 mil. A mesma equipe também responde por segurança no trabalho, salários, FGTS e combate ao trabalho escravo e infantil. Para compensar, o Ministério do Trabalho e Emprego aposta em cruzamento de dados, no programa Khronos e em notificações digitais pelo DET, além de visitas presenciais e denúncias. As multas por irregularidades de jornada e descanso semanal vão de R$ 41,61 a R$ 4.161,83, podendo dobrar em caso de reincidência.",

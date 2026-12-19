@@ -3,6 +3,30 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-19",
+    categoria: "Fiscalização",
+    titulo: "Governo inicia fiscalização da 5x2 com déficit de pelo menos 1.000 fiscais",
+    resumo: "A fiscalização da escala 5x2 começa com 28,5% dos cargos de auditor-fiscal do trabalho vagos: são 1.032 postos sem ocupantes e 2.592 profissionais para o país inteiro, segundo o Painel Estatístico de Pessoal do governo federal, enquanto a legislação prevê 3.644 fiscais e a OIT recomenda pelo menos 5,5 mil. A mesma equipe também responde por segurança no trabalho, salários, FGTS e combate ao trabalho escravo e infantil. Para compensar, o Ministério do Trabalho e Emprego aposta em cruzamento de dados, no programa Khronos e em notificações digitais pelo DET, além de visitas presenciais e denúncias. As multas por irregularidades de jornada e descanso semanal vão de R$ 41,61 a R$ 4.161,83, podendo dobrar em caso de reincidência.",
+    fonte: "UOL Economia",
+    url: "https://economia.uol.com.br/noticias/redacao/2026/12/19/fiscalizacao-5x2-deficit-fiscais-governo.htm"
+  },
+  {
+    data: "2026-12-18",
+    categoria: "Acidentes",
+    titulo: "Acidente entre quatro caminhões deixa trabalhador morto e outro ferido em São Domingos do Norte (ES)",
+    resumo: "Um trabalhador de 42 anos morreu e outro ficou ferido na tarde de quinta-feira (17) na rodovia ES-080, em Braço do Sul, São Domingos do Norte (ES), em trecho com obras e trânsito em sistema de pare e siga. Segundo testemunhas ouvidas pela Polícia Militar, um motorista não observou a indicação para reduzir e aguardar a liberação, atingiu outro caminhão e envolveu mais dois veículos parados às margens da pista; dois caminhões caíram em um barranco e atingiram os trabalhadores da obra. O ferido, com fratura em uma perna e ferimentos em um braço, foi levado a um hospital em Colatina. O motorista apontado como responsável, de 61 anos, fez teste do bafômetro sem indicação de álcool, prestou depoimento e foi liberado; a Polícia Civil investiga as circunstâncias.",
+    fonte: "Noroeste News",
+    url: "https://www.noroestenews.com/2026/12/acidente-entre-quatro-caminhoes-deixa.html"
+  },
+  {
+    data: "2026-12-18",
+    categoria: "Fiscalização",
+    titulo: "Luiz Marinho se reúne com representante da Embaixada da China para tratar da situação de trabalhadores em Camaçari",
+    resumo: "O ministro do Trabalho e Emprego, Luiz Marinho, reuniu-se na quinta-feira (17) com o ministro da Embaixada da China no Brasil, Xing Wenju, para tratar da situação de 33 trabalhadores chineses de uma fábrica de automóveis em Camaçari (BA). Segundo o secretário de Inspeção do Trabalho, Luiz Henrique Ramos Lopes, o MTE já realizou diversas fiscalizações na fábrica, nas áreas trabalhista e de saúde e segurança, e vem orientando os trabalhadores. Marinho manifestou preocupação com os relatos de possíveis violações de direitos e reforçou que todas as empresas que atuam no país devem cumprir a legislação brasileira; a Embaixada afirmou orientar empresas chinesas a conhecer as leis trabalhistas e ambientais antes de investir.",
+    fonte: "Ministério do Trabalho e Emprego (gov.br)",
+    url: "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/luiz-marinho-se-reune-com-representante-da-embaixada-da-china-para-tratar-da-situacao-de-trabalhadores-em-camacari"
+  },
+  {
     data: "2026-12-18",
     categoria: "NRs",
     titulo: "CTPP traz pautas sobre escala 5x2 e NRs 18 e 38",

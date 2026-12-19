@@ -27,8 +27,9 @@ function paginaInicio(){
     cartaoLink("#/siglas","🔤 Glossário de siglas","PGR, GRO, PCMSO, CIPA, ASO... as siglas da área explicadas em uma frase cada.")+
     cartaoLink("#/posts","📰 Posts diários","Atualizações das normas e temas práticos de SST, um post novo por dia.")+
     cartaoLink("#/equipamentos","🦺 Equipamentos de SST","Curadoria de EPIs com CA para conhecer e comparar — a compra é no site do distribuidor.")+
-    cartaoLink("#/noticias","🗞️ Notícias de SST","Portarias, alterações de NRs, fiscalização e debates da área, atualizados três vezes ao dia, sempre com a fonte.")+
-  '</div>'+
+    cartaoLink("#/ferramentas","🧰 Ferramentas de SST","Calculadoras de SESMT, CIPA, multa e taxas, calendário das NRs, checklists para baixar, comparador de revisões e banco de DDS.")+
+    cartaoLink("#/noticias","🗞️ Notícias de SST","Portarias, alterações de NRs, fiscalização e debates da área, sempre com a fonte.")+
+  '</div>'+((window.MELHORIAS&&MELHORIAS.cartaoNRDoDia)?MELHORIAS.cartaoNRDoDia():"")+
   ((window.NOTICIAS||[]).length?'<h2>Notícias recentes de SST</h2>'+window.NOTICIAS.slice(0,3).map(cartaoNoticia).join("")+'<p><a href="#/noticias">Todas as notícias →</a></p>':"")+
   (ultimo?'<h2>Último post</h2>'+cartaoPost(ultimo):"")+
   (ep?'<h2>Episódio mais recente do podcast</h2><div class="cartao episodio"><span class="nr-num">NR-'+ep.nr+'</span><h3>'+esc(ep.titulo)+'</h3><p class="meta">'+esc(ep.duracao)+' · '+dataBR(ep.data)+'</p><audio controls preload="none" src="'+esc(ep.arquivo)+'"></audio><p><a href="#/podcast">Ver a série completa →</a></p></div>':"");
@@ -71,34 +72,77 @@ function paginaNR(n){
   var idx=window.NRS.indexOf(nr),ant=window.NRS[idx-1],prox=window.NRS[idx+1];
   main.innerHTML='<p><a href="#/nrs">← Todas as NRs</a></p>'+
   '<span class="nr-num">NR-'+nr.n+'</span><h1>'+esc(nr.titulo)+'</h1>'+
-  '<p class="lead">'+esc(nr.resumo)+'</p>'+
-  '<h2>Pontos-chave</h2><ul class="pontos">'+nr.pontos.map(function(p){return "<li>"+esc(p)+"</li>";}).join("")+'</ul>'+
+  '<p class="lead">'+gloss(esc(nr.resumo))+'</p>'+
+  '<h2>Pontos-chave</h2><ul class="pontos">'+nr.pontos.map(function(p){return "<li>"+gloss(esc(p))+"</li>";}).join("")+'</ul>'+
   '<div class="pegadinha"><strong>⚠️ Pegadinha de prova e entrevista</strong>'+esc(nr.pegadinha)+'</div>'+
   (ep?'<h2>🎧 Ouça o episódio desta NR</h2><div class="cartao episodio"><h3>'+esc(ep.titulo)+'</h3><p class="meta">Segurança em Cinco Minutos · '+esc(ep.duracao)+'</p><audio controls preload="none" src="'+esc(ep.arquivo)+'"></audio><p><a href="#/podcast">Todos os episódios →</a></p></div>'
      :'')+
-  '<p><a class="botao secundario" href="'+OFICIAL+'" target="_blank" rel="noopener">Texto oficial no Ministério do Trabalho e Emprego ↗</a></p>'+
+  '<p><button type="button" class="botao secundario" id="imprimirNR">🖨️ Imprimir folha A4</button> <a class="botao secundario" href="'+OFICIAL+'" target="_blank" rel="noopener">Texto oficial no Ministério do Trabalho e Emprego ↗</a></p>'+
   '<p>'+(ant?'<a href="#/nr/'+ant.n+'">← NR-'+ant.n+'</a> ':"")+(prox?' <a href="#/nr/'+prox.n+'">NR-'+prox.n+' →</a>':"")+'</p>';
+  if(window.MELHORIAS&&MELHORIAS.ligarGlossario)MELHORIAS.ligarGlossario(main);
+  var btnImp=document.getElementById("imprimirNR");
+  if(btnImp)btnImp.addEventListener("click",function(){window.print();});
+}
+function gloss(htmlEscapado){
+  return (window.MELHORIAS&&MELHORIAS.glossarioVivo)?MELHORIAS.glossarioVivo(htmlEscapado,true):htmlEscapado;
 }
 
 function paginaSiglas(){
   titulo("Glossário de siglas");
+  var grupos=(window.FERRAMENTAS&&FERRAMENTAS.siglasGrupos)||[];
+  var grupoAtivo="todos";
   main.innerHTML='<h1>Glossário de siglas de SST</h1>'+
-  '<p class="lead">As siglas que você vai ouvir todo dia na área, explicadas em uma frase. Use a busca para achar rápido.</p>'+
+  '<p class="lead">As siglas que você vai ouvir todo dia na área, explicadas em uma frase e separadas por grupo. Ache pela busca direta ou navegando pelos grupos.</p>'+
   '<label class="contagem" for="buscaSigla">Buscar sigla ou termo</label><br>'+
   '<input class="busca" id="buscaSigla" type="search" placeholder="Ex.: PGR, CIPA, exame…" autocomplete="off">'+
-  '<p class="contagem" id="contaSigla"></p><div class="sigla-grade" id="gradeSigla"></div>';
+  (grupos.length?'<div class="chips" id="chipsSigla" role="group" aria-label="Grupos de siglas">'+
+    '<button type="button" class="chip ativo" data-grupo="todos">Todas</button>'+
+    grupos.map(function(g){return '<button type="button" class="chip" data-grupo="'+esc(g.id)+'">'+esc(g.nome)+'</button>';}).join("")+'</div>':"")+
+  '<p class="contagem" id="contaSigla"></p><div id="gradeSigla"></div>';
   var input=document.getElementById("buscaSigla"),grade=document.getElementById("gradeSigla"),conta=document.getElementById("contaSigla");
+  function cartaoSigla(s){
+    return '<div class="sigla"><b>'+esc(s.s)+'</b><span class="nome">'+esc(s.nome)+'</span><p>'+esc(s.desc)+'</p></div>';
+  }
   function render(){
     var q=norm(input.value.trim());
-    var lista=(window.SIGLAS||[]).filter(function(s){
-      return !q||norm(s.s+" "+s.nome+" "+s.desc).indexOf(q)>-1;
-    });
-    conta.textContent=lista.length+" de "+(window.SIGLAS||[]).length+" siglas";
-    grade.innerHTML=lista.map(function(s){
-      return '<div class="sigla"><b>'+esc(s.s)+'</b><span class="nome">'+esc(s.nome)+'</span><p>'+esc(s.desc)+'</p></div>';
-    }).join("")||'<p>Nenhuma sigla encontrada para essa busca.</p>';
+    var porSigla={};
+    (window.SIGLAS||[]).forEach(function(s){porSigla[s.s]=s;});
+    function casa(s){return !q||norm(s.s+" "+s.nome+" "+s.desc).indexOf(q)>-1;}
+    var total=0,html="";
+    if(grupos.length){
+      grupos.forEach(function(g){
+        if(grupoAtivo!=="todos"&&grupoAtivo!==g.id)return;
+        var lista=(g.siglas||[]).map(function(k){return porSigla[k];}).filter(function(s){return s&&casa(s);});
+        if(!lista.length)return;
+        total+=lista.length;
+        html+='<h2>'+esc(g.nome)+'</h2>'+(g.descricao?'<p class="contagem">'+esc(g.descricao)+'</p>':"")+
+          '<div class="sigla-grade">'+lista.map(cartaoSigla).join("")+'</div>';
+      });
+      var agrupadas={};
+      grupos.forEach(function(g){(g.siglas||[]).forEach(function(k){agrupadas[k]=1;});});
+      var resto=(window.SIGLAS||[]).filter(function(s){return !agrupadas[s.s]&&casa(s);});
+      if(resto.length&&(grupoAtivo==="todos")){
+        total+=resto.length;
+        html+='<h2>Outras siglas</h2><div class="sigla-grade">'+resto.map(cartaoSigla).join("")+'</div>';
+      }
+    }else{
+      var lista2=(window.SIGLAS||[]).filter(casa);
+      total=lista2.length;
+      html='<div class="sigla-grade">'+lista2.map(cartaoSigla).join("")+'</div>';
+    }
+    conta.textContent=total+" de "+(window.SIGLAS||[]).length+" siglas";
+    grade.innerHTML=html||'<p>Nenhuma sigla encontrada para essa busca.</p>';
   }
-  input.addEventListener("input",render);render();
+  input.addEventListener("input",render);
+  var chips=document.getElementById("chipsSigla");
+  if(chips)chips.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".chip"):null;
+    if(!b)return;
+    grupoAtivo=b.getAttribute("data-grupo");
+    chips.querySelectorAll(".chip").forEach(function(c){c.classList.toggle("ativo",c===b);});
+    render();
+  });
+  render();
 }
 
 function paginaQuiz(){
@@ -379,9 +423,19 @@ function cartaoNoticia(n){
   '<p class="meta">Fonte: <a href="'+esc(n.url)+'" target="_blank" rel="noopener">'+esc(n.fonte)+' ↗</a></p></article>';
 }
 
+function grupoNoticia(n){
+  var c=norm(n.categoria||"");
+  if(/portaria|nr|fundacentro/.test(c))return "Portarias e NRs";
+  if(/fiscaliza/.test(c))return "Fiscalização e resgates";
+  if(/acidente/.test(c))return "Acidentes";
+  return "Debates e decisões";
+}
 function paginaNoticias(){
   titulo("Notícias de SST");
-  main.innerHTML='<h1>Notícias de SST</h1><p class="lead">Portarias do Ministério do Trabalho e Emprego, alterações das Normas Regulamentadoras, fiscalização, Fundacentro e os debates que mexem com a área — atualizado três vezes ao dia, sempre com link para a fonte.</p>'+
+  var todas=window.NOTICIAS||[];
+  var grupoAtivo="todos";
+  var grupos=["Portarias e NRs","Fiscalização e resgates","Acidentes","Debates e decisões"];
+  main.innerHTML='<h1>Notícias de SST</h1><p class="lead">Portarias do Ministério do Trabalho e Emprego, alterações das Normas Regulamentadoras, fiscalização, Fundacentro e os debates que mexem com a área — sempre com link para a fonte.</p>'+
   '<h2>Fontes oficiais</h2><p>'+
   '<a href="https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/areas-de-atuacao/seguranca-e-saude-no-trabalho" target="_blank" rel="noopener">gov.br/MTE</a> · '+
   '<a href="https://www.in.gov.br" target="_blank" rel="noopener">Diário Oficial da União</a> · '+
@@ -391,8 +445,34 @@ function paginaNoticias(){
   '<a href="https://www.anamt.org.br" target="_blank" rel="noopener">ANAMT</a> · '+
   '<a href="https://abho.org.br" target="_blank" rel="noopener">ABHO</a> · '+
   '<a href="https://www.ilo.org/pt-pt/regions-and-countries/latin-america-and-caribbean/brasil" target="_blank" rel="noopener">OIT Brasil</a></p>'+
-  ((window.NOTICIAS||[]).length?(window.NOTICIAS||[]).map(cartaoNoticia).join(""):'<p>Nenhuma notícia publicada ainda.</p>')+
+  '<div id="noticiasCorpo"></div>'+
   '<p class="meta">Resumo de estudo a partir das fontes citadas. Para decisão e cumprimento, vale sempre o texto oficial publicado no Diário Oficial da União e nos canais do MTE.</p>';
+  var corpo=document.getElementById("noticiasCorpo");
+  function render(){
+    if(!todas.length){corpo.innerHTML='<p>Nenhuma notícia publicada ainda.</p>';return;}
+    var hoje=new Date();var isoHoje=hoje.getFullYear()+"-"+String(hoje.getMonth()+1).padStart(2,"0")+"-"+String(hoje.getDate()).padStart(2,"0");
+    var destaque=todas[0];
+    var html='<h2>'+(destaque.data===isoHoje?"⭐ Notícia do dia":"⭐ Em destaque")+'</h2>'+
+      '<div class="noticia-destaque">'+cartaoNoticia(destaque)+'</div>'+
+      '<div class="chips" id="chipsNoticia" role="group" aria-label="Grupos de notícias">'+
+      '<button type="button" class="chip'+(grupoAtivo==="todos"?" ativo":"")+'" data-grupo="todos">Todas</button>'+
+      grupos.map(function(g){return '<button type="button" class="chip'+(grupoAtivo===g?" ativo":"")+'" data-grupo="'+esc(g)+'">'+esc(g)+'</button>';}).join("")+'</div>';
+    grupos.forEach(function(g){
+      if(grupoAtivo!=="todos"&&grupoAtivo!==g)return;
+      var lista=todas.filter(function(n){return grupoNoticia(n)===g;});
+      if(!lista.length)return;
+      html+='<h2>'+esc(g)+'</h2>'+lista.map(cartaoNoticia).join("");
+    });
+    corpo.innerHTML=html;
+    var chips=document.getElementById("chipsNoticia");
+    chips.addEventListener("click",function(e){
+      var b=e.target.closest?e.target.closest(".chip"):null;
+      if(!b)return;
+      grupoAtivo=b.getAttribute("data-grupo");
+      render();
+    });
+  }
+  render();
 }
 
 function cartaoEquipamento(e){
@@ -408,7 +488,26 @@ function paginaEquipamentos(){
   main.innerHTML='<h1>Equipamentos de SST</h1>'+
   '<p class="lead">Curadoria de EPIs para conhecer, comparar e entender para que serve cada um. <strong>O Espaço SST não vende estes produtos:</strong> o link leva ao site do distribuidor, que responde pela venda, entrega, nota fiscal e troca.</p>'+
   '<p>Antes de comprar, confira o <strong>CA (Certificado de Aprovação)</strong> e a especificação na página do distribuidor e se o equipamento é o indicado para o risco da atividade. EPI certo depende da avaliação do risco — esta página é material de estudo e não substitui profissional habilitado nem o PGR da empresa. Preços consultados em 15/12/2026 e sujeitos a mudança.</p>'+
-  cats.map(function(c){return '<h2>'+esc(c)+'</h2><div class="grade">'+(window.EQUIPAMENTOS||[]).filter(function(e){return e.categoria===c;}).map(cartaoEquipamento).join("")+'</div>';}).join("");
+  '<h2>Consultar CA de EPI</h2>'+
+  '<p>Digite o número do CA ou o nome do equipamento para buscar entre os '+(window.EQUIPAMENTOS||[]).length+' EPIs curados nesta página. Para validade, fabricante e situação oficial de qualquer CA, consulte a base oficial do governo:</p>'+
+  '<label class="contagem" for="buscaCA">Número do CA ou nome do equipamento</label><br>'+
+  '<input class="busca" id="buscaCA" type="search" inputmode="numeric" placeholder="Ex.: 46932, luva, capacete…" autocomplete="off">'+
+  '<p><a class="botao secundario" href="http://caepi.mte.gov.br/internet/ConsultaCAInternet.aspx" target="_blank" rel="noopener">Base oficial de CA do MTE (CAEPI) ↗</a></p>'+
+  '<p class="contagem" id="contaCA"></p><div id="resultadoCA"></div>'+
+  '<div id="listaEquipamentos"></div>';
+  var input=document.getElementById("buscaCA"),res=document.getElementById("resultadoCA"),conta=document.getElementById("contaCA");
+  function renderBusca(){
+    var q=norm(input.value.trim());
+    if(!q){res.innerHTML="";conta.textContent="";return;}
+    var lista=(window.EQUIPAMENTOS||[]).filter(function(e){
+      return norm(e.ca+" "+e.nome+" "+e.categoria).indexOf(q)>-1;
+    });
+    conta.textContent=lista.length?lista.length+" equipamento(s) encontrado(s) na curadoria":"Nenhum CA encontrado na curadoria — confira na base oficial do MTE pelo botão acima.";
+    res.innerHTML=lista.length?'<div class="grade">'+lista.map(cartaoEquipamento).join("")+'</div>':"";
+  }
+  input.addEventListener("input",renderBusca);
+  document.getElementById("listaEquipamentos").innerHTML=
+    cats.map(function(c){return '<h2>'+esc(c)+'</h2><div class="grade">'+(window.EQUIPAMENTOS||[]).filter(function(e){return e.categoria===c;}).map(cartaoEquipamento).join("")+'</div>';}).join("");
 }
 
 document.addEventListener('toggle',function(e){
@@ -453,7 +552,7 @@ function rota(){
   menu.classList.remove("aberto");
   document.getElementById("menuBtn").setAttribute("aria-expanded","false");
   menu.querySelectorAll("a").forEach(function(a){
-    a.classList.toggle("ativo",a.getAttribute("href")==="#/"+(partes[0]||"")||(partes[0]==="nr"&&a.getAttribute("href")==="#/nrs")||(partes[0]==="simulacao"&&a.getAttribute("href")==="#/simulacoes")||(partes[0]==="post"&&a.getAttribute("href")==="#/posts")||(partes[0]==="aula"&&a.getAttribute("href")==="#/aulao"));
+    a.classList.toggle("ativo",a.getAttribute("href")==="#/"+(partes[0]||"")||(partes[0]==="nr"&&a.getAttribute("href")==="#/nrs")||(partes[0]==="simulacao"&&a.getAttribute("href")==="#/simulacoes")||(partes[0]==="post"&&a.getAttribute("href")==="#/posts")||(partes[0]==="aula"&&a.getAttribute("href")==="#/aulao")||(["calculadoras","calendario","comparador","checklists","dds"].indexOf(partes[0])>-1&&a.getAttribute("href")==="#/ferramentas"));
   });
   if(!partes.length)paginaInicio();
   else if(partes[0]==="nrs")paginaNRs();
@@ -470,6 +569,13 @@ function rota(){
   else if(partes[0]==="equipamentos")paginaEquipamentos();
   else if(partes[0]==="post")paginaPost(partes[1]);
   else if(partes[0]==="sobre")paginaSobre();
+  else if(partes[0]==="busca"&&window.MELHORIAS&&MELHORIAS.paginaBusca)MELHORIAS.paginaBusca(decodeURIComponent(partes.slice(1).join("/")||""));
+  else if(partes[0]==="ferramentas"&&window.PAGINAS_FERRAMENTAS)PAGINAS_FERRAMENTAS.paginaFerramentas();
+  else if(partes[0]==="calculadoras"&&window.PAGINAS_FERRAMENTAS)PAGINAS_FERRAMENTAS.paginaCalculadoras();
+  else if(partes[0]==="calendario"&&window.PAGINAS_FERRAMENTAS)PAGINAS_FERRAMENTAS.paginaCalendario();
+  else if(partes[0]==="comparador"&&window.PAGINAS_FERRAMENTAS)PAGINAS_FERRAMENTAS.paginaComparador();
+  else if(partes[0]==="checklists"&&window.PAGINAS_FERRAMENTAS)PAGINAS_FERRAMENTAS.paginaChecklists();
+  else if(partes[0]==="dds"&&window.PAGINAS_FERRAMENTAS)PAGINAS_FERRAMENTAS.paginaDDS();
   else paginaNaoEncontrada();
   window.scrollTo(0,0);
 }

@@ -12,6 +12,38 @@ window.NOTICIAS = [
   },
   {
     data: "2026-12-18",
+    categoria: "Fiscalização",
+    titulo: "Liminar obtida pelo MPT garante regularização de sanitários e refeitórios para trabalhadores de Linha Nova (RS)",
+    resumo: "O Ministério Público do Trabalho em Novo Hamburgo obteve liminar que obriga a prefeitura de Linha Nova (RS) a regularizar os sanitários e refeitórios da Secretaria Municipal de Obras e a garantir acesso a instalações sanitárias, inclusive banheiros químicos com lavatório, aos trabalhadores das frentes externas de serviço, nos termos da NR-24. Os itens devem ser cumpridos em prazos de 15 a 60 dias, sob pena de multa de R$ 2 mil por obrigação descumprida, limitada a R$ 100 mil. A ação partiu de denúncia de 2024 e de inspeção do MPT em novembro de 2026, que encontrou banheiro unissex precário, mictório externo com exposição indevida e cozinha em local inadequado; em frentes externas, trabalhadores urinavam na vegetação. Em definitivo, o MPT pede ainda indenização de R$ 100 mil por danos morais coletivos.",
+    fonte: "Ministério Público do Trabalho — RS",
+    url: "https://www.prt4.mpt.mp.br/procuradorias/ptm-novo-hamburgo/13000-liminar-obtida-pelo-mpt-garante-regularizacao-de-sanitarios-e-refeitorios-para-trabalhadores-de-linha-nova-rs"
+  },
+  {
+    data: "2026-12-18",
+    categoria: "Fiscalização",
+    titulo: "Operação resgata 19 trabalhadores em condições análogas à de escravo no corte de cana em Alagoas e Pernambuco",
+    resumo: "A Polícia Rodoviária Federal, em operação conjunta com o Ministério do Trabalho e Emprego e o Ministério Público do Trabalho, resgatou na terça-feira (15) 19 trabalhadores em condições análogas à de escravo no corte de cana, em diligências nas áreas rurais de Xexéu (PE) e Campestre (AL). As inspeções encontraram ausência de instalações sanitárias e de espaços adequados para refeições, falta de camas, dormitórios insuficientes, infiltrações, água de consumo amarelada e com odor e banheiros sem abastecimento. O transporte era feito em ônibus sem cinto de segurança e tacógrafo, conduzido por motorista sem habilitação compatível, e a Auditoria-Fiscal do Trabalho determinou a interdição do veículo. Foram identificadas jornada exaustiva e condições degradantes de trabalho.",
+    fonte: "Polícia Rodoviária Federal (gov.br)",
+    url: "https://www.gov.br/prf/pt-br/noticias/estaduais/alagoas/2026/dezembro/prf-al-resgata-19-trabalhadores-em-condicoes-analogas-a-de-escravo-no-corte-de-cana-em-alagoas-e-pernambuco"
+  },
+  {
+    data: "2026-12-18",
+    categoria: "Acidentes",
+    titulo: "Quatro trabalhadores sofrem descarga elétrica em vila militar de Porto Velho (RO)",
+    resumo: "Quatro trabalhadores de uma empresa terceirizada foram atingidos por uma descarga elétrica na tarde de sexta-feira (18), na Vila Residencial 14 Bis, em Porto Velho, durante serviços de manutenção predial e pintura na Vila dos Sargentos. Segundo a assessoria da Base Aérea, o andaime em que os trabalhadores estavam teria entrado em contato com um fio energizado. Uma vítima sofreu traumatismo craniano ao ser projetada pelo choque, outra teve queimaduras de segundo e terceiro graus e foi encaminhada ao Pronto-Socorro João Paulo II, uma terceira apresentou queimaduras leves na mão e no pé e a quarta recusou encaminhamento ao hospital. O estado de saúde dos socorridos é estável e nenhum corre risco de morte.",
+    fonte: "The Insider",
+    url: "https://www.theinsider.com.br/brasil/quatro-trabalhadores-sofrem-descarga-eletrica-em-vila-militar-de-porto-velho"
+  },
+  {
+    data: "2026-12-18",
+    categoria: "Acidentes",
+    titulo: "Trabalhador de 53 anos morre após trator tombar durante extração de madeira em Jaraguá do Sul (SC)",
+    resumo: "Um trabalhador de 53 anos morreu na manhã de sexta-feira (18) após ser atingido pelo tombamento de um trator na região da Tifa Monos, em Jaraguá do Sul (SC), por volta das 10h21. Segundo relato de testemunha à Polícia Militar, dois homens realizavam a extração de madeira quando o condutor tentou subir um trecho íngreme de estrada de barro; o veículo perdeu estabilidade, tombou e atingiu a vítima. Samu e Bombeiros Voluntários prestaram atendimento, mas o óbito foi constatado no local, e o Instituto Geral de Perícias foi chamado para os levantamentos técnicos.",
+    fonte: "Ponto Norte Joinville",
+    url: "https://www.pontonortejoinville.com.br/noticia/42325/trabalhador-de-52-anos-morre-apos-trator-tombar-durante-extracao-de-madeira-em-jaragua-do-sul"
+  },
+  {
+    data: "2026-12-18",
     categoria: "Acidentes",
     titulo: "Acidente entre quatro caminhões deixa trabalhador morto e outro ferido em São Domingos do Norte (ES)",
     resumo: "Um trabalhador de 42 anos morreu e outro ficou ferido na tarde de quinta-feira (17) na rodovia ES-080, em Braço do Sul, São Domingos do Norte (ES), em trecho com obras e trânsito em sistema de pare e siga. Segundo testemunhas ouvidas pela Polícia Militar, um motorista não observou a indicação para reduzir e aguardar a liberação, atingiu outro caminhão e envolveu mais dois veículos parados às margens da pista; dois caminhões caíram em um barranco e atingiram os trabalhadores da obra. O ferido, com fratura em uma perna e ferimentos em um braço, foi levado a um hospital em Colatina. O motorista apontado como responsável, de 61 anos, fez teste do bafômetro sem indicação de álcool, prestou depoimento e foi liberado; a Polícia Civil investiga as circunstâncias.",

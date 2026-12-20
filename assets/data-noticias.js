@@ -3,6 +3,22 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-20",
+    categoria: "Acidentes",
+    titulo: "Incêndio atinge fábrica de cadeiras conjugada a residência no bairro São Jorge, em Manaus (AM)",
+    resumo: "Um incêndio atingiu, na noite de sábado (19), um imóvel onde funcionava uma pequena fábrica de cadeiras conjugada a uma residência na rua Senador Cunha Melo, no bairro São Jorge, zona Oeste de Manaus. O Corpo de Bombeiros Militar do Amazonas mobilizou 25 militares e utilizou cerca de 30 mil litros de água para combater o fogo, controlado por volta das 22h, sem registro de vítimas. A casa ficou severamente danificada, com destruição de móveis e danos em três quartos, na sala e na cozinha. Um vizinho relatou que o fogo teria começado em um fio de alta tensão e alcançado o imóvel pela fiação elétrica, informação ainda não confirmada oficialmente; as causas seguem sem resposta dos bombeiros até a última atualização da matéria.",
+    fonte: "g1 Amazonas",
+    url: "https://radiowebpaulobatista.suamidia.net/news/viewAuto/incendio-atinge-fabrica-de-cadeiras-e-residencia-no-sao-jorge-em-manaus"
+  },
+  {
+    data: "2026-12-20",
+    categoria: "Acidentes",
+    titulo: "Homem é resgatado após sofrer choque elétrico durante pintura de sobrado em Ubatuba (SP)",
+    resumo: "Um homem de 30 anos foi resgatado pelo Corpo de Bombeiros após sofrer um choque elétrico enquanto pintava um sobrado no bairro Perequê-Mirim, em Ubatuba, no Litoral Norte de São Paulo, no sábado (19). Segundo os bombeiros, ele utilizava uma haste metálica para pintar o parapeito da casa quando encostou na rede elétrica de alta tensão, de 13,8 mil volts, e caiu sobre o telhado metálico da residência. A vítima estava consciente e orientada, mas agitada e com dores, com queimaduras de segundo grau no tórax, nas mãos e nos pés. O resgate exigiu técnicas de salvamento em altura, com imobilização em prancha e retirada por escada, e o homem foi levado pelo Samu à Santa Casa de Ubatuba.",
+    fonte: "The Insider",
+    url: "https://www.theinsider.com.br/brasil/homem-e-resgatado-apos-sofrer-choque-eletrico-durante-pintura-de-sobrado-em-ubat"
+  },
+  {
     data: "2026-12-19",
     categoria: "Acidentes",
     titulo: "Trabalhador morre após ser atingido por árvore durante serviço de poda em Itabira (MG)",

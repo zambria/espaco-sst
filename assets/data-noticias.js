@@ -5,6 +5,14 @@ window.NOTICIAS = [
   {
     data: "2026-12-19",
     categoria: "Acidentes",
+    titulo: "Trabalhador morre após ser atingido por árvore durante serviço de poda em Itabira (MG)",
+    resumo: "Um trabalhador de 32 anos morreu na manhã de sábado (19) após ser atingido na cabeça por uma árvore durante um serviço de poda às margens da rodovia AMG-1210, na altura do bairro Conceição, em Itabira (MG). Ele trabalhava para uma empresa prestadora de serviços à Cemig e participava da poda de árvores próximas à rede elétrica. O Samu foi acionado por volta das 9h30, mas o médico da equipe constatou que o trabalhador já estava sem vida, com traumatismo craniano. A Polícia Militar registrou a ocorrência e o local foi preservado para a perícia da Polícia Civil, que vai apurar as circunstâncias do acidente.",
+    fonte: "RKIÔ",
+    url: "https://rkio.com.br/2026/12/19/trabalhador-morre-apos-ser-atingido-por-arvore-durante-servico-de-poda-em-itabira/"
+  },
+  {
+    data: "2026-12-19",
+    categoria: "Acidentes",
     titulo: "Dois motoristas morrem após batida entre carreta e caminhão na Rodovia Marechal Rondon em São Manuel (SP)",
     resumo: "Dois motoristas morreram neste sábado (19) em uma colisão entre uma carreta e um caminhão na Rodovia Marechal Rondon (SP-300), em São Manuel (SP), na altura do quilômetro 281, perto de uma alça de acesso. Segundo a Polícia Rodoviária, o caminhão atingiu a traseira da carreta, carregada com toras de madeira e parada no acostamento, e o motorista do veículo atingido, que estava do lado de fora, acabou atropelado. Os dois motoristas morreram no local, de acordo com a concessionária Rodovias do Tietê, e a pista ficou totalmente interditada no sentido oeste, com cerca de um quilômetro de congestionamento.",
     fonte: "g1 Bauru e Marília",

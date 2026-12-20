@@ -5,6 +5,14 @@ window.NOTICIAS = [
   {
     data: "2026-12-20",
     categoria: "Acidentes",
+    titulo: "Entregador morre após motocicleta ser atingida por carro na Zona Leste de Teresina (PI)",
+    resumo: "Um entregador, ainda não identificado, morreu na tarde deste domingo (20) após a motocicleta em que estava ser atingida por um carro na Avenida Dom Severino, no bairro Morada do Sol, Zona Leste de Teresina. Segundo informações preliminares do Batalhão de Policiamento de Trânsito (BPTran), testemunhas relataram que o motorista do carro realizava uma manobra de retorno na avenida. O Samu foi acionado e constatou a morte no local; o motorista permaneceu, fez o teste do etilômetro sem apontamento de álcool e não sofreu ferimentos graves. O BPTran informou que a vítima carregava uma mochila de entregas e aparentemente trabalhava como entregador no momento do acidente. O IML removeu o corpo e a perícia criminal fez os levantamentos para a investigação.",
+    fonte: "g1 Piauí",
+    url: "https://themaisnet.suamidia.net/news/viewAuto/motociclista-morre-apos-bater-em-carro-na-zona-leste-de-teresina-vitima-estaria-trabalhando-diz-bptran"
+  },
+  {
+    data: "2026-12-20",
+    categoria: "Acidentes",
     titulo: "Incêndio atinge fábrica de cadeiras conjugada a residência no bairro São Jorge, em Manaus (AM)",
     resumo: "Um incêndio atingiu, na noite de sábado (19), um imóvel onde funcionava uma pequena fábrica de cadeiras conjugada a uma residência na rua Senador Cunha Melo, no bairro São Jorge, zona Oeste de Manaus. O Corpo de Bombeiros Militar do Amazonas mobilizou 25 militares e utilizou cerca de 30 mil litros de água para combater o fogo, controlado por volta das 22h, sem registro de vítimas. A casa ficou severamente danificada, com destruição de móveis e danos em três quartos, na sala e na cozinha. Um vizinho relatou que o fogo teria começado em um fio de alta tensão e alcançado o imóvel pela fiação elétrica, informação ainda não confirmada oficialmente; as causas seguem sem resposta dos bombeiros até a última atualização da matéria.",
     fonte: "g1 Amazonas",

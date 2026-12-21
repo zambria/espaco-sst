@@ -5,6 +5,14 @@ window.NOTICIAS = [
   {
     data: "2026-12-21",
     categoria: "Acidentes",
+    titulo: "Motociclista de 48 anos morre a caminho do trabalho em colisão com carro e ônibus na RJ-102, em Armação dos Búzios (RJ)",
+    resumo: "Rosimary da Silva Souza dos Santos, de 48 anos, morreu na manhã desta segunda-feira (21) em um acidente envolvendo um carro de passeio, a motocicleta que ela pilotava e um ônibus da Auto Viação Salineira, na RJ-102, na altura do bairro Baía Formosa, em Armação dos Búzios, na Região dos Lagos do Rio. Ela havia saído do bairro Jardim Esperança, em Cabo Frio, e seguia para Búzios, onde trabalhava. Segundo testemunhas, Rosimary trafegava atrás do ônibus quando um carro que seguia na contramão avançou em direção ao coletivo; o motorista do ônibus desviou, mas a motociclista acabou envolvida na colisão e morreu no local. O Corpo de Bombeiros foi acionado por volta das 7h50 e uma pessoa foi socorrida em estado grave ao Hospital Municipal Rodolpho Perissé, em Búzios, sem identidade divulgada. Com o impacto, o carro capotou e ficou no meio da pista; a perícia foi realizada no local. Em nota, a Auto Viação Salineira informou que o ônibus operava na linha B160, que enviou equipe de apoio aos envolvidos e que permanece à disposição das autoridades para colaborar com a apuração das circunstâncias do acidente.",
+    fonte: "g1 Região dos Lagos, republicado pela Rádio Modelo1 Streaming HD",
+    url: "https://wrc.somhd.com/news/viewAuto/motociclista-morre-a-caminho-do-trabalho-em-acidente-envolvendo-carro-e-onibus-na-rj-102-em-buzios"
+  },
+  {
+    data: "2026-12-21",
+    categoria: "Acidentes",
     titulo: "Operário de 33 anos morre após descarga elétrica em obra de academia em shopping na Zona Sul de São Paulo (SP)",
     resumo: "Um operário de 33 anos morreu na madrugada desta segunda-feira (21) após sofrer uma descarga elétrica enquanto trabalhava na obra de instalação de uma academia no Shopping Parque da Cidade, na Zona Sul de São Paulo. Segundo a Secretaria da Segurança Pública (SSP), a vítima utilizava uma máquina betoneira quando sofreu a descarga, na Rua Engenheiro Mesquita Sampaio. Equipes do Samu prestaram atendimento, mas o trabalhador não resistiu e morreu no local. A perícia foi acionada e o caso foi registrado como morte acidental no 11º Distrito Policial de Santo Amaro. Em nota, o shopping confirmou que o trabalhador era prestador de serviço em uma obra dentro do empreendimento e afirmou colaborar com as autoridades para esclarecer as circunstâncias do acidente.",
     fonte: "g1 São Paulo, republicado pela Rádio Uai FM 87",

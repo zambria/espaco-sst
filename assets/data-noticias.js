@@ -3,6 +3,22 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-21",
+    categoria: "Acidentes",
+    titulo: "Incêndio em galpão de reciclagem em João Pessoa (PB) entra no terceiro dia de combate, sem registro de feridos",
+    resumo: "As chamas voltaram a atingir, na madrugada desta segunda-feira (21), o galpão de uma empresa de reciclagem no Distrito Industrial de João Pessoa, no terceiro dia de combate ao incêndio. O fogo começou por volta das 13h de sábado (19), em um depósito de uma fábrica de embalagens e reciclagem, depois que funcionários perceberam fumaça em um dos setores. Segundo o Corpo de Bombeiros, os galpões guardavam grande quantidade de materiais recicláveis e outros produtos combustíveis, e a preocupação era impedir que as chamas alcançassem depósitos vizinhos. Mais de 400 mil litros de água já foram usados na operação. Até a última atualização divulgada no domingo (20), não havia registro de feridos; as causas ainda não foram identificadas e dependem de perícia de incêndio.",
+    fonte: "g1 Paraíba, republicado pelo SINDAOPCPB",
+    url: "https://sindaopcpb.org.br/index.php/2026/12/21/chamas-voltam-a-atingir-galpao-de-empresa-de-reciclagem-em-joao-pessoa/"
+  },
+  {
+    data: "2026-12-21",
+    categoria: "Acidentes",
+    titulo: "Trabalhador de 40 anos morre após queda em alojamento em Limoeiro de Anadia (AL); caso é registrado como morte a esclarecer",
+    resumo: "Um trabalhador de 40 anos morreu após sofrer uma queda da própria altura em um alojamento em Limoeiro de Anadia, no Agreste de Alagoas. A morte foi constatada por volta das 3h30 de domingo (20), na Unidade Mista de Saúde Nossa Senhora das Dores, para onde ele foi levado. Segundo o 3º Batalhão da Polícia Militar, o homem estava na cidade para atuar na reforma de uma agência bancária e, conforme relato de testemunha, ele e colegas ingeriam bebidas alcoólicas no imóvel no momento da queda. A Polícia Militar registrou o caso como morte a esclarecer, o IML foi acionado e a causa e as circunstâncias do óbito serão apuradas pelas autoridades competentes.",
+    fonte: "Francês News",
+    url: "https://francesnews.com.br/post/2026/12/21/50339-trabalhador-morre-apos-queda-em-alojamento-em-limoeiro-de-anadia-al"
+  },
+  {
     data: "2026-12-20",
     categoria: "Acidentes",
     titulo: "Entregador morre após motocicleta ser atingida por carro na Zona Leste de Teresina (PI)",

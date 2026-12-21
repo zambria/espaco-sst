@@ -5,6 +5,22 @@ window.NOTICIAS = [
   {
     data: "2026-12-21",
     categoria: "Acidentes",
+    titulo: "Operário de 33 anos morre após descarga elétrica em obra de academia em shopping na Zona Sul de São Paulo (SP)",
+    resumo: "Um operário de 33 anos morreu na madrugada desta segunda-feira (21) após sofrer uma descarga elétrica enquanto trabalhava na obra de instalação de uma academia no Shopping Parque da Cidade, na Zona Sul de São Paulo. Segundo a Secretaria da Segurança Pública (SSP), a vítima utilizava uma máquina betoneira quando sofreu a descarga, na Rua Engenheiro Mesquita Sampaio. Equipes do Samu prestaram atendimento, mas o trabalhador não resistiu e morreu no local. A perícia foi acionada e o caso foi registrado como morte acidental no 11º Distrito Policial de Santo Amaro. Em nota, o shopping confirmou que o trabalhador era prestador de serviço em uma obra dentro do empreendimento e afirmou colaborar com as autoridades para esclarecer as circunstâncias do acidente.",
+    fonte: "g1 São Paulo, republicado pela Rádio Uai FM 87",
+    url: "https://www.radiouaifm87.com.br/news/viewAuto/operario-morre-apos-sofrer-descarga-eletrica-durante-obra-de-academia-em-shopping-na-zona-sul-de-sp"
+  },
+  {
+    data: "2026-12-21",
+    categoria: "Acidentes",
+    titulo: "Ambulante de 48 anos morre atropelado a caminho do trabalho em ciclofaixa de Guarujá (SP); motorista é preso com sinais de embriaguez",
+    resumo: "O vendedor ambulante de cocos Ednaldo Paulo da Silva, de 48 anos, morreu na manhã desta segunda-feira (21) após ser atropelado por um carro que invadiu a ciclofaixa onde ele pedalava na Avenida Marechal Deodoro da Fonseca, em Guarujá, no litoral de São Paulo. O atropelamento ocorreu por volta das 6h20, perto da subida do Morro do Maluf, e foi registrado por câmera de segurança; o ciclista foi arremessado para dentro de um condomínio e o Samu constatou a morte no local. Segundo a Polícia Militar, o motorista, um argentino de 29 anos, apresentava sinais evidentes de embriaguez, foi preso em flagrante e levado à Delegacia de Polícia Sede de Guarujá; no carro foram encontradas latas de cerveja vazias, uma garrafa e copos. Ednaldo havia se mudado havia pouco tempo do interior de Alagoas e seguia de bicicleta para a Praia de Pitangueiras, onde trabalhava.",
+    fonte: "TO Online Notícias",
+    url: "https://toonlinenoticias.com.br/materia/guaruja-ambulante-ednaldo-morre-atropelado-ciclofaixa-motorista-argentino-preso-sinais-embriaguez.html"
+  },
+  {
+    data: "2026-12-21",
+    categoria: "Acidentes",
     titulo: "Incêndio em galpão de reciclagem em João Pessoa (PB) entra no terceiro dia de combate, sem registro de feridos",
     resumo: "As chamas voltaram a atingir, na madrugada desta segunda-feira (21), o galpão de uma empresa de reciclagem no Distrito Industrial de João Pessoa, no terceiro dia de combate ao incêndio. O fogo começou por volta das 13h de sábado (19), em um depósito de uma fábrica de embalagens e reciclagem, depois que funcionários perceberam fumaça em um dos setores. Segundo o Corpo de Bombeiros, os galpões guardavam grande quantidade de materiais recicláveis e outros produtos combustíveis, e a preocupação era impedir que as chamas alcançassem depósitos vizinhos. Mais de 400 mil litros de água já foram usados na operação. Até a última atualização divulgada no domingo (20), não havia registro de feridos; as causas ainda não foram identificadas e dependem de perícia de incêndio.",
     fonte: "g1 Paraíba, republicado pelo SINDAOPCPB",

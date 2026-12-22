@@ -5,6 +5,22 @@ window.NOTICIAS = [
   {
     data: "2026-12-22",
     categoria: "Acidentes",
+    titulo: "Bombeiros resgatam trabalhador de 19 anos soterrado em obra de saneamento em Maracanaú (CE) após cerca de nove horas",
+    resumo: "Um trabalhador de 19 anos foi resgatado pelos bombeiros na madrugada desta terça-feira (22), por volta de 1h, após ficar soterrado pelo desmoronamento de um barranco em um canteiro de obras no bairro Luzardo Viana, em Maracanaú, na Região Metropolitana de Fortaleza. Segundo o Corpo de Bombeiros, ele e outro homem trabalhavam em uma obra de saneamento particular e já haviam encerrado o expediente quando voltaram ao local, por volta das 16h de segunda-feira (21), para buscar ferramentas deixadas nas valas. Com o deslocamento de terra, um deles ficou com as pernas presas e foi retirado por populares; o jovem ficou quase todo encoberto, só com a cabeça e um braço de fora. Os bombeiros escoraram a área com tapumes e trabalharam em revezamento por cerca de nove horas. Ele foi levado ao hospital com suspeita de fratura em um dos braços e desidratação.",
+    fonte: "g1 Ceará, republicado pela Rádio Jovem Gospel",
+    url: "https://radiojovemgospel.redederadio.com.br/news/viewAuto/bombeiros-resgatam-trabalhador-soterrado-no-ceara-apos-nove-horas-de-operacao"
+  },
+  {
+    data: "2026-12-22",
+    categoria: "Fiscalização",
+    titulo: "Denúncias trabalhistas na Bahia crescem 25,5% em 2026, aponta o MPT-BA",
+    resumo: "O número de denúncias de possíveis irregularidades trabalhistas na Bahia aumentou 25,5% em 2026, segundo dados do Ministério Público do Trabalho na Bahia (MPT-BA) divulgados nesta terça-feira (22): foram 9.448 relatos até 15 de dezembro, contra 7.527 em todo o ano de 2025. Somadas as informações encaminhadas por outros órgãos, foram 10.579 registros que deram origem a procedimentos de investigação, alta de cerca de 34%. Em 2026, o órgão firmou 352 Termos de Ajustamento de Conduta (TACs) e ajuizou 253 ações na Justiça do Trabalho. Salvador concentrou o maior número de procedimentos (5.151). Entre as irregularidades que podem ser denunciadas ao MPT estão o descumprimento de normas de segurança, assédio moral e sexual, trabalho infantil e trabalho análogo à escravidão.",
+    fonte: "Aborduna, com dados do MPT-BA",
+    url: "https://aborduna.com.br/2026/12/22/denuncias-trabalhistas-na-bahia-crescem-25-em-2026-aponta-mpt/"
+  },
+  {
+    data: "2026-12-22",
+    categoria: "Acidentes",
     titulo: "Acidente entre duas carretas no Rodoanel, na Grande São Paulo (SP), deixa motorista preso às ferragens",
     resumo: "Um acidente envolvendo duas carretas interditou duas faixas do trecho Oeste do Rodoanel Mário Covas, na altura do quilômetro 24, no sentido da Rodovia Fernão Dias, na manhã desta terça-feira (22), na Grande São Paulo. Segundo informações iniciais, a colisão aconteceu por volta das 7h10 e um dos motoristas ficou preso às ferragens, recebendo atendimento de uma equipe de resgate do Corpo de Bombeiros no local. As faixas 1 e 2 permaneceram bloqueadas durante o trabalho de resgate, com congestionamento a partir do km 22; outros dois acidentes no trecho, nos kms 26 e 22, também impactavam o trânsito.",
     fonte: "g1 São Paulo, republicado pela Radio Web Matos",
@@ -17,6 +33,14 @@ window.NOTICIAS = [
     resumo: "Um acidente envolvendo um caminhão, uma carreta e um carro deixou três pessoas feridas na madrugada desta terça-feira (22), na Rodovia Dom Pedro I (SP-065), em Igaratá (SP). Segundo a Agência de Transporte do Estado de São Paulo (Artesp), a ocorrência foi por volta de 0h40, na altura do km 32, no sentido Jacareí: um caminhão teve um pneu estourado e tombou na pista; uma carreta que vinha atrás tentou desviar, invadiu o canteiro central e caiu em uma ribanceira; e um carro não conseguiu evitar a colisão com o caminhão tombado. Duas pessoas ficaram gravemente feridas, uma no caminhão e outra na carreta, e a terceira vítima, que estava no carro, teve ferimentos leves. A perícia foi realizada no local e a pista chegou a ficar totalmente interditada no sentido Jacareí.",
     fonte: "g1 Vale do Paraíba e região, republicado pelo OrbSignal",
     url: "https://orbsignal.com/article/acidente-com-caminho-carreta-e-carro-deixa-trs-feridos-na-rodovia-dom-pedro-i-em-2829225"
+  },
+  {
+    data: "2026-12-21",
+    categoria: "Fiscalização",
+    titulo: "MPT-SE move ação contra o Mix Mateus por comida e água impróprias e falhas de EPI em Aracaju (SE)",
+    resumo: "O Ministério Público do Trabalho em Sergipe (MPT-SE) ajuizou ação civil pública contra o Mateus Supermercados S.A., responsável pelo Mix Mateus, após apurar problemas na comida, na água e nos equipamentos de proteção dos empregados em Aracaju. Segundo o órgão, as irregularidades podem ter alcançado cerca de 300 pessoas, e sete trabalhadores relataram infecção alimentar. Inspeções da Vigilância Sanitária apontaram falhas de higiene e conservação dos alimentos; o Laboratório Central de Saúde Pública de Sergipe identificou Escherichia coli e Staphylococcus aureus em amostra de macarrão com molho e coliformes em um bebedouro dos empregados. Também há relatos de luvas plásticas finas que se rompiam no manuseio de recicláveis e resíduos. O MPT-SE pede água potável e filtrada, condições sanitárias adequadas, fornecimento e fiscalização do uso de EPIs, proibição de tarefas com resíduos sem proteção, indenização coletiva de R$ 500 mil e multas por obrigação descumprida. A empresa informou ter corrigido os problemas, mas, segundo o MPT, sem apresentar laudos; o processo segue em andamento, sem decisão judicial.",
+    fonte: "Jornal do Trabalhista, com informações do MPT-SE",
+    url: "https://jornaldotrabalhista.com.br/noticias/mpt-se-move-acao-contra-mix-mateus-por-comida-e-agua-improprias"
   },
   {
     data: "2026-12-21",

@@ -3,6 +3,30 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-22",
+    categoria: "Acidentes",
+    titulo: "Acidente entre duas carretas no Rodoanel, na Grande São Paulo (SP), deixa motorista preso às ferragens",
+    resumo: "Um acidente envolvendo duas carretas interditou duas faixas do trecho Oeste do Rodoanel Mário Covas, na altura do quilômetro 24, no sentido da Rodovia Fernão Dias, na manhã desta terça-feira (22), na Grande São Paulo. Segundo informações iniciais, a colisão aconteceu por volta das 7h10 e um dos motoristas ficou preso às ferragens, recebendo atendimento de uma equipe de resgate do Corpo de Bombeiros no local. As faixas 1 e 2 permaneceram bloqueadas durante o trabalho de resgate, com congestionamento a partir do km 22; outros dois acidentes no trecho, nos kms 26 e 22, também impactavam o trânsito.",
+    fonte: "g1 São Paulo, republicado pela Radio Web Matos",
+    url: "https://www.radiowebmatos.com.br/news/viewAuto/acidente-entre-duas-carretas-interdita-duas-faixas-do-rodoanel-em-sp-motorista-fica-preso-as-ferragens-e-e-resgatado-pelos-bombeiros"
+  },
+  {
+    data: "2026-12-22",
+    categoria: "Acidentes",
+    titulo: "Acidente com caminhão, carreta e carro deixa três feridos, dois graves, na Rodovia Dom Pedro I, em Igaratá (SP)",
+    resumo: "Um acidente envolvendo um caminhão, uma carreta e um carro deixou três pessoas feridas na madrugada desta terça-feira (22), na Rodovia Dom Pedro I (SP-065), em Igaratá (SP). Segundo a Agência de Transporte do Estado de São Paulo (Artesp), a ocorrência foi por volta de 0h40, na altura do km 32, no sentido Jacareí: um caminhão teve um pneu estourado e tombou na pista; uma carreta que vinha atrás tentou desviar, invadiu o canteiro central e caiu em uma ribanceira; e um carro não conseguiu evitar a colisão com o caminhão tombado. Duas pessoas ficaram gravemente feridas, uma no caminhão e outra na carreta, e a terceira vítima, que estava no carro, teve ferimentos leves. A perícia foi realizada no local e a pista chegou a ficar totalmente interditada no sentido Jacareí.",
+    fonte: "g1 Vale do Paraíba e região, republicado pelo OrbSignal",
+    url: "https://orbsignal.com/article/acidente-com-caminho-carreta-e-carro-deixa-trs-feridos-na-rodovia-dom-pedro-i-em-2829225"
+  },
+  {
+    data: "2026-12-21",
+    categoria: "Acidentes",
+    titulo: "Ônibus com trabalhadores da Alpargatas tomba na PB-100, no Agreste da Paraíba; cerca de 23 pessoas são levadas ao hospital",
+    resumo: "Um ônibus que transportava funcionários da fábrica de calçados Alpargatas, em Campina Grande, tombou na noite desta segunda-feira (21), por volta das 23h, na rodovia PB-100, entre o distrito de Galante e o município de Fagundes, no Agreste da Paraíba. O veículo levava os trabalhadores de volta para casa após o expediente, saiu da pista em uma ponte que interliga as cidades e tombou às margens da rodovia. Segundo o Corpo de Bombeiros, o ônibus estava cheio, mas todos os passageiros estavam sentados, e cerca de sete pessoas tiveram ferimentos leves, como escoriações. O Hospital de Trauma de Campina Grande informou que recebeu aproximadamente 23 pessoas envolvidas no acidente.",
+    fonte: "g1 Paraíba, republicado pelo OrbSignal",
+    url: "https://www.orbsignal.com/article/nibus-com-trabalhadores-tomba-e-deixa-feridos-no-agreste-da-pb-2829065"
+  },
+  {
     data: "2026-12-21",
     categoria: "Acidentes",
     titulo: "Motociclista de 48 anos morre a caminho do trabalho em colisão com carro e ônibus na RJ-102, em Armação dos Búzios (RJ)",

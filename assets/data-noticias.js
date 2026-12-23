@@ -5,6 +5,54 @@ window.NOTICIAS = [
   {
     data: "2026-12-23",
     categoria: "Acidentes",
+    titulo: "Trabalhador morre no hospital após perder a consciência dentro de caminhão-tanque em Ponta Grossa (PR); irmão segue internado",
+    resumo: "O trabalhador André Szember morreu nesta quarta-feira (23), no hospital, após perder a consciência dentro do tanque de um caminhão-tanque em Ponta Grossa, nos Campos Gerais do Paraná, segundo notícia publicada às 12h07. Ele e o irmão, de 32 anos, haviam sido internados em estado grave na terça-feira (22), depois de passarem mal no compartimento de carga do veículo, em uma empresa especializada na limpeza de caminhões no bairro Boa Vista; o estado de saúde do irmão ainda era buscado pela reportagem. Segundo o Corpo de Bombeiros, um dos trabalhadores entrou primeiro no tanque, que transportava óleo vegetal, e perdeu a consciência; o irmão entrou no espaço confinado para tentar ajudar e também ficou inconsciente, e um terceiro irmão teve mal-estar ao tentar prestar auxílio, mas conseguiu sair e acionar o socorro. Os dois ficaram pelo menos 10 minutos desacordados, em meio a um odor forte de produto percebido pelos bombeiros, que fizeram o resgate com equipamento respiratório. De acordo com os bombeiros, o advogado da empresa relatou no local que os trabalhadores fariam uma vistoria e que equipamentos de proteção costumam ser fornecidos, sem saber informar se eram utilizados no momento do incidente. A Polícia Civil informou que não foi acionada para apurar a situação, e a empresa ainda não havia se manifestado.",
+    fonte: "g1 Ponta Grossa e região / RPC, republicado pela Rádio Renascer",
+    url: "https://radiorenascer.com.br/news/viewAuto/trabalhador-morre-apos-entrar-em-caminhao-tanque-para-limpeza-e-desmaiar-em-meio-a-cheiro-forte-no-parana"
+  },
+  {
+    data: "2026-12-23",
+    categoria: "Fiscalização",
+    titulo: "Prefeitura aponta obra irregular embargada ao lado de casa que desabou em Franco da Rocha (SP), com dois mortos e um desaparecido",
+    resumo: "A Prefeitura de Franco da Rocha, na Grande São Paulo, informou nesta quarta-feira (23) que havia identificado em julho uma obra irregular no terreno vizinho à residência de três andares que desabou na madrugada, por volta das 4h50, na Rua Lázaro Roque, no Jardim Cruzeiro, deixando dois mortos e um desaparecido; uma adolescente de 17 anos foi resgatada e levada ao pronto-socorro. Segundo a administração municipal, a movimentação de terra era realizada pela empresa WTR Locação de Máquinas e Equipamentos Ltda., sem alvará de funcionamento nem autorização para a obra; o responsável foi notificado, e a prefeitura determinou a paralisação imediata e serviços de estabilização e contenção do terreno, determinações que não teriam sido cumpridas, com procedimento administrativo em encaminhamento para multa. A prefeitura afirma ter adotado medidas de fiscalização, notificação e embargo desde julho. Para o Corpo de Bombeiros, o peso da piscina de um imóvel acima, o solo encharcado pelas chuvas e a obra ao lado são hipóteses a serem confirmadas pela perícia, que deve concluir a causa; a Defesa Civil interditou preventivamente quatro imóveis na parte superior do talude.",
+    fonte: "UOL Notícias",
+    url: "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/empresa-fazia-obra-irregular-ao-lado-de-casa-que-desabou-em-franco-da-rocha.ghtm"
+  },
+  {
+    data: "2026-12-23",
+    categoria: "Acidentes",
+    titulo: "Trabalhador de 54 anos morre em acidente com rede de alta tensão e caminhão com guindaste em Xanxerê (SC)",
+    resumo: "Um homem de 54 anos morreu no fim da tarde de terça-feira (22), por volta das 18h, após um acidente envolvendo a rede elétrica de alta tensão às margens da BR-282, próximo à entrada do distrito industrial de Xanxerê, no Oeste catarinense, segundo notícia publicada nesta quarta-feira (23). A suspeita inicial é de que ele tenha sofrido uma descarga elétrica enquanto realizava uma atividade profissional no local. Conforme a Polícia Militar, a equipe do Samu já estava no endereço e confirmou o óbito do trabalhador; um caminhão equipado com guindaste articulado estava posicionado próximo a um poste de energia, com a lança e o gancho em contato com a estrutura da rede elétrica. Representantes da empresa de energia desligaram a rede, a área foi isolada e a Polícia Civil e a Polícia Científica foram acionadas para a perícia; a ocorrência foi registrada como morte acidental.",
+    fonte: "Oeste Mais",
+    url: "https://www.oestemais.com/cotidiano/2026/12/23/homem-morre-em-acidente-envolvendo-rede-de-alta-tensao-em-xanxere/"
+  },
+  {
+    data: "2026-12-23",
+    categoria: "Fiscalização",
+    titulo: "Dois trabalhadores rurais paraguaios denunciam condições análogas à escravidão em Alto Paraíso (PR)",
+    resumo: "Dois trabalhadores rurais paraguaios, de 26 e 44 anos, denunciaram ter sido submetidos a condições análogas à escravidão em uma propriedade em Alto Paraíso, no Paraná, em ocorrência atendida pela Polícia Militar na noite de terça-feira (22) e noticiada nesta quarta-feira (23). Segundo o relato deles, foram trazidos ao Brasil após uma proposta de trabalho rural, mas a remuneração recebida era inferior à combinada e não havia custeio para o retorno ao Paraguai. Na averiguação, os policiais constataram condições precárias no imóvel usado como alojamento, com higiene inadequada e preparo improvisado de alimentos. Diante da intenção dos trabalhadores de deixar o local, a assistência social de Alto Paraíso e a rede de acolhimento de Umuarama foram acionadas; um homem de 38 anos, apontado como contratante, foi ouvido e confirmou a contratação e o pagamento do aluguel. A Polícia Militar contatou o delegado de plantão da Polícia Federal de Guaíra, que orientou a liberação dos trabalhadores e do contratante, com inquérito a ser instaurado para apurar as circunstâncias e eventuais responsabilidades.",
+    fonte: "Click Umuarama",
+    url: "https://clickumuarama.com.br/dois-paraguaios-denunciam-condicoes-analogas-a-escravidao-na-regiao-de-umuarama/"
+  },
+  {
+    data: "2026-12-23",
+    categoria: "Acidentes",
+    titulo: "Piscina de prédio em construção desaba e atinge dois andares em Mongaguá (SP); ninguém fica ferido",
+    resumo: "Uma piscina desabou em um prédio em construção na noite de terça-feira (22), em Mongaguá, no litoral de São Paulo, segundo notícia publicada nesta quarta-feira (23); ninguém ficou ferido. A estrutura cedeu enquanto a piscina estava cheia, espalhando água e destroços por dois pavimentos inferiores do Residencial Platinum, no Jardim Luciana. O Corpo de Bombeiros foi acionado às 19h02 e informou que o desabamento ficou restrito à estrutura da piscina, sem comprometer as estruturas vizinhas. Segundo a Defesa Civil, não houve registro de vítimas, desabrigados ou desalojados; a Prefeitura de Mongaguá interditou um trecho da Avenida São Paulo, no sentido Praia Grande, na altura do Fórum, e a causa do desabamento ainda era desconhecida na publicação.",
+    fonte: "UOL Notícias",
+    url: "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/piscina-de-predio-em-construcao-cede-e-atinge-dois-andares-em-sp.ghtm"
+  },
+  {
+    data: "2026-12-22",
+    categoria: "Fundacentro",
+    titulo: "Mortes de trabalhadores em Triunfo (RS) destacam a importância da prevenção da exposição ao benzeno, alerta a Fundacentro",
+    resumo: "A morte de três trabalhadores do Polo Petroquímico de Triunfo, no Rio Grande do Sul, por leucemia mieloide aguda nos últimos anos, sendo a mais recente neste mês, reforça o alerta para os riscos da exposição ocupacional ao benzeno, segundo a Fundacentro em notícia publicada na terça-feira (22). Os casos e o ato em memória das vítimas, divulgados pelo Sindicato dos Trabalhadores da Indústria Petroquímica de Triunfo (Sindipolo), reforçam, para a instituição, a necessidade de investigar a possível relação dos adoecimentos com o trabalho e fortalecer a prevenção, a fiscalização e a vigilância em saúde do trabalhador. O diretor de Conhecimento e Tecnologia da Fundacentro, Remígio Todeschini, defende avanços nas Normas Regulamentadoras nº 9 e nº 15, Anexo 11, com a adoção do Valor de Referência Tecnológico (VRT) de 0,5 ppm, conforme nota técnica da instituição de 2024, e lembra que o benzeno é uma substância reconhecidamente cancerígena, sem limiar seguro de exposição; segundo ele, a cada ano, de acordo com a Fiocruz, mais de 300 trabalhadores morrem no Brasil por leucemia mieloide.",
+    fonte: "Fundacentro / gov.br",
+    url: "https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2026/dezembro/mortes-de-trabalhadores-em-triunfo-destacam-a-importancia-da-prevencao-da-exposicao-ao-benzeno"
+  },
+  {
+    data: "2026-12-23",
+    categoria: "Acidentes",
     titulo: "Dois irmãos são internados em estado grave após perderem a consciência dentro de caminhão-tanque em Ponta Grossa (PR)",
     resumo: "Dois irmãos, de 26 e 28 anos, foram internados em estado grave em Ponta Grossa, nos Campos Gerais do Paraná, após perderem a consciência dentro do tanque de um caminhão-tanque, em uma empresa especializada na limpeza de caminhões. Segundo o Corpo de Bombeiros, o caso foi registrado na terça-feira (22): um deles entrou primeiro no tanque, que transportava óleo vegetal, para fazer uma espécie de vistoria e desmaiou; o irmão percebeu a demora, entrou no espaço confinado para tentar ajudar e também ficou inconsciente. Os dois ficaram pelo menos 10 minutos desacordados dentro do tanque, onde os bombeiros perceberam um odor forte de produto, e foram resgatados com equipamento respiratório. Eles foram levados pelo Samu ao Hospital Universitário Regional da Universidade Estadual de Ponta Grossa (HU-UEPG), sem atualização sobre o estado de saúde na publicação da notícia, nesta quarta-feira (23).",
     fonte: "g1 Ponta Grossa e região / RPC, republicado pela Rádio Renascer",

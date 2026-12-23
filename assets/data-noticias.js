@@ -3,6 +3,46 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-23",
+    categoria: "Acidentes",
+    titulo: "Dois irmãos são internados em estado grave após perderem a consciência dentro de caminhão-tanque em Ponta Grossa (PR)",
+    resumo: "Dois irmãos, de 26 e 28 anos, foram internados em estado grave em Ponta Grossa, nos Campos Gerais do Paraná, após perderem a consciência dentro do tanque de um caminhão-tanque, em uma empresa especializada na limpeza de caminhões. Segundo o Corpo de Bombeiros, o caso foi registrado na terça-feira (22): um deles entrou primeiro no tanque, que transportava óleo vegetal, para fazer uma espécie de vistoria e desmaiou; o irmão percebeu a demora, entrou no espaço confinado para tentar ajudar e também ficou inconsciente. Os dois ficaram pelo menos 10 minutos desacordados dentro do tanque, onde os bombeiros perceberam um odor forte de produto, e foram resgatados com equipamento respiratório. Eles foram levados pelo Samu ao Hospital Universitário Regional da Universidade Estadual de Ponta Grossa (HU-UEPG), sem atualização sobre o estado de saúde na publicação da notícia, nesta quarta-feira (23).",
+    fonte: "g1 Ponta Grossa e região / RPC, republicado pela Rádio Renascer",
+    url: "https://radiorenascer.com.br/news/viewAuto/trabalhador-desmaia-apos-entrar-em-caminhao-tanque-para-limpeza-irmao-tenta-ajudar-e-ambos-sao-internados-em-estado-grave-no-parana"
+  },
+  {
+    data: "2026-12-22",
+    categoria: "Fundacentro",
+    titulo: "Projeto Trabalho Saudável e Seguro na Pesca Artesanal inicia curso básico para agentes territoriais",
+    resumo: "O Projeto Trabalho Saudável e Seguro na Pesca Artesanal (PTSSPA), da Fundacentro com o Ministério do Trabalho e Emprego (MTE), iniciou uma nova etapa de formação de seus Agentes Territoriais da Pesca Artesanal por meio da plataforma Moodle, segundo notícia publicada na noite de terça-feira (22). O Curso Básico para Agentes Territoriais da Pesca Artesanal é organizado em módulos sobre o papel do agente territorial, a responsabilidade dos bolsistas, o universo da pesca artesanal e o equilíbrio ambiental, noções de Saúde e Segurança no Trabalho, território, políticas públicas, diversidade de gênero e registro de informações, com aulas em vídeo, textos, materiais de apoio e atividades avaliativas. A formação busca qualificar a atuação dos agentes e fortalecer a multiplicação de conhecimentos nas comunidades pesqueiras, contribuindo para a prevenção de acidentes e adoecimentos na pesca artesanal.",
+    fonte: "Fundacentro / gov.br",
+    url: "https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2026/dezembro/projeto-trabalho-saudavel-e-seguro-na-pesca-artesanal-inicia-curso-basico-para-agentes-territoriais"
+  },
+  {
+    data: "2026-12-22",
+    categoria: "Fundacentro",
+    titulo: "Fundacentro e MTE abrem seleção de bolsistas para projeto de saúde e segurança na pesca artesanal",
+    resumo: "A Fundacentro, em parceria com o Ministério do Trabalho e Emprego (MTE), abriu inscrições para vagas remanescentes e cadastro de reserva de bolsistas do Projeto Trabalho Saudável e Seguro na Pesca Artesanal, segundo notícia publicada na terça-feira (22). O chamamento, do Edital nº 10/2026, contempla Agentes Territoriais de Pesca Artesanal Local em municípios do Maranhão e do Pará e profissionais de comunicação para a Equipe Nacional, nas áreas de Jornalismo e de Animação, Ilustração e Motion Design. As candidaturas vão até as 23h59 de 3 de janeiro de 2027, pelo horário de Brasília, exclusivamente pelo formulário eletrônico do chamamento. Os bolsistas atuarão em pesquisa e extensão voltadas à promoção da saúde e da segurança no trabalho na pesca artesanal; o resultado final está previsto para 19 de janeiro de 2027.",
+    fonte: "Fundacentro / gov.br",
+    url: "https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2026/dezembro/fundacentro-e-mte-abrem-selecao-de-bolsistas-para-projeto-na-pesca-artesanal"
+  },
+  {
+    data: "2026-12-22",
+    categoria: "Acidentes",
+    titulo: "Operador de máquinas de 39 anos morre após pulverizador atingir rede elétrica em Itaberaí (GO)",
+    resumo: "Um operador de máquinas de 39 anos morreu após sofrer uma descarga elétrica enquanto operava um trator acoplado a um equipamento de pulverização em uma propriedade rural de Itaberaí, no noroeste de Goiás, segundo o Corpo de Bombeiros. O caso aconteceu na segunda-feira (21), durante a pulverização de uma lavoura de soja: de acordo com testemunhas, partes do maquinário atingiram e romperam um cabo da rede elétrica, causando o acidente, e o trabalhador morreu ainda no local. Em nota, a Equatorial Goiás informou que a rede atingida era particular, de baixa tensão, sob responsabilidade do consumidor, e que não foram identificadas irregularidades nas instalações da distribuidora até o ponto de conexão; a apuração das circunstâncias caberá às autoridades competentes. A notícia foi publicada na noite de terça-feira (22).",
+    fonte: "g1 Goiás, republicado pela Nova FM 104",
+    url: "https://novafm104.com.br/news/viewAuto/homem-morre-apos-pulverizador-atingir-rede-eletrica-em-goias"
+  },
+  {
+    data: "2026-12-22",
+    categoria: "Fiscalização",
+    titulo: "Auditores-Fiscais resgatam 20 pessoas de trabalho análogo à escravidão em clínicas de reabilitação em Cuiabá (MT)",
+    resumo: "Auditores-Fiscais do Trabalho resgataram 20 pessoas em uma ação fiscal realizada na quinta-feira (17) em duas clínicas de reabilitação de dependentes químicos e de pessoas com transtornos mentais em Cuiabá (MT), segundo notícia publicada na terça-feira (22) pelo Sindicato Nacional dos Auditores Fiscais do Trabalho (SINAIT). A fiscalização constatou trabalho análogo à escravidão, com trabalho forçado, cerceamento de liberdade, ausência de salários, retenção de documentos e cartões bancários, jornadas exaustivas de até 20 horas por dia, agressões físicas, racionamento de comida e alojamentos degradantes e superlotados. Os internos eram obrigados a fazer faxina dentro e fora das clínicas e serviços de pedreiro e reforma. Os empregadores foram notificados a cessar as atividades e pagar as verbas rescisórias; os resgatados terão guias do Seguro-Desemprego do Trabalhador Resgatado e acompanhamento pós-resgate.",
+    fonte: "SINAIT (Sindicato Nacional dos Auditores Fiscais do Trabalho)",
+    url: "https://www.sinait.org.br/noticia/23537/auditores-fiscais-do-trabalho-resgatam-20-pessoas-em-clinicas-de-reabilitacao-de-dependentes-quimicos-e-pessoas-com-transtornos-mentais?print"
+  },
+  {
     data: "2026-12-22",
     categoria: "Acidentes",
     titulo: "Trabalhador de 27 anos morre esmagado por trator em fazenda de Turvolândia (MG)",

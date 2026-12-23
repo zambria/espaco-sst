@@ -5,6 +5,22 @@ window.NOTICIAS = [
   {
     data: "2026-12-22",
     categoria: "Acidentes",
+    titulo: "Trabalhador de 27 anos morre esmagado por trator em fazenda de Turvolândia (MG)",
+    resumo: "Um trabalhador de 27 anos morreu em um acidente com trator enquanto trabalhava em uma fazenda de Turvolândia, no Sul de Minas, segundo notícia publicada nesta terça-feira (22). De acordo com a Polícia Militar, o trator foi encontrado tombado em uma ribanceira, com o trabalhador preso sob o veículo, já sem vida; a suspeita é que o acidente tenha ocorrido enquanto ele conduzia o trator pelo terreno. A perícia da Polícia Civil foi acionada para apurar as circunstâncias, e o corpo foi encaminhado ao Instituto Médico Legal (IML) de Pouso Alegre.",
+    fonte: "Minas Conectada, com informações do Terra do Mandu e da Polícia Militar",
+    url: "https://minasconectada.com.br/2026/12/22/jovem-27-anos-morre-esmagado-trator-trabalhando/"
+  },
+  {
+    data: "2026-12-22",
+    categoria: "Acidentes",
+    titulo: "Motorista de caminhão munck morre após bater contra poste em Barra do Garças (MT); suspeita é de falha nos freios",
+    resumo: "Um motorista que trabalhava com eletrificação rural morreu na manhã desta terça-feira (22), por volta das 7h, após o caminhão munck que conduzia bater contra um poste de energia elétrica no bairro Anchieta, em Barra do Garças (MT). Segundo informações preliminares, ele havia abastecido o veículo e seguia em direção a um espaço de eventos quando teria ocorrido uma falha no sistema de freios durante uma descida; com a perda de controle, o caminhão ganhou velocidade e colidiu contra o poste, destruindo a cabine. Equipes do Corpo de Bombeiros foram acionadas, mas o motorista, que prestava serviços de instalação de postes em um condomínio no bairro, morreu no local. A Polícia Civil vai investigar as circunstâncias, incluindo a suspeita de falha nos freios.",
+    fonte: "Panorama Coletivo, com informações do Araguaia Notícia",
+    url: "https://www.panoramacoletivo.com/noticia/motorista-morre-apos-caminhao-desgovernado-bater-contra-poste-em-barra-do-garcas"
+  },
+  {
+    data: "2026-12-22",
+    categoria: "Acidentes",
     titulo: "Bombeiros resgatam trabalhador de 19 anos soterrado em obra de saneamento em Maracanaú (CE) após cerca de nove horas",
     resumo: "Um trabalhador de 19 anos foi resgatado pelos bombeiros na madrugada desta terça-feira (22), por volta de 1h, após ficar soterrado pelo desmoronamento de um barranco em um canteiro de obras no bairro Luzardo Viana, em Maracanaú, na Região Metropolitana de Fortaleza. Segundo o Corpo de Bombeiros, ele e outro homem trabalhavam em uma obra de saneamento particular e já haviam encerrado o expediente quando voltaram ao local, por volta das 16h de segunda-feira (21), para buscar ferramentas deixadas nas valas. Com o deslocamento de terra, um deles ficou com as pernas presas e foi retirado por populares; o jovem ficou quase todo encoberto, só com a cabeça e um braço de fora. Os bombeiros escoraram a área com tapumes e trabalharam em revezamento por cerca de nove horas. Ele foi levado ao hospital com suspeita de fratura em um dos braços e desidratação.",
     fonte: "g1 Ceará, republicado pela Rádio Jovem Gospel",
@@ -49,6 +65,14 @@ window.NOTICIAS = [
     resumo: "Um ônibus que transportava funcionários da fábrica de calçados Alpargatas, em Campina Grande, tombou na noite desta segunda-feira (21), por volta das 23h, na rodovia PB-100, entre o distrito de Galante e o município de Fagundes, no Agreste da Paraíba. O veículo levava os trabalhadores de volta para casa após o expediente, saiu da pista em uma ponte que interliga as cidades e tombou às margens da rodovia. Segundo o Corpo de Bombeiros, o ônibus estava cheio, mas todos os passageiros estavam sentados, e cerca de sete pessoas tiveram ferimentos leves, como escoriações. O Hospital de Trauma de Campina Grande informou que recebeu aproximadamente 23 pessoas envolvidas no acidente.",
     fonte: "g1 Paraíba, republicado pelo OrbSignal",
     url: "https://www.orbsignal.com/article/nibus-com-trabalhadores-tomba-e-deixa-feridos-no-agreste-da-pb-2829065"
+  },
+  {
+    data: "2026-12-21",
+    categoria: "Acidentes",
+    titulo: "Homem de 51 anos morre após trator tombar em parreiral em Antônio Prado (RS)",
+    resumo: "Um homem de 51 anos morreu após o tombamento de um trator em um parreiral no interior de Antônio Prado (RS), na noite de segunda-feira (21), na localidade de Capela Santo Isidoro, na Linha Silva. O Serviço Civil Auxiliar de Bombeiros recebeu o chamado por volta das 22h: o trator tombou em um trecho em declive e o homem ficou preso sob o veículo. Quando os bombeiros chegaram, a vítima já não apresentava sinais vitais, e o Samu confirmou a morte no local. A área foi isolada para a perícia do Instituto-Geral de Perícias (IGP).",
+    fonte: "Studio Notícias, com informações do 42º Serviço Civil Auxiliar de Bombeiros de Antônio Prado",
+    url: "https://www.studio.tv.br/2026/12/homem-de-51-anos-morre-apos-trator-tombar-em-parreiral-em-antonio-prado/"
   },
   {
     data: "2026-12-21",

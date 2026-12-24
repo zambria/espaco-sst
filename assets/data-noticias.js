@@ -4,6 +4,30 @@
 window.NOTICIAS = [
   {
     data: "2026-12-23",
+    categoria: "Acidentes",
+    titulo: "Mecânico morre atropelado por caminhão canavieiro durante manutenção nos freios em Cianorte (PR)",
+    resumo: "Um mecânico morreu na noite desta quarta-feira (23), por volta das 23h30, após ser atropelado por um caminhão canavieiro enquanto fazia a manutenção do sistema de freios do veículo na Estrada Saquarema, área rural do distrito de São Lourenço, em Cianorte, no noroeste do Paraná, segundo a Polícia Militar. O caminhão Volvo FH12, acoplado a um semirreboque, havia apresentado pane com travamento dos freios e o profissional foi acionado para o conserto. Segundo o relato do motorista, durante a substituição de uma peça o mecânico se posicionou embaixo do caminhão e pediu que o condutor liberasse parcialmente o freio de estacionamento; o veículo se movimentou em um trecho de declive, atropelou o trabalhador e colidiu contra um Fiat Fiorino da vítima. O Samu constatou o óbito no local, a área foi isolada para a Polícia Civil e a Polícia Científica, o teste do etilômetro do motorista deu negativo e as circunstâncias serão investigadas pela Polícia Civil.",
+    fonte: "Blog do Chaguinhas (Atento a Rede, com informações da Polícia Militar)",
+    url: "http://www.blogdochaguinhas.com.br/2026/12/mecanico-morre-atropelado-por-caminhao.html"
+  },
+  {
+    data: "2026-12-23",
+    categoria: "Jornada",
+    titulo: "Petroleiros suspendem greve após mediação do TST; nova proposta da BRASERV será votada em assembleia",
+    resumo: "A categoria dos petroleiros deliberou na tarde desta quarta-feira (23) pela suspensão do movimento de greve enquanto durar a mediação em curso na Justiça do Trabalho, conduzida pelo vice-presidente do Tribunal Superior do Trabalho (TST), ministro Guilherme Augusto Caputo Bastos, segundo a Secom/TST. Pelos empregadores, a BRASERV Petróleo Ltda. se comprometeu a analisar as pretensões dos trabalhadores e formular nova proposta, a ser submetida à apreciação e votação em assembleia; a reunião bilateral de negociação está marcada para 7 de janeiro de 2027. A empresa requereu a desistência do Dissídio Coletivo de Greve em relação ao Sindipetro/ES, pedido que será apreciado pela relatora do dissídio. O Ministério Público do Trabalho participou da mediação, e a suspensão da greve permanece condicionada à continuidade das tratativas.",
+    fonte: "Central do Direito (com informações da Secom/TST)",
+    url: "https://centraldodireito.com.br/noticias/tst-suspende-greve-de-petroleiros-com-mediacao-do-ministro-caputo-bastos"
+  },
+  {
+    data: "2026-12-23",
+    categoria: "Jornada",
+    titulo: "Trabalhadores do transporte coletivo de Uberlândia aprovam acordo com escala 5x2 e jornada caindo até 36 horas em 2027",
+    resumo: "Os trabalhadores do transporte coletivo de Uberlândia (MG) aprovaram em assembleia, nesta quarta-feira (23), a proposta de acordo negociada com as empresas, descartando o indicativo de greve, segundo a V9 TV Uberlândia. A proposta foi construída na terça-feira (22), após dias de negociação com mediação do Ministério Público do Trabalho, e prevê a implantação da escala 5x2, redução gradual da jornada, reajustes salariais e aumento do vale-alimentação para as funções de menor remuneração; na assembleia da manhã, 80% dos presentes aprovaram, cerca de 12% rejeitaram e 8% se abstiveram. As empresas manterão a jornada atual até 31 de dezembro e, a partir de janeiro, fiscais, agentes de estação e motoristas cumprem transição em quatro etapas, sempre com cinco jornadas por semana: 42 horas semanais (8h24 por dia) desde 1º de janeiro de 2027, 40 horas (8h por dia) desde 1º de abril, 38 horas (7h36 por dia) desde 1º de julho e 36 horas (7h12 por dia) desde 1º de outubro — além do limite de 40 horas da Emenda Constitucional nº 141/2026, combinada com a data-base da categoria, em 1º de janeiro.",
+    fonte: "V9 TV Uberlândia",
+    url: "https://painel.prod.unitri.edu.br/policia/trabalhadores-do-transporte-coletivo-aprovam-acordo-e-descartam-greve-em-uberlandia/"
+  },
+  {
+    data: "2026-12-23",
     categoria: "Jornada",
     titulo: "Após audiência com a FENAJ, ministro Luiz Marinho propõe mesa de mediação sobre a jornada dos jornalistas na escala 5x2",
     resumo: "Em audiência nesta quarta-feira (23) com as direções da Federação Nacional dos Jornalistas (FENAJ), da Federação Interestadual dos Trabalhadores em Radiodifusão e Televisão (FITERT) e da Federação Nacional dos Radialistas e Multimídias (FENARTE), o ministro do Trabalho e Emprego, Luiz Marinho, propôs instalar uma mesa de mediação com o setor patronal para discutir os impasses da implantação da escala 5x2, segundo a FENAJ. As entidades afirmam que a Nota Informativa SEI nº 6158/2026 vem sendo usada por empresas para impor jornadas diárias de até 8h24 aos jornalistas, acima do limite de sete horas do artigo 304 da CLT, e pediram a suspensão imediata da nota; a FENAJ apresentou indicadores de adoecimento físico e mental da categoria identificados em pesquisa da Fundacentro e defendeu que a jornada especial, de cinco horas diárias, é instrumento de proteção à saúde e não pode ser redistribuída do sexto dia para os cinco dias restantes. O ministro apresentou o entendimento de distribuir as 30 horas semanais em cinco dias, com jornada diária de seis horas, reconheceu que a ampliação como vem sendo implantada reduz o valor da hora trabalhada e afirmou que jornadas de 7h12 ou 8h24 impostas pelas empresas são ilegais. A FENAJ manteve a mobilização, com atividades de 28 a 30 de dezembro e em Brasília no dia 4 de janeiro, e orientou denúncias às Superintendências Regionais do Trabalho e ao Ministério Público do Trabalho.",

@@ -3,6 +3,14 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-15",
+    categoria: "Jurisprudência",
+    titulo: "Tema 321 do TST: quem aplica injetáveis na farmácia tem insalubridade em grau médio, mesmo com EPI",
+    resumo: "O Tribunal Superior do Trabalho aprovou, em sessão virtual do Tribunal Pleno realizada de 2 a 11 de dezembro e divulgada em 15 de dezembro, a tese do Tema 321 dos recursos de revista repetitivos: os trabalhadores de farmácias e drogarias que, em suas atividades rotineiras, aplicam substâncias injetáveis em clientes do estabelecimento, ainda que de forma intermitente, têm direito ao adicional de insalubridade em grau médio, nos termos do Anexo 14 da NR-15 (agentes biológicos), independentemente da comprovação do uso de EPIs. O processo paradigma é o RR-1001667-19.2024.5.02.0313. Na prática, o que decide é a tarefa, não o cargo: balconista, atendente, farmacêutico ou gerente que aplica injeção como parte da rotina entra na tese, e ficha de entrega de luvas não afasta o adicional, que no grau médio corresponde a 20%. Para farmácias e drogarias, o caminho é mapear quem aplica injetáveis em cada loja, revisar laudo, PGR e folha, e manter as medidas de prevenção contra agentes biológicos e acidentes com perfurocortantes.",
+    fonte: "Tribunal Superior do Trabalho (TST)",
+    url: "https://www.tst.jus.br/-/tst-define-teses-sobre-nulidade-processual-por-falta-de-voto-vencido-e-sobre-insalubridade-para-quem-aplica-vacinas-farmacias"
+  },
+  {
     data: "2026-12-17",
     categoria: "Jurisprudência",
     titulo: "TST mantém insalubridade apesar do EPI e manda reavaliar a Súmula 80",

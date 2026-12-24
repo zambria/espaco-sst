@@ -260,6 +260,21 @@ function montarComentarios(){
   });
 }
 
+var cacheAudioLongo={};
+function carregarAudioLongo(partes){
+  var chave=partes.join(",");
+  if(!cacheAudioLongo[chave]){
+    cacheAudioLongo[chave]=Promise.all(partes.map(function(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u);return r.text();});}))
+    .then(function(textos){
+      var b64=textos.join("").replace(/\s+/g,"");
+      var bin=atob(b64);var bytes=new Uint8Array(bin.length);
+      for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+      return URL.createObjectURL(new Blob([bytes],{type:"audio/ogg; codecs=opus"}));
+    })
+    .catch(function(e){delete cacheAudioLongo[chave];throw e;});
+  }
+  return cacheAudioLongo[chave];
+}
 function playerLongo(ep){
   return '<div class="player-longo"><button type="button" class="botao ouvir-longo" data-partes="'+esc((ep.partes||[]).join(","))+'">▶ Ouvir episódio ('+esc(ep.duracao)+')</button></div>';
 }
@@ -268,12 +283,8 @@ function ligarPlayersLongos(){
     btn.addEventListener("click",function(){
       var partes=btn.dataset.partes.split(",").filter(Boolean);
       btn.disabled=true;btn.textContent="Carregando episódio…";
-      Promise.all(partes.map(function(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u);return r.text();});}))
-      .then(function(textos){
-        var b64=textos.join("").replace(/\s+/g,"");
-        var bin=atob(b64);var bytes=new Uint8Array(bin.length);
-        for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
-        var url=URL.createObjectURL(new Blob([bytes],{type:"audio/ogg; codecs=opus"}));
+      carregarAudioLongo(partes)
+      .then(function(url){
         var audio=document.createElement("audio");
         audio.controls=true;audio.src=url;audio.style.width="100%";
         btn.parentNode.replaceChild(audio,btn);
@@ -282,6 +293,98 @@ function ligarPlayersLongos(){
       .catch(function(){btn.disabled=false;btn.textContent="Não carregou — tocar para tentar de novo";});
     });
   });
+}
+
+/* ---------- playlist: todos os podcasts longos em sequência ---------- */
+function episodiosLongos(){
+  var lista=[];
+  (window.PODCAST_SERIES||[]).forEach(function(serie){
+    serie.episodios.slice().reverse().forEach(function(ep){
+      lista.push({serie:serie.serie,titulo:ep.titulo,duracao:ep.duracao,data:ep.data,descricao:ep.descricao,partes:ep.partes||[]});
+    });
+  });
+  return lista;
+}
+function paginaPlaylist(){
+  titulo("Playlist de podcasts do Espaço SST");
+  var lista=episodiosLongos();
+  main.innerHTML='<h1>▶️ Playlist — podcasts longos</h1>'+
+  '<p class="lead">Todos os episódios longos do Espaço SST numa fila só: aperte o play e ouça um atrás do outro, no automático. Se preferir, toque em qualquer episódio da lista para começar por ele.</p>'+
+  '<div class="cartao playlist-player" id="playlistPlayer">'+
+  '<p class="meta" id="playlistSerie">Pronto para tocar</p>'+
+  '<h2 id="playlistTitulo" style="margin:.2em 0">'+esc(lista.length?lista[0].titulo:"")+'</h2>'+
+  '<audio id="playlistAudio" controls preload="none" style="width:100%"></audio>'+
+  '<div class="playlist-botoes">'+
+  '<button type="button" class="botao secundario" id="playlistAnterior">⏮ Anterior</button>'+
+  '<button type="button" class="botao" id="playlistPlay">▶ Tocar tudo</button>'+
+  '<button type="button" class="botao secundario" id="playlistProxima">Próxima ⏭</button>'+
+  '</div>'+
+  '<p class="meta" id="playlistEstado">'+lista.length+' episódios na fila, do primeiro ao mais recente.</p>'+
+  '</div>'+
+  '<ol class="playlist-lista">'+
+  lista.map(function(ep,i){
+    return '<li><button type="button" class="playlist-item" data-i="'+i+'">'+
+    '<span class="playlist-num">'+(i+1)+'</span>'+
+    '<span class="playlist-info"><strong>'+esc(ep.titulo)+'</strong>'+
+    '<small>'+esc(ep.serie)+' · '+esc(ep.duracao)+' · '+dataBR(ep.data)+'</small></span>'+
+    '<span class="playlist-icone" aria-hidden="true">▶</span></button></li>';
+  }).join("")+'</ol>';
+  var audio=document.getElementById("playlistAudio");
+  var atual=-1,carregando=false;
+  function marcar(){
+    Array.prototype.forEach.call(document.querySelectorAll(".playlist-item"),function(el,i){
+      el.classList.toggle("tocando",i===atual);
+      if(i===atual)el.setAttribute("aria-current","true");else el.removeAttribute("aria-current");
+      el.querySelector(".playlist-icone").textContent=i===atual?(audio.paused?"▶":"⏸"):"▶";
+    });
+    document.getElementById("playlistAnterior").disabled=atual<=0;
+    document.getElementById("playlistProxima").disabled=atual<0||atual>=lista.length-1;
+    document.getElementById("playlistPlay").textContent=atual<0?"▶ Tocar tudo":(audio.paused?"▶ Continuar":"⏸ Pausar");
+  }
+  function tocar(i){
+    if(i<0||i>=lista.length||carregando)return;
+    atual=i;carregando=true;
+    var ep=lista[i];
+    document.getElementById("playlistSerie").textContent=ep.serie+" · episódio "+(i+1)+" de "+lista.length+" · "+ep.duracao;
+    document.getElementById("playlistTitulo").textContent=ep.titulo;
+    document.getElementById("playlistEstado").textContent="Carregando episódio…";
+    marcar();
+    carregarAudioLongo(ep.partes).then(function(url){
+      carregando=false;
+      if(atual!==i)return;
+      audio.src=url;
+      document.getElementById("playlistEstado").textContent="Tocando agora. Ao terminar, o próximo entra sozinho.";
+      audio.play();
+      marcar();
+      if(i+1<lista.length)carregarAudioLongo(lista[i+1].partes).catch(function(){});
+    }).catch(function(){
+      carregando=false;
+      document.getElementById("playlistEstado").textContent="Não carregou — toque no episódio para tentar de novo.";
+      marcar();
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".playlist-item"),function(el){
+    el.addEventListener("click",function(){
+      var i=Number(el.dataset.i);
+      if(i===atual&&audio.src){if(audio.paused)audio.play();else audio.pause();marcar();}
+      else tocar(i);
+    });
+  });
+  document.getElementById("playlistPlay").addEventListener("click",function(){
+    if(atual<0)tocar(0);
+    else if(audio.paused)audio.play();
+    else audio.pause();
+    marcar();
+  });
+  document.getElementById("playlistAnterior").addEventListener("click",function(){tocar(atual-1);});
+  document.getElementById("playlistProxima").addEventListener("click",function(){tocar(atual+1);});
+  audio.addEventListener("ended",function(){
+    if(atual+1<lista.length)tocar(atual+1);
+    else{document.getElementById("playlistEstado").textContent="Fim da playlist. Obrigado por ouvir!";marcar();}
+  });
+  audio.addEventListener("play",marcar);
+  audio.addEventListener("pause",marcar);
+  marcar();
 }
 function paginaPodcast(){
   titulo("Podcasts do Espaço SST");
@@ -297,6 +400,7 @@ function paginaPodcast(){
   '<div class="cartao dupla"><img src="img/rafael-e-marina.svg" alt="Rafael e Marina, apresentadores dos podcasts do Espaço SST" loading="lazy">'+
   '<p><strong>Rafael e Marina</strong> apresentam os podcasts da casa. Os dois são entusiastas e comentaristas de Segurança e Saúde no Trabalho — estudam e pesquisam o assunto para conversar sobre ele, sem serem formados na área. O conteúdo é de estudo e divulgação e não substitui profissionais habilitados nem o texto oficial das normas.</p></div>'+
   series+
+  '<p><a class="botao" href="#/playlist">▶️ Ouvir todos os longos em sequência — Playlist</a></p>'+
   '<h2>🎧 '+esc(window.PODCAST.serie)+'</h2><p class="lead">'+esc(window.PODCAST.descricao)+'</p>'+
   eps.map(function(ep){
     var temResumo=(window.NRS||[]).some(function(nr){return nr.n===ep.nr;});
@@ -562,6 +666,7 @@ function rota(){
   else if(partes[0]==="simulacoes")paginaSimulacoes();
   else if(partes[0]==="simulacao")paginaSimulacao(partes[1]);
   else if(partes[0]==="podcast")paginaPodcast();
+  else if(partes[0]==="playlist")paginaPlaylist();
   else if(partes[0]==="aulao")paginaAulao();
   else if(partes[0]==="aula")paginaAula(partes[1]);
   else if(partes[0]==="posts")paginaPosts();

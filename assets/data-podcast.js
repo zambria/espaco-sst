@@ -815,6 +815,62 @@ window.PODCAST_SERIES = [
     descricao: "Bate-papo livre sobre o que move a Segurança e Saúde no Trabalho: portarias, debates da área, cultura de prevenção e os temas do momento, com exemplos práticos.",
     episodios: [
       {
+        titulo: "SST em Conversa 12: quem vive das águas também trabalha — pesca artesanal, sol, rede e o direito de voltar para casa",
+        duracao: "32min36s",
+        data: "2026-12-24",
+        descricao: "A pesca artesanal como trabalho: sol durante toda a jornada, queda na água, esforço ao puxar a rede, cortes, motor, poluição dos rios, mulheres pescadoras, sub-registro de acidentes e seguro-defeso, a partir do Projeto Trabalho Saudável e Seguro na Pesca Artesanal, da Fundacentro com o Ministério do Trabalho e Emprego.",
+        partes: ["audio-longo/conversa-12.parte1.b64.txt", "audio-longo/conversa-12.parte2.b64.txt"]
+      },
+      {
+        titulo: "SST em Conversa 11: a obra pequena também é canteiro — CANPAT Construção 2027 e a prevenção que começa antes do primeiro tijolo",
+        duracao: "31min36s",
+        data: "2026-12-23",
+        descricao: "A CANPAT Construção 2027 e a prevenção nas pequenas obras: reforma, casa de dois andares e galpão de bairro também são canteiro de obras para a NR-18, com PGR e responsabilidades desde antes do primeiro tijolo.",
+        partes: ["audio-longo/conversa-11.parte1.b64.txt", "audio-longo/conversa-11.parte2.b64.txt"]
+      },
+      {
+        titulo: "SST em Conversa 10: quando o acidente entra na folha — o FAP 2027 e o preço de não prevenir",
+        duracao: "35min36s",
+        data: "2026-12-22",
+        descricao: "O Fator Acidentário de Prevenção na vigência de 2027: como o histórico de acidentes e doenças do trabalho mexe na folha de pagamento das empresas e por que prevenir sai mais barato que pagar o agravamento.",
+        partes: ["audio-longo/conversa-10.parte1.b64.txt", "audio-longo/conversa-10.parte2.b64.txt"]
+      },
+      {
+        titulo: "SST em Conversa 09: o mapa de 2027 — as NRs que entram na mesa da CTPP, da empilhadeira ao arquivo empoeirado",
+        duracao: "32min13s",
+        data: "2026-12-21",
+        descricao: "A agenda regulatória da CTPP para 2027: quais Normas Regulamentadoras entram na mesa de discussão, o que cada pauta pode mexer na prática e como se preparar antes de a mudança chegar.",
+        partes: ["audio-longo/conversa-09.parte1.b64.txt", "audio-longo/conversa-09.parte2.b64.txt"]
+      },
+      {
+        titulo: "SST em Conversa 08: o fiscal que não bate na porta — déficit de auditores, DET, Khronos e o eSocial da SST",
+        duracao: "32min51s",
+        data: "2026-12-20",
+        descricao: "Fiscalização com déficit de auditores-fiscais, o Domicílio Eletrônico Trabalhista, o sistema Khronos e os eventos de SST do eSocial: como o Estado enxerga a empresa mesmo sem bater na porta.",
+        partes: ["audio-longo/conversa-08.parte1.b64.txt", "audio-longo/conversa-08.parte2.b64.txt"]
+      },
+      {
+        titulo: "SST em Conversa 07: noventa dias sem multa não são noventa dias sem risco — STF, NR-1 e os fatores psicossociais",
+        duracao: "33min52s",
+        data: "2026-12-19",
+        descricao: "A decisão do STF que prorrogou por 90 dias a suspensão das sanções ligadas a cinco itens da NR-1 sobre fatores psicossociais: a norma segue vigente, as obrigações continuam e o risco não espera a multa voltar.",
+        partes: ["audio-longo/conversa-07.parte1.b64.txt", "audio-longo/conversa-07.parte2.b64.txt"]
+      },
+      {
+        titulo: "SST em Conversa 06: a cadeira que denuncia a empresa — cinco anos de NR-17 e o que 12.511 autos de infração revelam",
+        duracao: "30min10s",
+        data: "2026-12-18",
+        descricao: "Cinco anos da redação atual da NR-17, a norma de ergonomia, pelos números da fiscalização: 12.511 autos de infração e o que eles revelam sobre cadeiras, postos de trabalho e organização do trabalho.",
+        partes: ["audio-longo/conversa-06.parte1.b64.txt", "audio-longo/conversa-06.parte2.b64.txt"]
+      },
+      {
+        titulo: "SST em Conversa 05: o tênis do coletor, a argamassadeira e a cabine adiada — o que a CTPP aprovou para a NR-38 e a NR-18",
+        duracao: "31min40s",
+        data: "2026-12-17",
+        descricao: "O que a 31ª Reunião Ordinária da CTPP aprovou para a NR-38, do trabalho de limpeza urbana e manejo de resíduos, e para a NR-18, da construção: calçado do coletor, argamassadeira e prazos que ganharam mais tempo.",
+        partes: ["audio-longo/conversa-05.parte1.b64.txt", "audio-longo/conversa-05.parte2.b64.txt"]
+      },
+      {
         titulo: "SST em Conversa 04: um número de um a quatro pode mudar a equipe de segurança — grau de risco, NR-4 e o futuro do SESMT",
         duracao: "30min28s",
         data: "2026-12-16",

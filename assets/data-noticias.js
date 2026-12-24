@@ -3,6 +3,14 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-17",
+    categoria: "Jurisprudência",
+    titulo: "TST mantém insalubridade apesar do EPI e manda reavaliar a Súmula 80",
+    resumo: "A SDI-1 do Tribunal Superior do Trabalho manteve, por maioria, em 17 de dezembro, a condenação subsidiária da Vale a pagar adicional de insalubridade em grau mínimo (10%) a um mecânico terceirizado que trabalhou em oficina da empresa entre 2005 e 2007, exposto a ruído, radiação não ionizante, óleo mineral e desengraxante, segundo a Revista Proteção. Mesmo com laudo pericial favorável à empresa, o colegiado entendeu que os EPIs não neutralizavam completamente os agentes nocivos. No debate foi considerado o Tema 555 do STF, segundo o qual, no ruído acima dos limites de tolerância, a declaração de eficácia do EPI não descaracteriza o tempo especial para fins previdenciários. Encerrado o julgamento, o TST encaminhou à Comissão de Jurisprudência a proposta de reavaliar a Súmula 80, que afasta o adicional quando a insalubridade é eliminada por equipamentos de proteção aprovados; a súmula segue em vigor até eventual revisão.",
+    fonte: "Revista Proteção",
+    url: "https://protecao.com.br/noticias/geral/tst-mantem-condenacao-da-vale-por-insalubridade-e-propoe-revisao-da-sumula-80/"
+  },
+  {
     data: "2026-12-24",
     categoria: "Acidentes",
     titulo: "Bombeiros encerram buscas após desabamento em Franco da Rocha (SP): três mortos e adolescente resgatada com vida",

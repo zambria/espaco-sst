@@ -3,12 +3,28 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
-    data: "2026-12-17",
-    categoria: "Jurisprudência",
-    titulo: "TST mantém insalubridade apesar do EPI e manda reavaliar a Súmula 80",
-    resumo: "A SDI-1 do Tribunal Superior do Trabalho manteve, por maioria, em 17 de dezembro, a condenação subsidiária da Vale a pagar adicional de insalubridade em grau mínimo (10%) a um mecânico terceirizado que trabalhou em oficina da empresa entre 2005 e 2007, exposto a ruído, radiação não ionizante, óleo mineral e desengraxante, segundo a Revista Proteção. Mesmo com laudo pericial favorável à empresa, o colegiado entendeu que os EPIs não neutralizavam completamente os agentes nocivos. No debate foi considerado o Tema 555 do STF, segundo o qual, no ruído acima dos limites de tolerância, a declaração de eficácia do EPI não descaracteriza o tempo especial para fins previdenciários. Encerrado o julgamento, o TST encaminhou à Comissão de Jurisprudência a proposta de reavaliar a Súmula 80, que afasta o adicional quando a insalubridade é eliminada por equipamentos de proteção aprovados; a súmula segue em vigor até eventual revisão.",
-    fonte: "Revista Proteção",
-    url: "https://protecao.com.br/noticias/geral/tst-mantem-condenacao-da-vale-por-insalubridade-e-propoe-revisao-da-sumula-80/"
+    data: "2026-12-24",
+    categoria: "Acidentes",
+    titulo: "Bombeiros encerram buscas após desabamento em Franco da Rocha (SP): três mortos e adolescente resgatada com vida",
+    resumo: "O Corpo de Bombeiros de São Paulo encerrou às 4h desta quinta-feira (24) as buscas pelas vítimas do desabamento de um sobrado na Rua Lázaro Roque, em Franco da Rocha, na Região Metropolitana de São Paulo, segundo a Agência SP. Uma adolescente de 17 anos foi resgatada com vida, consciente e orientada, e levada pelo Samu, com escoriações, ao Pronto-Socorro de Franco da Rocha. Os corpos dos pais e da avó da jovem foram localizados pelos bombeiros, o último por volta das 2h desta quinta-feira; as outras duas vítimas já haviam sido encontradas sem vida na manhã de quarta-feira (23). A operação durou cerca de 24 horas de trabalho ininterrupto e mobilizou 101 bombeiros militares, 24 viaturas, retroescavadeiras e dois cães farejadores. Os imóveis da área atingida seguem interditados para os trabalhos periciais que vão apurar as causas do desabamento.",
+    fonte: "Agência SP (Governo de São Paulo)",
+    url: "https://www.agenciasp.sp.gov.br/defesa-civil/corpo-de-bombeiros-de-sp-encerra-buscas-apos-desabamento-em-franco-da-rocha/"
+  },
+  {
+    data: "2026-12-24",
+    categoria: "Acidentes",
+    titulo: "Trabalhador fica soterrado por cerca de 30 minutos em obra de muro de arrimo em Registro (SP) e segue na UTI",
+    resumo: "Colegas usaram as próprias mãos e uma minicarregadeira para tentar salvar um trabalhador soterrado após o desmoronamento de um barranco em Registro, no interior de São Paulo, segundo reportagem do g1 republicada nesta quinta-feira (24). Jonatas Ribeiro Silva, de 27 anos, ficou sob a terra por cerca de 30 minutos e só foi retirado após a chegada do Corpo de Bombeiros. A ocorrência foi na tarde de terça-feira (22), na Rua Yoshico Samitsu, no bairro Serrote, durante a construção de um muro de arrimo: os demais trabalhadores conseguiram deixar a área, mas Jonatas ficou com um dos pés preso entre os arames, caiu e acabou soterrado. Os bombeiros administraram oxigênio, cortaram a tela de arame que prendia suas pernas e o encaminharam à UPA de Registro; ele foi transferido ao Hospital Regional de Registro, onde segue internado na UTI, consciente, com fraturas e em condição clínica estável, segundo a Prefeitura.",
+    fonte: "g1 Santos, republicado pela Rádio Souza Hits",
+    url: "https://www.radiosouzahits.com.br/news/viewAuto/trabalhadores-cavaram-com-as-maos-para-tentar-salvar-colega-soterrado-no-interior-de-sp"
+  },
+  {
+    data: "2026-12-23",
+    categoria: "Fiscalização",
+    titulo: "MPT pede veto integral ao Estatuto da Aprendizagem e alerta para corte de 728 mil vagas obrigatórias",
+    resumo: "O Ministério Público do Trabalho (MPT) pediu ao presidente Luiz Inácio Lula da Silva o veto integral do Estatuto da Aprendizagem (Projeto de Lei nº 6.461/2019), aprovado pela Câmara dos Deputados em 16 de dezembro após retornar do Senado e aguardando decisão presidencial, segundo notícia publicada nesta quarta-feira (23). Estimativa da Secretaria de Inspeção do Trabalho, do Ministério do Trabalho e Emprego, aponta que 728.239 das 1.142.503 vagas de aprendizagem atualmente exigidas deixariam de ser obrigatórias, redução de 63,7%. O pedido, assinado pelo procurador-geral do Trabalho, Gláucio Araújo de Oliveira, afirma que o texto enfraquece a formação profissional protegida de adolescentes e jovens e o combate ao trabalho infantil: empresas que comprovem não ter condições de oferecer atividades práticas poderiam substituir a contratação por pagamento mensal de R$ 750 por vaga, por até 12 meses, e a multa por aprendiz não contratado cairia de R$ 3 mil para R$ 1,5 mil, sem aplicação em dobro para reincidentes. Para o MPT, as mudanças justificam o veto integral por inconstitucionalidade e contrariedade ao interesse público.",
+    fonte: "Questões do Universo, com informações do MPT",
+    url: "http://qtu.com.br/estatuto-da-aprendizagem-pode-cortar-728-mil-vagas-diz-mpt"
   },
   {
     data: "2026-12-23",

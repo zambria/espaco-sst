@@ -5,6 +5,22 @@ window.NOTICIAS = [
   {
     data: "2026-12-25",
     categoria: "Acidentes",
+    titulo: "Motorista de caminhão-guincho morre atropelado pelo próprio veículo ao atender chamado na BR-020, em Planaltina (DF)",
+    resumo: "Um motorista de caminhão-guincho morreu na manhã desta sexta-feira (25), feriado de Natal, atropelado pelo próprio veículo no km 17 da BR-020, na altura de Planaltina, no Distrito Federal, por volta das 8h30. Segundo testemunhas ouvidas pelo Metrópoles, ele havia parado para atender um veículo que pediu o serviço, desceu do caminhão e, ao perceber que o guincho começou a se movimentar pela rodovia, tentou retornar à cabine e foi atingido. O Corpo de Bombeiros Militar do DF encontrou o trabalhador caído no acostamento, já sem sinais vitais; a identidade não havia sido divulgada. A Polícia Rodoviária Federal e a Polícia Civil do DF foram acionadas, e a perícia deve esclarecer as condições de imobilização do caminhão e o que provocou o deslocamento — a dinâmica relatada por testemunhas ainda não foi confirmada oficialmente. O caso expõe um risco clássico do socorro rodoviário: veículo pesado parado em via de tráfego exige freio de estacionamento, calços, sinalização e posicionamento fora da trajetória de uma eventual movimentação.",
+    fonte: "NC News, com informações do Metrópoles e do CBMDF",
+    url: "https://ncnews.com.br/2026/12/25/motorista-morre-atropelado-caminhao-df/"
+  },
+  {
+    data: "2026-12-25",
+    categoria: "Acidentes",
+    titulo: "Explosão ao ligar forno incendeia padaria sem AVCB e fere trabalhador em Botelhos (MG); havia 27 botijões de GLP no local",
+    resumo: "Uma explosão seguida de incêndio atingiu uma padaria na manhã desta sexta-feira (25) em Botelhos, no Sul de Minas, e deixou uma pessoa ferida, encaminhada ao Hospital São José com previsão de transferência para a Santa Casa de Poços de Caldas pela gravidade dos ferimentos. Segundo informações repassadas à Polícia Militar, a vítima abriu o estabelecimento e, ao ligar o forno, houve a explosão. O Corpo de Bombeiros foi acionado por volta das 6h50; o fogo se espalhou rapidamente pela edificação antiga, com grande quantidade de materiais combustíveis, e durante o combate foram encontrados 27 cilindros de gás liquefeito de petróleo (GLP) de 13 kg no interior da padaria, alguns em chamas, além de dois veículos na garagem. Ainda segundo os bombeiros, a padaria não tem Auto de Vistoria do Corpo de Bombeiros (AVCB); o imóvel foi isolado para a perícia da Polícia Civil. Armazenamento de GLP, ventilação, detecção de vazamento e regularidade da vistoria são os pontos que a investigação deve esclarecer.",
+    fonte: "g1 Sul de Minas, republicado pela Web TV Online",
+    url: "https://empoptv.az.net.br/news/viewAuto/explosao-seguida-de-incendio-atinge-padaria-e-deixa-uma-pessoa-ferida-em-mg"
+  },
+  {
+    data: "2026-12-25",
+    categoria: "Acidentes",
     titulo: "Morre a 7ª vítima da colisão na PRC-280: trabalhadora rural de 21 anos não resistiu aos ferimentos em Palmas (PR)",
     resumo: "Foi confirmada nesta sexta-feira (25) a sétima morte da colisão frontal de quarta-feira (23) no km 84 da PRC-280, no Distrito do Horizonte, em Palmas, no sul do Paraná. Bruna Vogel Alves, de 21 anos, era a única ocupante socorrida com vida do carro que levava cinco trabalhadores de volta de uma lavoura de batatas; internada em estado grave após cirurgia, ela sofreu uma parada cardíaca na noite de quinta-feira (24) e morreu no hospital. A mãe dela, Vera Lucia Casol Vogel Scain, de 52 anos, e os colegas Paulo Sérgio Carvalho, de 53, e os irmãos Nereu Freitas de Lima e Antonio Lopes de Lima, de 68, morreram no local, assim como os dois ocupantes da caminhonete que, segundo a Polícia Rodoviária Estadual, invadiu a pista contrária. As circunstâncias seguem sob investigação. Para a SST, o caso reforça o risco do deslocamento de trabalhadores rurais ao fim da jornada, quando fadiga, condições do veículo e da via se combinam.",
     fonte: "g1 Paraná, via Rádio Renascer",

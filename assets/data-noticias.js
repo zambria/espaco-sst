@@ -5,6 +5,14 @@ window.NOTICIAS = [
   {
     data: "2026-12-24",
     categoria: "Acidentes",
+    titulo: "Funcionária de 43 anos morre após cair de escada no estoque de loja de calçados em Varginha (MG)",
+    resumo: "Vivian Aparecida de Sousa Camargo Queiroz, de 43 anos, funcionária de uma loja de calçados no Centro de Varginha (MG), morreu na noite de quinta-feira (24) após cair de uma escada no estoque do estabelecimento no início da tarde e bater a cabeça, segundo o g1 Sul de Minas. Ela foi atendida pelo Samu, passou pelo Hospital Bom Pastor e foi transferida ao Hospital Regional, onde ficou entubada em estado grave; a morte foi confirmada por volta das 19h40. Segundo o proprietário da loja, a funcionária teria passado mal na escada antes da queda, versão que ainda não foi confirmada por perícia ou fiscalização; a loja fechou após o ocorrido e informou acompanhar a situação. O caso reacende o risco de quedas em escadas de estoque no comércio, tema de prevenção ligado às condições de acesso e circulação nos locais de trabalho.",
+    fonte: "g1 Sul de Minas, via Rádio Aliança FM",
+    url: "https://www.fmalianca.com.br/news/viewAuto/funcionaria-morre-apos-cair-de-escada-em-loja-de-calcados-em-varginha-mg"
+  },
+  {
+    data: "2026-12-24",
+    categoria: "Acidentes",
     titulo: "Justiça decreta prisão preventiva de responsável por obra irregular ao lado de sobrado que desabou em Franco da Rocha (SP)",
     resumo: "A Justiça de São Paulo decretou nesta quinta-feira (24) a prisão preventiva de Antônio Lopes da Silva, de 66 anos, apontado como responsável por uma obra irregular no terreno vizinho ao sobrado que desabou na madrugada de quarta-feira (23) na Rua Lázaro Roque, em Franco da Rocha, na Grande São Paulo, matando três pessoas da mesma família, segundo a Secretaria da Segurança Pública. A Polícia Civil pediu a prisão e equipes da delegacia do município trabalham para localizar o investigado. Segundo a Prefeitura, a intervenção, realizada pela empresa WTR Locação de Máquinas e Equipamentos Ltda., não tinha autorização municipal e havia sido embargada em julho de 2026, com determinação de paralisar a movimentação de terra e estabilizar o terreno. A investigação apura se as intervenções no terreno vizinho comprometeram a estrutura do sobrado; também são examinados o solo encharcado pelas chuvas e o peso de uma piscina no terreno ao lado. A defesa afirmou não ter sido formalmente notificada e sustenta a inocência do cliente. A causa definitiva depende da perícia da Polícia Técnico-Científica; prisão preventiva é medida cautelar, não condenação.",
     fonte: "UOL Notícias",

@@ -3,6 +3,30 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-25",
+    categoria: "Acidentes",
+    titulo: "Morre a 7ª vítima da colisão na PRC-280: trabalhadora rural de 21 anos não resistiu aos ferimentos em Palmas (PR)",
+    resumo: "Foi confirmada nesta sexta-feira (25) a sétima morte da colisão frontal de quarta-feira (23) no km 84 da PRC-280, no Distrito do Horizonte, em Palmas, no sul do Paraná. Bruna Vogel Alves, de 21 anos, era a única ocupante socorrida com vida do carro que levava cinco trabalhadores de volta de uma lavoura de batatas; internada em estado grave após cirurgia, ela sofreu uma parada cardíaca na noite de quinta-feira (24) e morreu no hospital. A mãe dela, Vera Lucia Casol Vogel Scain, de 52 anos, e os colegas Paulo Sérgio Carvalho, de 53, e os irmãos Nereu Freitas de Lima e Antonio Lopes de Lima, de 68, morreram no local, assim como os dois ocupantes da caminhonete que, segundo a Polícia Rodoviária Estadual, invadiu a pista contrária. As circunstâncias seguem sob investigação. Para a SST, o caso reforça o risco do deslocamento de trabalhadores rurais ao fim da jornada, quando fadiga, condições do veículo e da via se combinam.",
+    fonte: "g1 Paraná, via Rádio Renascer",
+    url: "https://radiorenascer.com.br/news/viewAuto/morre-7-vitima-do-acidente-que-matou-trabalhadores-voltando-do-servico-e-casal-viajando-em-rodovia-do-parana"
+  },
+  {
+    data: "2026-12-24",
+    categoria: "Acidentes",
+    titulo: "Pedreiro morre eletrocutado em andaime ao rebocar fachada perto de rede de alta tensão em Vila Velha (ES)",
+    resumo: "Um pedreiro identificado como Agenilton, conhecido como Petisco, morreu eletrocutado na quinta-feira (24) enquanto rebocava a fachada de uma casa no bairro Pontal das Garças, em Vila Velha (ES). Segundo testemunhas, ele estava em um andaime quando a régua usada no serviço teria encostado em um fio de alta tensão que passava muito perto da estrutura; após a descarga, ficou desacordado e pendurado no andaime e foi retirado pelo Corpo de Bombeiros, com apoio do Samu. Moradores relataram que ele usava bota e cinto de segurança, o que não o protegeu do contato elétrico. A Polícia Científica foi acionada para a perícia e o corpo foi levado ao Instituto Médico Legal, em Vitória. O caso expõe o risco clássico da NR-10 e da NR-18 em obras residenciais: trabalho em altura junto a rede energizada exige distâncias de segurança, avaliação prévia do entorno e ferramentas e procedimentos compatíveis com o risco elétrico.",
+    fonte: "Portal Vila Velha News",
+    url: "https://portalvilavelhanews.com.br/pedreiro-morre-eletrocutado-em-andaime-no-pontal-das-garcas-em-vila-velha/"
+  },
+  {
+    data: "2026-12-23",
+    categoria: "Tribunais",
+    titulo: "Justiça do Trabalho obriga Axia e consórcio a pagar pensão às famílias dos seis mortos na queda de torre em Bocaiúva (MG) e mantém obra suspensa",
+    resumo: "A 1ª Vara do Trabalho de Montes Claros (MG) concedeu tutela de urgência, em ação civil coletiva dos sindicatos Sindefurnas e Sindieletro-MG, obrigando a Axia Energia e as construtoras Elastri e Engeform (consórcio CCEE) a pagar pensão mensal provisória de dois terços da remuneração integral de cada um dos seis trabalhadores mortos na queda da torre de transmissão em montagem em Bocaiúva, em 9 de dezembro, com pagamento retroativo à data da tragédia e inclusão dos beneficiários na folha da Axia. As três empresas devem depositar, solidariamente e em dez dias, R$ 10 milhões em juízo como garantia, arcar com despesas funerárias e assistência médica e psicológica a feridos, sobreviventes e familiares, e não podem demitir sem justa causa nem transferir compulsoriamente quem estava no canteiro no dia do acidente enquanto a liminar vigorar. A retomada da montagem segue proibida até a conclusão do relatório de investigação das causas e a comprovação de medidas corretivas de segurança. As causas do colapso ainda não foram determinadas — a polícia investiga tração indevida, falha construtiva e erro humano. Axia e consórcio disseram não ter sido formalmente notificados; o consórcio afirmou colaborar com as investigações e questionou a representatividade dos sindicatos autores, ponto que pode virar disputa no processo. O pedido de R$ 56 milhões por danos morais e dano-morte será julgado no mérito, ainda sem data.",
+    fonte: "JusConsulta",
+    url: "https://www.jusconsulta.com.br/noticias/empresa-tera-de-pagar-pensao-a-familias-de-seis-mortos-em-queda-de-torre-em-mg"
+  },
+  {
     data: "2026-12-24",
     categoria: "Acidentes",
     titulo: "Funcionária de 43 anos morre após cair de escada no estoque de loja de calçados em Varginha (MG)",

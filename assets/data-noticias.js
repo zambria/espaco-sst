@@ -3,6 +3,62 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-24",
+    categoria: "Acidentes",
+    titulo: "Justiça decreta prisão preventiva de responsável por obra irregular ao lado de sobrado que desabou em Franco da Rocha (SP)",
+    resumo: "A Justiça de São Paulo decretou nesta quinta-feira (24) a prisão preventiva de Antônio Lopes da Silva, de 66 anos, apontado como responsável por uma obra irregular no terreno vizinho ao sobrado que desabou na madrugada de quarta-feira (23) na Rua Lázaro Roque, em Franco da Rocha, na Grande São Paulo, matando três pessoas da mesma família, segundo a Secretaria da Segurança Pública. A Polícia Civil pediu a prisão e equipes da delegacia do município trabalham para localizar o investigado. Segundo a Prefeitura, a intervenção, realizada pela empresa WTR Locação de Máquinas e Equipamentos Ltda., não tinha autorização municipal e havia sido embargada em julho de 2026, com determinação de paralisar a movimentação de terra e estabilizar o terreno. A investigação apura se as intervenções no terreno vizinho comprometeram a estrutura do sobrado; também são examinados o solo encharcado pelas chuvas e o peso de uma piscina no terreno ao lado. A defesa afirmou não ter sido formalmente notificada e sustenta a inocência do cliente. A causa definitiva depende da perícia da Polícia Técnico-Científica; prisão preventiva é medida cautelar, não condenação.",
+    fonte: "UOL Notícias",
+    url: "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/policia-pede-prisao-de-responsavel-por-obra-ao-lado-de-casa-que-caiu.ghtm"
+  },
+  {
+    data: "2026-12-24",
+    categoria: "Acidentes",
+    titulo: "Dois eletricistas da Celesc sofrem descarga elétrica e queimaduras graves em manutenção de subestação em Palhoça (SC)",
+    resumo: "Dois trabalhadores das Centrais Elétricas de Santa Catarina (Celesc) sofreram uma descarga elétrica no final da manhã de quarta-feira (23) durante serviço de manutenção na Subestação Palhoça, na Grande Florianópolis, e seguiam internados nesta quinta-feira (24), segundo a companhia e o sindicato da categoria. Os profissionais, da Supervisão de Subestações e Linhas, sofreram queimaduras graves; um foi transferido ao Hospital Baía Sul, em Florianópolis, e o outro permanece no Hospital Regional de São José. No momento do acidente, a equipe atuava em atividade de linha viva — serviço em instalações elétricas energizadas — como parte da recomposição completa da subestação após vandalismo ocorrido em novembro. As causas são apuradas pelas equipes técnicas e de segurança do trabalho da Celesc. O caso reforça o risco central da NR-10: trabalho em instalação energizada exige planejamento, procedimentos, capacitação e medidas de controle específicas, e a investigação deve esclarecer o que falhou.",
+    fonte: "g1 SC, republicado pela Rádio Web Paulo Batista",
+    url: "https://mail.radiowebpaulobatista.suamidia.net/news/viewAuto/eletricistas-sofrem-descarga-eletrica-durante-manutencao-da-celesc-e-tem-queimaduras-graves-em-sc"
+  },
+  {
+    data: "2026-12-24",
+    categoria: "Acidentes",
+    titulo: "Quatro trabalhadores rurais morrem voltando de lavoura de batatas em colisão na PRC-280, em Palmas (PR)",
+    resumo: "Quatro trabalhadores rurais que voltavam para casa após uma jornada em uma lavoura de batatas morreram no fim da tarde de quarta-feira (23) em colisão frontal entre dois carros no km 84 da PRC-280, no Distrito do Horizonte, em Palmas, no sul do Paraná, segundo a Polícia Rodoviária Estadual. No carro dos trabalhadores estavam cinco pessoas: morreram Paulo Sérgio Carvalho, de 53 anos, Vera Lúcia Casol Vogel, de 52, e os irmãos Antônio Lopes de Lima, de 68, e Nereu de Freitas Lima, de 64; a filha de Vera Lúcia, de 21 anos, sobreviveu com múltiplas fraturas, passou por cirurgia e seguia internada na manhã de quinta-feira (24). No outro veículo, um casal que retornava de viagem também morreu, totalizando seis vítimas fatais. As vítimas foram identificadas na quinta-feira (24) e as circunstâncias da colisão seguem sob apuração. Para a SST, o episódio chama atenção para o transporte e o deslocamento de trabalhadores rurais ao fim da jornada, trecho em que fadiga, condições do veículo e da via se combinam.",
+    fonte: "Portal Goiás, com informações da Polícia Rodoviária Estadual",
+    url: "https://portalgoias.com.br/2026/12/24/acidente-na-prc-280-mata-seis-pessoas-e-deixa-jovem-de-21-anos-gravemente-ferida/"
+  },
+  {
+    data: "2026-12-23",
+    categoria: "Portarias",
+    titulo: "Salário mínimo de 2027 é fixado em R$ 1.743; adicional de insalubridade passa a R$ 174,30, R$ 348,60 e R$ 697,20",
+    resumo: "O Decreto nº 13.219, de 23 de dezembro de 2026, publicado em edição extra do Diário Oficial da União, fixou o salário mínimo em R$ 1.743,00 mensais a partir de 1º de janeiro de 2027, com valor diário de R$ 58,10 e valor horário de R$ 8,30 (divisor 210), que passa a R$ 8,72 a partir de 16 de dezembro de 2027 (divisor 200), acompanhando a redução da jornada semanal. O reajuste é de R$ 122,00 (7,53%) sobre os R$ 1.621,00 de 2026. Para a SST, o efeito direto é no adicional de insalubridade, calculado sobre o salário mínimo nos graus mínimo, médio e máximo (10%, 20% e 40%, conforme a NR-15): a partir de janeiro, os valores passam a R$ 174,30, R$ 348,60 e R$ 697,20 por mês. O adicional de periculosidade não muda de base: segue em 30% do salário-base, e os dois adicionais não se acumulam — o trabalhador fica com o mais vantajoso.",
+    fonte: "Decreto nº 13.219/2026 (Diário Oficial da União, edição extra de 23/12/2026)",
+    url: "https://www.lex.com.br/decreto-no-13-219-de-23-de-dezembro-de-2026/"
+  },
+  {
+    data: "2026-12-23",
+    categoria: "Fiscalização",
+    titulo: "ANM reforça: mineradoras devem comunicar imediatamente acidentes com risco a trabalhadores ou ao meio ambiente",
+    resumo: "A Agência Nacional de Mineração (ANM) reforçou nesta quarta-feira (23) que as empresas de mineração devem comunicar imediatamente à agência a ocorrência de acidentes relevantes que provoquem impactos ambientais, ofereçam riscos aos trabalhadores ou ao processo produtivo. A obrigação está na Norma Reguladora de Mineração nº 1 (NRM 1) e vale independentemente da conclusão das investigações sobre as causas. Além da comunicação imediata, os responsáveis devem apresentar a descrição do acidente, suas causas e as medidas adotadas para mitigar os impactos, e a ANM pode exigir relatórios periódicos de monitoramento das situações de risco. O descumprimento é infração administrativa e pode resultar em multa, conforme a Resolução ANM nº 223/2025. A comunicação formal é feita pelo Protocolo Digital da ANM, nos serviços de acidente ambiental ou de acidente de trabalho em área de mineração. Na prática, a comunicação tempestiva é o que permite à fiscalização avaliar a gravidade, exigir medidas adicionais e acompanhar a prevenção de novos acidentes no setor da NR-22.",
+    fonte: "Agência Nacional de Mineração (ANM)",
+    url: "https://www.gov.br/anm/pt-br/assuntos/noticias/mineradoras-devem-comunicar-imediatamente-acidentes-com-riscos-aos-trabalhadores-ou-ao-meio-ambiente"
+  },
+  {
+    data: "2026-12-18",
+    categoria: "NRs",
+    titulo: "ABNT desenvolve série de seis normas para segurança contra incêndios envolvendo baterias; Parte 1 vai a Consulta Nacional",
+    resumo: "A Associação Brasileira de Normas Técnicas (ABNT) está desenvolvendo, no Comitê Brasileiro de Segurança contra Incêndios (ABNT/CB-024), uma série de seis normas técnicas sobre segurança contra incêndios eletroquímicos envolvendo baterias, segundo a Revista Emergência. O trabalho é conduzido pela Comissão de Estudo de Segurança contra Incêndio em Sistemas Energéticos Avançados (CE-024:102.009), coordenada por Marcelo Valle. A Parte 1, de princípios, fundamentos e classificação, já está concluída e deve seguir em breve para Consulta Nacional, quando a proposta será submetida à apreciação pública. As demais partes tratam de análise e tratamento de riscos, prevenção e governança, proteção passiva, proteção ativa e gestão de emergências, com ponto de partida nas baterias de íons de lítio. A série se relaciona à ISO 3941:2026, que reconheceu as particularidades desses incêndios ao incluir a Classe L, mas a Parte 1 brasileira não define a Classe L: fundamenta o conceito de incêndio eletroquímico. Para a SST, o tema importa onde há armazenamento de energia, veículos elétricos e estoques de baterias: localização, acessos e sistemas de proteção decididos antes da ocorrência determinam a resposta à emergência.",
+    fonte: "Revista Emergência",
+    url: "https://revistaemergencia.com.br/geral/abnt-desenvolve-serie-de-normas-para-seguranca-contra-incendios-envolvendo-baterias/"
+  },
+  {
+    data: "2026-12-16",
+    categoria: "Jurisprudência",
+    titulo: "Insalubridade foi o tema mais recorrente da Justiça do Trabalho em 2026, com 726.588 novos casos até outubro, aponta o TST",
+    resumo: "O adicional de insalubridade foi o tema mais recorrente nos processos que chegaram à Justiça do Trabalho em 2026: até outubro, foram registrados 726.588 novos casos, superando indenização por dano moral (682.704) e verbas rescisórias (671.742), segundo o Painel Estatístico do Judiciário trabalhista divulgado pelo Tribunal Superior do Trabalho (TST). Para o ministro Agra Belmonte, coordenador do Programa Trabalho Seguro, o que decide o direito não é só a profissão, mas as condições em que o trabalho é realizado — duas pessoas na mesma função podem ter direitos diferentes. O adicional, previsto nos artigos 189 e 192 da CLT e regulamentado pela NR-15, é pago a quem trabalha exposto a agentes nocivos à saúde nas condições previstas em lei, nos graus mínimo (10%), médio (20%) e máximo (40%), com caracterização por perícia de médico ou engenheiro do trabalho. Para empresas e profissionais de SST, o volume de litígio reforça o peso de laudo, PGR e medidas de controle bem documentados: é a exposição real, medida e registrada, que sustenta ou afasta o adicional.",
+    fonte: "Tribunal Superior do Trabalho (TST), reproduzido pela Franzese Advocacia",
+    url: "https://www.franzeseadvocacia.com.br/artigo-noticia/adicional-de-insalubridade-quem-tem-direito-e-como-e-calculador"
+  },
+  {
     data: "2026-12-15",
     categoria: "Jurisprudência",
     titulo: "Tema 321 do TST: quem aplica injetáveis na farmácia tem insalubridade em grau médio, mesmo com EPI",

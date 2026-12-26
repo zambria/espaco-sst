@@ -3,6 +3,30 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-26",
+    categoria: "Acidentes",
+    titulo: "Porto Belo (SC): polícia identifica só uma funcionária na casa de repouso durante o incêndio que matou 14; escala e treinamento serão apurados",
+    resumo: "A polícia identificou apenas uma funcionária na Casa de Repouso Lírio do Campo, em Porto Belo (SC), no momento em que as chamas tomaram o imóvel na noite de Natal (25), segundo a Folha de S.Paulo e o UOL a partir da coletiva das autoridades na manhã deste sábado (26). A trabalhadora não se feriu, recebeu atendimento médico e voltou ao local para passar informações sobre os residentes aos bombeiros. O comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, afirmou que a investigação vai esclarecer se havia outro empregado no local, se outro deveria estar de plantão e se a funcionária tinha treinamento para agir em emergências. O balanço fechado é de 24 pessoas atingidas: 14 mortos e 10 sobreviventes (oito residentes, a funcionária e um vizinho que resgatou cerca de cinco idosos e segue internado com queimaduras). Segundo a Prefeitura, os alvarás haviam sido renovados em setembro e os atestados de vistoria dos bombeiros estavam em dia, com autorização para até 30 pessoas; a perícia vai conferir se extintores, sinalização e rotas de fuga estavam instalados e operantes de fato. A casa, de cerca de 240 m² e em funcionamento há 13 anos, tinha estrutura de alvenaria, mas telhado de madeira, forro de PVC e cilindros de oxigênio terapêutico, fatores que, segundo os bombeiros, aceleraram a propagação. A causa ainda é desconhecida e o laudo da Polícia Científica com o Corpo de Bombeiros tem prazo de até 30 dias. Para a SST, o caso expõe o ponto crítico de instituições com ocupantes dependentes: alvará em dia não substitui plano de emergência executável, com equipe dimensionada e treinada para evacuar pessoas acamadas ou com mobilidade reduzida.",
+    fonte: "UOL Notícias e Folha de S.Paulo",
+    url: "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/26/coletiva-incendio-porto-belo-sc.ghtm"
+  },
+  {
+    data: "2026-12-26",
+    categoria: "Acidentes",
+    titulo: "Incêndio em loja de motos elétricas em Belo Horizonte (MG) teria começado em bateria de lítio; 250 veículos danificados e nenhum ferido",
+    resumo: "Um incêndio atingiu neste sábado (26) uma loja de motos elétricas na esquina da Rua Perdizes com a Avenida Pedro II, no bairro Padre Eustáquio, em Belo Horizonte (MG), segundo o Corpo de Bombeiros Militar de Minas Gerais. Não houve registro de feridos: os funcionários evacuaram o local ao perceber o fogo e acionaram os bombeiros, e moradores vizinhos também foram retirados. Segundo a corporação, as chamas teriam começado em uma bateria de lítio no estoque; cerca de 250 veículos foram danificados, seis guarnições atuaram no combate e a Rua Perdizes foi interditada. A causa definitiva depende de perícia. O episódio reforça o risco que a ABNT já trata em série de normas em desenvolvimento para segurança contra incêndios envolvendo baterias: estoque e recarga de baterias de lítio exigem segregação, detecção precoce e plano de evacuação, porque a fuga térmica pode evoluir rápido e com explosões.",
+    fonte: "Rede 98 e Corpo de Bombeiros Militar de Minas Gerais",
+    url: "https://rede98.com.br/noticias/bh-regiao/incendio-atinge-loja-de-motos-eletricas-no-padre-eustaquio-em-bh/"
+  },
+  {
+    data: "2026-12-26",
+    categoria: "Acidentes",
+    titulo: "Incêndio destrói galpão de depósito e fábrica de pneus em Betim (MG) na madrugada; sem vítimas, casas vizinhas interditadas",
+    resumo: "Um incêndio de grandes proporções atingiu na madrugada deste sábado (26) um galpão usado como depósito e fábrica de pneus na Rua Mangueira, bairro Chácaras Santo Antônio, região da Vila Bemge, em Betim (MG), na Região Metropolitana de Belo Horizonte, segundo o Corpo de Bombeiros Militar de Minas Gerais. O acionamento foi por volta de 0h15; o fogo teria começado na parte externa da edificação e se espalhou rapidamente para o interior, atingindo grande quantidade de pneus armazenados, com chamas de aproximadamente três metros e fumaça intensa. A fiação da rede elétrica também foi atingida e a concessionária de energia foi acionada. Vinte bombeiros e oito viaturas atuaram na ocorrência; as chamas foram controladas por volta das 8h20 e a manhã seguiu em rescaldo. Não houve vítimas. Casas próximas permaneceram interditadas até avaliação da Defesa Civil, e as causas e a extensão dos danos ainda serão apuradas. Depósito de pneus concentra carga de incêndio altíssima e fumaça tóxica: compartimentação, afastamento, detecção e brigada treinada são o que separa um princípio de incêndio de uma perda total com risco ao entorno.",
+    fonte: "g1 Minas, republicado pela NC News",
+    url: "https://ncnews.com.br/2026/12/26/incendio-atinge-galpao-de-deposito-de-pneus-na-grande-bh-veja-o-video/"
+  },
+  {
     data: "2026-12-25",
     categoria: "Acidentes",
     titulo: "Incêndio em casa de repouso mata 14 pessoas na noite de Natal em Porto Belo (SC); causa e plano de evacuação serão apurados",

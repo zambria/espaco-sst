@@ -3,6 +3,46 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-27",
+    categoria: "Acidentes",
+    titulo: "Dois bombeiros morrem combatendo incêndio em loja no Méier, no Rio; terceiro militar ficou ferido",
+    resumo: "Dois bombeiros militares morreram na manhã deste domingo (27) durante o combate a um incêndio na loja Casa & Lazer, na Rua Dias da Cruz, no Méier, na Zona Norte do Rio de Janeiro, segundo o Corpo de Bombeiros. As vítimas são o soldado temporário Guilherme Alexandre de Castro, na corporação desde 2023, localizado após cerca de 40 minutos em meio à fumaça e morto no Hospital Municipal Salgado Filho, e o aspirante Carvalho, formado no último dia 2 de dezembro e encontrado sem vida por último; os dois eram do 2º Grupamento de Bombeiros Militar, do próprio Méier. Um terceiro bombeiro foi socorrido e segue em atendimento no Hospital Central Aristarcho Pessoa. O quartel do Méier foi acionado às 5h51 e cerca de 30 viaturas de 14 unidades foram mobilizadas para a loja, com mais de 1.000 metros quadrados; o acesso ao subsolo era feito por escada caracol, em espaço reduzido, com temperatura elevada, muita fumaça e visibilidade zero. A causa ainda não foi esclarecida: uma hipótese levantada no local é a entrada de uma pessoa em situação de rua no estabelecimento, o que ainda precisa ser apurado, e reportagens citam imagens de câmera de segurança com indícios de incêndio criminoso, sem confirmação oficial até a publicação. É o segundo incêndio em loja na mesma rua em três dias, após o da manhã de Natal. Para a SST, o caso expõe o risco ocupacional de quem combate o fogo: fumaça, calor, baixa visibilidade e rotas de acesso estreitas em edificação comercial sem funcionários no momento do incêndio.",
+    fonte: "Notícias RJ, com informações do Corpo de Bombeiros Militar do Estado do Rio de Janeiro",
+    url: "https://noticiarj.com/rj/rio-de-janeiro/noticia/2026/12/27/dois-bombeiros-morrem-em-incendio-em-loja-do-meier-na-zona-norte-do-rio-6d9360"
+  },
+  {
+    data: "2026-12-27",
+    categoria: "Acidentes",
+    titulo: "Colheitadeira tomba sobre operador em propriedade rural de Enéas Marques (PR) e homem morre no local",
+    resumo: "Um homem morreu na manhã deste domingo (27), por volta das 8h, depois que uma colheitadeira agrícola tombou sobre ele em uma propriedade rural de Enéas Marques, no Sudoeste do Paraná, perto da divisa com Dois Vizinhos e Salto do Lontra. Segundo informações preliminares da TV RCE Enéas, a vítima operava a máquina quando ela tombou, sofreu ferimentos graves e morreu ainda no local; equipes de socorro constataram a morte. A Polícia Militar isolou a área para a Polícia Civil e a Polícia Científica, e após a perícia o corpo foi levado ao Serviço Médico Legal de Francisco Beltrão. A identidade não havia sido divulgada oficialmente e ainda não há detalhes sobre o que provocou o tombamento, que será investigado. Para a SST no campo, o episódio reforça o risco central das máquinas agrícolas da NR-31: tombamento em operação exige avaliação do terreno e da inclinação, manutenção, capacitação do operador e estrutura de proteção contra capotamento com cinto, itens que a investigação deve esclarecer se estavam presentes.",
+    fonte: "Radar DV, com informações da TV RCE Enéas e do Portal Educadora",
+    url: "https://radardv.com.br/noticias/homem-morre-apos-colheitadeira-tombar-em-propriedade-rural-no-parana"
+  },
+  {
+    data: "2026-12-27",
+    categoria: "Incêndios",
+    titulo: "Incêndio atinge fábrica de calçados em Araújos (MG) e destrói máquinas, estoque e matéria-prima; AVCB era válido até 2031",
+    resumo: "Um incêndio atingiu uma fábrica de calçados de cerca de 700 metros quadrados em Araújos, no Centro-Oeste de Minas Gerais, danificando maquinários, estoque de produtos, matéria-prima e parte da estrutura do imóvel, segundo o Corpo de Bombeiros Militar, acionado às 12h49. Duas equipes com cinco militares e duas viaturas, com apoio de moradores e de dois caminhões-pipa da prefeitura, usaram cerca de cinco mil litros de água e restringiram as chamas a uma parte da edificação; a fumaça e os gases se espalharam por todo o imóvel, inclusive por setores sem contato direto com o fogo. A reportagem não registra feridos. A perícia técnica da Polícia Civil não compareceu durante o atendimento e o proprietário informou que solicitará exame pericial; as causas ainda não foram identificadas. A fábrica tinha regularização junto aos bombeiros, com Auto de Vistoria do Corpo de Bombeiros válido até 2031. Para a SST, o caso mostra que documento de vistoria em dia não elimina o risco: armazenamento de matéria-prima e produtos, compartimentação, detecção e plano de emergência precisam funcionar no dia a dia, e a perícia deve apontar onde a prevenção falhou.",
+    fonte: "Portal G37, com informações do Corpo de Bombeiros Militar de Minas Gerais",
+    url: "https://portalg37.com.br/policia/incendio-atinge-fabrica-de-calcados-e-destroi-maquinarios-estoque-e-materia-prima-em-araujos/"
+  },
+  {
+    data: "2026-12-26",
+    categoria: "Incêndios",
+    titulo: "Incêndio em área externa de indústria têxtil em Porto Feliz (SP) leva 4h30 para ser controlado e não atinge solventes nem estação de gás",
+    resumo: "Um incêndio na área externa da indústria têxtil Fibratech, no km 135 da Rodovia Marechal Rondon, em Porto Feliz (SP), mobilizou na tarde de sábado (26) equipes do Corpo de Bombeiros de Porto Feliz, Salto, Boituva e Sorocaba, com atendimento a partir das 14h44 e controle após cerca de quatro horas e meia, sem registro de feridos, conforme informações divulgadas neste domingo (27). Havia materiais inflamáveis armazenados no pátio e o vento exigiu reforços e apoio de veículos de transporte de água da prefeitura, do serviço municipal de água e esgoto e de uma propriedade particular. O trabalho evitou que o fogo alcançasse as instalações industriais, um espaço de armazenamento de solventes e uma estação de gás. A empresa trabalha com fibras sintéticas e artificiais; as causas e o valor dos prejuízos não foram esclarecidos. Para a SST, o episódio é um alerta de armazenamento externo: material inflamável em pátio, perto de solventes e gás, transforma um foco inicial em operação regional longa, e a segregação de estoques e a reserva de água para combate fazem parte da prevenção da NR-23.",
+    fonte: "Notícias de Salto, com informações do Comando Notícia, da Agência Razão e da Band",
+    url: "https://noticiasdesalto.com.br/incendio-em-porto-feliz-mobiliza-bombeiros-de-salto-e-outras-tres-cidades-dbe9dca498b9/"
+  },
+  {
+    data: "2026-12-26",
+    categoria: "Acidentes",
+    titulo: "Trabalhador de manutenção de 43 anos cai de escada de cerca de 3 metros em Caraguatatuba (SP) e fratura o úmero",
+    resumo: "Um trabalhador de 43 anos ficou ferido na tarde de sábado (26) ao cair de uma escada de aproximadamente três metros durante um serviço de manutenção no bairro Massaguaçu, em Caraguatatuba, no Litoral Norte de São Paulo, segundo o Corpo de Bombeiros. Ele estava sobre a escada quando o equipamento se deslocou, provocando a queda; a vítima sofreu fratura do úmero e deslocamento do ombro direito, foi estabilizada pela equipe de resgate e encaminhada ao pronto-socorro da Santa Casa de Caraguatatuba. O estado de saúde atualizado não foi informado. Para a SST, queda de escada em manutenção é acidente clássico de trabalho em altura: mesmo abaixo dos 2 metros que marcam a NR-35 em muitos casos, escada precisa de apoio firme, travamento, ângulo correto e, conforme a tarefa, sistema de proteção contra quedas e análise de risco antes do serviço.",
+    fonte: "Life Informa, com informações do Corpo de Bombeiros",
+    url: "https://informa.life/homem-cai-de-altura-de-3-metros-durante-manutencao-em-caraguatatuba/"
+  },
+  {
     data: "2026-12-26",
     categoria: "Fiscalização",
     titulo: "Defesa Civil classifica como risco muito alto o galpão de motos elétricas incendiado em Belo Horizonte (MG) e isola três imóveis",

@@ -3,6 +3,30 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-28",
+    categoria: "Incêndios",
+    titulo: "Vila Curuçá (SP): morre a segunda idosa do incêndio na casa de repouso sem AVCB; três seguem internadas",
+    resumo: "A Secretaria da Segurança Pública de São Paulo confirmou na manhã desta segunda-feira (28) a morte de Rosangela Candido, de 65 anos, segunda vítima fatal do incêndio no Residencial Novo Amanhecer, na Vila Curuçá, Zona Leste da capital. Ela estava internada em estado grave no Hospital Municipal Dr. Carmino Caricchio, no Tatuapé, com queimaduras; a primeira vítima, Vitória David da Silva, de 78 anos, também havia sido socorrida e não resistiu. Outras três moradoras, de 60 a 96 anos, seguem hospitalizadas com queimaduras e lesões, e ao todo 14 pessoas viviam no local. O fogo, na madrugada de domingo (27), mobilizou sete viaturas dos bombeiros e a hipótese preliminar é curto-circuito em um ventilador, ainda dependente de perícia. Segundo a SSP, a responsável disse que as atividades começaram em 16 de outubro, apresentou licença de funcionamento e protocolo do projeto técnico, mas o imóvel ainda não tinha o Auto de Vistoria do Corpo de Bombeiros (AVCB); o boletim registra ainda que idosos permaneceram no local com muita fumaça após a contenção das chamas. Para a SST, licença e protocolo não substituem AVCB, plano de evacuação e brigada treinada — sobretudo onde moram pessoas com mobilidade reduzida.",
+    fonte: "Viva, com informações da SSP-SP e do Corpo de Bombeiros",
+    url: "https://viva.com.br/noticias/morre-2-vitima-de-incendio-em-casa-de-repouso-na-zona-leste-de-sp.html"
+  },
+  {
+    data: "2026-12-28",
+    categoria: "Incêndios",
+    titulo: "Méier (RJ): suspeito do incêndio que matou dois bombeiros é preso; combate e rescaldo passam de 24 horas",
+    resumo: "O homem suspeito de provocar o incêndio na loja Casa & Lazer, no Méier, Zona Norte do Rio, foi preso na noite de domingo (27) após ser identificado pelas câmeras de segurança, e na manhã desta segunda-feira (28) os bombeiros ainda faziam o rescaldo — combate e rescaldo já passavam de 24 horas. A operação mobilizou 141 militares de 26 quartéis. Morreram o aspirante a oficial Renato Rodrigues de Carvalho Junior, de 23 anos, localizado no subsolo após cerca de 13 horas de buscas, e o soldado Guilherme Alexander de Castro Souza, de 25, que não resistiu após ser socorrido; outros dois militares ficaram feridos, um em observação e outro com corte leve e alta. Segundo a corporação, os militares entraram acreditando que o invasor ainda estivesse dentro e precisasse de socorro, enfrentando fumaça, acesso estreito ao subsolo e calor que poderia chegar a 700°C ou 800°C, com revezamento constante das equipes. As imagens mostram o suspeito circulando com objeto em chamas e saindo por uma janela antes da chegada da primeira equipe, acionada às 5h51 e no local às 6h02; a Polícia Civil investiga e a perícia apura as circunstâncias. O caso expõe o risco ocupacional do bombeiro em edificação comercial com carga de plásticos e materiais de fácil combustão, subsolo e rota de acesso única e estreita.",
+    fonte: "Correio da Manhã, com informações do CBMERJ e da Polícia Civil",
+    url: "https://www.cm.com.br/rio-de-janeiro/2026/12/346334-incendio-em-loja-no-meier-deixa-dois-bombeiros-mortos-suspeito-e-preso.html"
+  },
+  {
+    data: "2026-12-28",
+    categoria: "Prevenção",
+    titulo: "Inmet prorroga alerta vermelho de onda de calor até terça (29): 1.940 municípios, dez estados e o DF sob grande perigo",
+    resumo: "O Instituto Nacional de Meteorologia (Inmet) prorrogou o alerta vermelho, de grande perigo, para onda de calor até as 23h59 de terça-feira (29), abrangendo 1.940 municípios de dez estados e o Distrito Federal, onde vivem cerca de 98,2 milhões de pessoas. O novo aviso começou às 8h45 de domingo (27) e substitui o anterior, que terminaria às 18h desta segunda (28); a onda começou em 23 de dezembro e completa sete dias seguidos nas áreas que permanecem sob aviso. Minas Gerais concentra 787 municípios, São Paulo 642, Goiás 246 — todo o estado — e o Rio de Janeiro 92, também todo o estado; entram ainda Bahia, Mato Grosso do Sul, Mato Grosso, Piauí, Paraná e Tocantins. Alerta vermelho significa temperatura pelo menos 5°C acima da média por mais de cinco dias, com risco à saúde por desidratação, exaustão térmica e insolação, e a previsão indica calor acima da média mesmo depois do fim formal do aviso. Para a SST, é semana de reforçar o controle do calor no trabalho a céu aberto e em ambientes quentes: água potável acessível, sombra e pausas de recuperação, reorganização das tarefas pesadas para fora do pico, atenção a sinais como tontura, náusea e confusão mental e avaliação da sobrecarga térmica no PGR, na lógica do Anexo 3 da NR-15 e da NHO 06 da Fundacentro.",
+    fonte: "News Total, com informações do Inmet",
+    url: "https://newstotal.com.br/onda-de-calor-mantem-quase-duas-mil-cidades-em-alerta-vermelho-no-brasil/"
+  },
+  {
     data: "2026-12-27",
     categoria: "Incêndios",
     titulo: "Incêndio atinge galpão de cosméticos em Mauá (SP), queima paletes em área externa e é controlado sem vítimas",

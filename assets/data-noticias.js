@@ -5,6 +5,22 @@ window.NOTICIAS = [
   {
     data: "2026-12-27",
     categoria: "Incêndios",
+    titulo: "Méier (RJ): vídeo mostra homem ateando fogo na loja às 5h16; bombeiros entraram para resgatar possível invasor",
+    resumo: "Imagens de câmeras de segurança mostram um homem com a cabeça coberta ateando fogo na loja Casa & Lazer, no Méier, Zona Norte do Rio, às 5h16 deste domingo (27), e saindo por um basculante gradeado. O quartel do Méier foi acionado às 5h51. Segundo o subcomandante-geral do Corpo de Bombeiros, coronel Luciano Sarmento, os militares entraram no imóvel para tentar resgatar um homem que poderia estar preso após uma tentativa de roubo; dois bombeiros morreram — o aspirante a oficial Renato Rodrigues de Carvalho Júnior, de 23 anos, e o soldado Guilherme Alexander de Castro Souza, de 25 —, um terceiro ficou ferido e um quarto teve corte leve e alta. A Polícia Civil trata o caso como incêndio criminoso: a perícia foi acionada e a investigação está a cargo da 26ª DP (Todos os Santos), que busca identificar o autor. Segundo o prefeito, a loja tinha alvará desde 2024. É o segundo incêndio em loja no Méier nesta semana. O caso reforça que incêndio provocado muda o risco da operação: quem combate precisa saber se há vítima ou invasor dentro antes de entrar, e a cena vira também local de crime.",
+    fonte: "UOL Notícias",
+    url: "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/27/bombeiro-morre-enquanto-combatia-incendio-na-zona-norte-do-rio.ghtm"
+  },
+  {
+    data: "2026-12-27",
+    categoria: "Incêndios",
+    titulo: "Porto Belo (SC): Polícia Científica identifica as 14 vítimas do incêndio na casa de repouso; perícia busca a origem do fogo",
+    resumo: "A Polícia Científica de Santa Catarina confirmou na manhã deste domingo (27) a identificação de todas as 14 vítimas do incêndio na Casa de Repouso Lírios do Campo, em Porto Belo (SC), na noite de Natal. As vítimas tinham entre 76 e 94 anos; sete corpos já haviam sido liberados às famílias. A identificação usou papiloscopia, odontologia legal e DNA, conforme a necessidade. As equipes seguem com exames periciais no imóvel, incluindo imagens das câmeras de segurança, para esclarecer origem, foco inicial e circunstâncias; o laudo tem prazo de até 30 dias. Ao todo, 24 pessoas foram atingidas: 14 morreram e 10 sobreviveram; cinco dos sete feridos internados receberam alta, segundo a prefeitura. Há divergências entre fontes sobre idade de uma vítima (76 ou 93 anos) e sobre o bairro citado, mas os números centrais coincidem. Segundo os bombeiros, estruturas de madeira, forro de PVC e cilindros de oxigênio podem ter acelerado a propagação — hipótese que a perícia ainda vai confirmar ou descartar. A casa funcionava há 13 anos, com alvarás em dia segundo a prefeitura, o que mantém a pergunta central de prevenção: documento em dia não substitui evacuação treinada, compartimentação e controle de materiais combustíveis.",
+    fonte: "UOL Notícias",
+    url: "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/26/mais-de-metade-das-vitimas-de-incendio-em-lar-de-idosos-foi-identificada.ghtm"
+  },
+  {
+    data: "2026-12-27",
+    categoria: "Incêndios",
     titulo: "Casa de repouso sem AVCB pega fogo na Vila Curuçá, em São Paulo: idosa de 78 anos morre e quatro ficam feridas",
     resumo: "Uma idosa de 78 anos, Vitoria David da Silva, morreu e outras quatro mulheres, de 60 a 96 anos, ficaram feridas após um incêndio na madrugada deste domingo (27), por volta das 2h, no Residencial Novo Amanhecer, na Rua Guarapu, na Vila Curuçá, Zona Leste de São Paulo, segundo a Secretaria da Segurança Pública e o Corpo de Bombeiros, que atendeu com sete viaturas. A casa abrigava 14 idosos, funcionava desde 16 de outubro de 2026 e, segundo a Polícia Civil, não tinha o Auto de Vistoria do Corpo de Bombeiros (AVCB) aprovado; a responsável apresentou licença de funcionamento e protocolo de projeto técnico junto aos bombeiros. Há divergência a esclarecer: a Prefeitura emitiu em 6 de novembro licença municipal para instituição de longa permanência classificada como de baixo risco, e a Subprefeitura Itaim Paulista informou que a licença eletrônica se baseou em declarações do responsável, entre elas o Certificado de Licença do Corpo de Bombeiro (CLCB), anunciando fiscalização no local nesta segunda-feira (28) — ou seja, licença municipal em dia não significava aprovação dos bombeiros. A suspeita preliminar é de curto-circuito em um ventilador, ainda a confirmar pela perícia; o caso é investigado pelo 22º Distrito Policial, em São Miguel Paulista, e os proprietários, identificados, não haviam sido localizados. É o segundo incêndio fatal em casa de repouso em dois dias, após o de Porto Belo (SC), na noite de Natal. Para a SST e a prevenção, o caso reforça o ponto central da NR-23 e das normas estaduais de incêndio: em ocupação com pessoas de mobilidade reduzida, detecção, alarme, rotas de fuga, brigada/treinamento e vistoria aprovada precisam existir antes da abertura, não depois — e quem trabalha nesses locais depende disso para evacuar residentes a tempo.",
     fonte: "UOL Notícias e g1 SP, com Secretaria da Segurança Pública, Polícia Civil e Corpo de Bombeiros",
@@ -137,6 +153,22 @@ window.NOTICIAS = [
     resumo: "Foi confirmada nesta sexta-feira (25) a sétima morte da colisão frontal de quarta-feira (23) no km 84 da PRC-280, no Distrito do Horizonte, em Palmas, no sul do Paraná. Bruna Vogel Alves, de 21 anos, era a única ocupante socorrida com vida do carro que levava cinco trabalhadores de volta de uma lavoura de batatas; internada em estado grave após cirurgia, ela sofreu uma parada cardíaca na noite de quinta-feira (24) e morreu no hospital. A mãe dela, Vera Lucia Casol Vogel Scain, de 52 anos, e os colegas Paulo Sérgio Carvalho, de 53, e os irmãos Nereu Freitas de Lima e Antonio Lopes de Lima, de 68, morreram no local, assim como os dois ocupantes da caminhonete que, segundo a Polícia Rodoviária Estadual, invadiu a pista contrária. As circunstâncias seguem sob investigação. Para a SST, o caso reforça o risco do deslocamento de trabalhadores rurais ao fim da jornada, quando fadiga, condições do veículo e da via se combinam.",
     fonte: "g1 Paraná, via Rádio Renascer",
     url: "https://radiorenascer.com.br/news/viewAuto/morre-7-vitima-do-acidente-que-matou-trabalhadores-voltando-do-servico-e-casal-viajando-em-rodovia-do-parana"
+  },
+  {
+    data: "2026-12-24",
+    categoria: "Portarias",
+    titulo: "Portaria MTE nº 2.246/2026 atualiza motivos de afastamento do eSocial a partir de 1º de janeiro de 2027",
+    resumo: "O Ministério do Trabalho e Emprego publicou a Portaria MTE nº 2.246, de 23 de dezembro de 2026, em edição extra do Diário Oficial da União de 24 de dezembro (edição 242-C, seção 1), alterando os Anexos I, II e III da Portaria Consolidada MTE nº 1/2025. A partir de 1º de janeiro de 2027, a lista de motivos de afastamento informados no eSocial passa a incluir expressamente licença-paternidade (com antecipações e prorrogações), licença-maternidade (idem), afastamento por violência doméstica e familiar e suspensão contratual para ajuizamento de inquérito de apuração de falta grave. A mudança acompanha a Lei nº 15.371/2026, que amplia a licença-paternidade para 10 dias em 2027, 15 em 2028 e 20 em 2029. Fontes do setor contábil apontam novos códigos 46 a 53 na Tabela 18 do eSocial (evento S-2230), incluindo código específico para licença-maternidade decorrente de afastamento de gestante ou lactante de atividade insalubre; a associação número a número deve ser conferida no manual do eSocial antes do envio. Para SST e RH, o ponto prático é ajustar folha e registros de afastamento na virada do ano, sem confundir código novo com direito novo: a portaria organiza a informação, quem cria o direito é a lei.",
+    fonte: "Diário Oficial da União / MTE",
+    url: "https://contmap.com.br/esocial-novos-motivos-de-afastamento-o-que-mudou/"
+  },
+  {
+    data: "2026-12-24",
+    categoria: "Fiscalização",
+    titulo: "Cofen aprova novo Código de Ética da Enfermagem com direito a acolhimento em violência no trabalho",
+    resumo: "O Conselho Federal de Enfermagem (Cofen) aprovou em 16 de dezembro o novo Código de Ética dos Profissionais de Enfermagem, que atualiza as normas de 2017, segundo balanço publicado em 24 de dezembro. O texto estabelece que o uso de inteligência artificial no exercício profissional deve ser declarado, registrado e submetido a supervisão humana, trata da proteção de dados dos pacientes e das redes sociais e reconhece o direito dos profissionais de solicitar acolhimento, acompanhamento psicológico e amparo jurídico em situações de violência no trabalho. O balanço também registra 21.272 fiscalizações dos Conselhos Regionais entre janeiro e setembro, a decisão do STF que derrubou a exigência de idade mínima para aposentadoria especial de trabalhadores expostos a condições insalubres e o avanço, no Senado, da proposta que vincula o piso da Enfermagem à jornada de 36 horas. Para SST, o destaque é a violência no trabalho sair do campo do relato e virar direito formal a acolhimento — pauta que conversa direto com a NR-32 e com a gestão de riscos psicossociais nos serviços de saúde.",
+    fonte: "Cofen",
+    url: "https://cofen.gov.br/cofen-aprova-codigo-de-etica-amplia-fiscalizacao-e-maior-participacao-da-historia-nas-eleicoes-dos-conselhos-regionais/"
   },
   {
     data: "2026-12-24",
@@ -849,6 +881,22 @@ window.NOTICIAS = [
     resumo: "A Nota Técnica nº 2/2026 da Fundacentro propõe classificar no grau de risco 4 da NR-4 atividades com potencial de acidentes ampliados, como petróleo e gás, minério de ferro, químicos, explosivos e combustíveis. O estudo subsidia a revisão do Anexo I da NR-4, que ajuda a dimensionar o Sesmt.",
     fonte: "Fundacentro (gov.br)",
     url: "https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2026/dezembro/nota-tecnica-propoe-grau-maximo-de-risco-para-atividades-com-potencial-de-grandes-acidentes"
+  },
+  {
+    data: "2026-12-07",
+    categoria: "Prevenção",
+    titulo: "Bombeiros de SP: IT 17/2026 atualiza regras da brigada de incêndio e está em vigor desde 7 de dezembro",
+    resumo: "A Instrução Técnica nº 17/2026, de brigada de incêndio, do Corpo de Bombeiros da Polícia Militar do Estado de São Paulo (CBPMESP) está em vigor desde 7 de dezembro de 2026, publicada no Diário Oficial do Estado pela Portaria CCB-021/812/2026, que atualizou as instruções técnicas paulistas e revogou as edições anteriores. A IT 17 estabelece as condições mínimas para composição, formação, implantação, treinamento e atualização da brigada para atuação em edificações e áreas de risco de São Paulo, na prevenção e no combate ao princípio de incêndio, no abandono de área e nos primeiros socorros. A quantidade de brigadistas por turno segue a Tabela A.1, conforme população fixa, grau de risco e ocupação; a carga horária mínima do curso é de 4 horas no nível básico, 8 no intermediário e 24 no avançado, com atestado válido por 1 ano e atualização a cada 12 meses. A NR-23 manda seguir a legislação estadual de proteção contra incêndio, então é essa instrução — e não uma regra nacional única — que define brigada em São Paulo; fora do estado, vale a norma do Corpo de Bombeiros local. Quem monta ou recicla brigada em SP precisa conferir a edição 2026 antes de fechar turma e certificado.",
+    fonte: "CBPMESP / Diário Oficial do Estado de SP",
+    url: "https://guiasegci.com.br/legislacoes/it-17-2026-brigada-de-incendio/#tabela-a-1-composicao-minima-da-brigada-de-incendio-por-pavimento-niveis-de-treinamento-e-da-instalacao"
+  },
+  {
+    data: "2026-12-07",
+    categoria: "Prevenção",
+    titulo: "Bombeiros de SP: IT 32/2026 atualiza exigências para produtos perigosos em edificações e áreas de risco",
+    resumo: "A Instrução Técnica nº 32/2026, de produtos perigosos em edificações e áreas de risco, do Corpo de Bombeiros da Polícia Militar do Estado de São Paulo (CBPMESP) está em vigor desde 7 de dezembro de 2026, publicada no Diário Oficial do Estado pela Portaria CCB-021/812/2026, substituindo a IT 32/2025. A norma estabelece requisitos para prevenir, controlar e minimizar emergências envolvendo produtos perigosos que possam representar risco à vida, ao meio ambiente e ao patrimônio, e se aplica a edificações ou áreas de risco onde esses produtos são produzidos, manipulados ou armazenados — com isenção, observadas restrições, para armazenamento exclusivo de até 750 m². Entre as exigências estão guarita ou central de monitoramento em local seguro, no mínimo quatro conjuntos de EPI para atendimento a emergências e a Ficha com Dados de Segurança (FDS) de cada produto disponível para consulta. Para líquidos igníferos, GLP e gás natural, valem prioritariamente as ITs 25, 28 e 29. Para quem trabalha com inflamáveis e químicos em São Paulo, a edição 2026 é a referência atual para AVCB, plano de emergência e dimensionamento de EPI de resposta.",
+    fonte: "CBPMESP / Diário Oficial do Estado de SP",
+    url: "https://guiasegci.com.br/legislacoes/it-32-2026-produtos-perigosos-em-edf/"
   },
   {
     data: "2026-12-04",

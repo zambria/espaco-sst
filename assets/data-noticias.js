@@ -5,6 +5,22 @@ window.NOTICIAS = [
   {
     data: "2026-12-27",
     categoria: "Incêndios",
+    titulo: "Incêndio atinge galpão de cosméticos em Mauá (SP), queima paletes em área externa e é controlado sem vítimas",
+    resumo: "Um incêndio atingiu neste domingo (27) o galpão da empresa Lagune Cosmetics, na Rua Vereador Pedro Madeu, bairro Capuava, região industrial de Mauá (SP), segundo atualização do Corpo de Bombeiros divulgada pelo Diário do Grande ABC. Nove viaturas atuaram na ocorrência; a área atingida foi estimada em cerca de 250 metros quadrados. O fogo alcançou paletes armazenados na área externa e parte do interior do galpão. Por volta das 19h, as chamas estavam extintas e as equipes faziam o rescaldo para eliminar focos remanescentes e reduzir o risco de reignição. Não houve vítimas e o local foi deixado em segurança. As causas não haviam sido informadas até a última atualização. Para a SST, palete e material de embalagem guardados do lado de fora continuam sendo carga de incêndio: afastamento da fachada, ordem no pátio e acesso livre para os bombeiros decidem se um fogo externo vira incêndio do galpão inteiro, como manda o espírito da NR-23.",
+    fonte: "Portal ABC, com informações do Diário do Grande ABC e do Corpo de Bombeiros",
+    url: "https://portalabc.com.br/cidades/incendio-em-galpao-de-maua-e-controlado-sem-vitimas/"
+  },
+  {
+    data: "2026-12-26",
+    categoria: "Acidentes",
+    titulo: "Caminhoneiro morre após caminhão carregado de maracujá tombar na BA-262, em Aracatu (BA)",
+    resumo: "O caminhoneiro Gustavo Silva, natural de Pernambuco, morreu na manhã de sábado (26) após o caminhão que conduzia, carregado de maracujá, tombar na BA-262, em Aracatu, no sudoeste da Bahia, no trecho conhecido como Curva da Lagoinha, na localidade de Bom Aires, entre Vitória da Conquista e Brumado. Ele ficou preso às ferragens e morreu no local; caixas da carga ficaram espalhadas às margens da rodovia. A Polícia Rodoviária Estadual registrou a ocorrência e organizou o trânsito, o Departamento de Polícia Técnica fez a perícia e o corpo foi levado ao Instituto Médico Legal de Brumado. As causas do tombamento e a idade do motorista não foram divulgadas. A BA-262 é ligação importante do sudoeste baiano, usada diariamente por caminhoneiros e trabalhadores da região. Para a SST no transporte rodoviário de cargas, curva conhecida pelo risco pede gestão de rota: velocidade compatível, carga bem distribuída e amarrada, jornada e descanso controlados e manutenção do veículo são as barreiras que evitam que um trecho crítico vire acidente fatal.",
+    fonte: "Brasil do Trecho",
+    url: "https://brasildotrecho.com.br/2026/12/caminhoneiro-morre-ba-262/"
+  },
+  {
+    data: "2026-12-27",
+    categoria: "Incêndios",
     titulo: "Méier (RJ): vídeo mostra homem ateando fogo na loja às 5h16; bombeiros entraram para resgatar possível invasor",
     resumo: "Imagens de câmeras de segurança mostram um homem com a cabeça coberta ateando fogo na loja Casa & Lazer, no Méier, Zona Norte do Rio, às 5h16 deste domingo (27), e saindo por um basculante gradeado. O quartel do Méier foi acionado às 5h51. Segundo o subcomandante-geral do Corpo de Bombeiros, coronel Luciano Sarmento, os militares entraram no imóvel para tentar resgatar um homem que poderia estar preso após uma tentativa de roubo; dois bombeiros morreram — o aspirante a oficial Renato Rodrigues de Carvalho Júnior, de 23 anos, e o soldado Guilherme Alexander de Castro Souza, de 25 —, um terceiro ficou ferido e um quarto teve corte leve e alta. A Polícia Civil trata o caso como incêndio criminoso: a perícia foi acionada e a investigação está a cargo da 26ª DP (Todos os Santos), que busca identificar o autor. Segundo o prefeito, a loja tinha alvará desde 2024. É o segundo incêndio em loja no Méier nesta semana. O caso reforça que incêndio provocado muda o risco da operação: quem combate precisa saber se há vítima ou invasor dentro antes de entrar, e a cena vira também local de crime.",
     fonte: "UOL Notícias",

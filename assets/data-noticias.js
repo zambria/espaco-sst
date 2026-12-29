@@ -4,6 +4,46 @@
 window.NOTICIAS = [
   {
     data: "2026-12-29",
+    categoria: "Acidentes",
+    titulo: "Caminhão-tanque pega fogo após colisão na BR-381, em Belo Oriente (MG), e motorista morre carbonizado",
+    resumo: "Um caminhão-tanque colidiu na traseira de outro caminhão no fim da noite de segunda-feira (28) na BR-381, em Belo Oriente, no Vale do Aço (MG), pegou fogo e o condutor morreu carbonizado, segundo o Corpo de Bombeiros Militar de Minas Gerais. Os dois sentidos da rodovia ficaram interditados por horas; concessionária, Polícia Rodoviária Federal e bombeiros atuaram na ocorrência, com combate às chamas por volta das 23h no sentido Governador Valadares. A Polícia Civil de Minas Gerais investigará as causas. Há divergência entre fontes sobre o quilômetro exato e a dinâmica completa do sinistro, ainda sem confirmação oficial. Para a SST, o caso junta transporte rodoviário de inflamáveis e jornada do motorista profissional: fadiga, distância de segurança e plano de emergência decidem o tamanho do dano quando a colisão acontece.",
+    fonte: "Estradas, com Corpo de Bombeiros Militar de Minas Gerais e Polícia Rodoviária Federal",
+    url: "https://estradas.com.br/acidente-interdita-br-381-mg-por-horas-apos-acidente-com-caminhao-tanque-em-belo-oriente/"
+  },
+  {
+    data: "2026-12-28",
+    categoria: "Acidentes",
+    titulo: "Disco de serra elétrica quebra, atinge pescoço e mata trabalhador terceirizado em frigorífico de Bataguassu (MS)",
+    resumo: "Um trabalhador terceirizado de 39 anos, identificado inicialmente como Pedro Henrique, morreu na tarde de segunda-feira (28) durante serviço de construção civil na área externa da unidade do frigorífico Minerva em Bataguassu (MS). Ele trabalhava sozinho e operava uma serra elétrica quando o disco do equipamento quebrou e atingiu seu pescoço, segundo apuração junto à Polícia Civil. A vítima foi levada por ambulância da própria unidade à Santa Casa de Bataguassu, mas chegou sem sinais vitais. A ocorrência foi registrada inicialmente como acidente de trabalho; a perícia examinou o local e a investigação deve esclarecer como o disco se rompeu e se havia condições adequadas de segurança. A empresa não havia respondido até a publicação. Ferramenta rotativa, trabalho solitário e terceirização são o tripé do caso: NR-12, NR-18 e gestão de terceiros entram na apuração.",
+    fonte: "A Gazeta de Dourados, com Cenário MS e Polícia Civil",
+    url: "https://www.agazetadedourados.com.br/noticias/estado/disco-de-lixadeira-se-solta-acerta-pescoco-e-mata-funcionario-de-frigorifico/28/12/2026/"
+  },
+  {
+    data: "2026-12-28",
+    categoria: "Acidentes",
+    titulo: "Trabalhador de 56 anos morre atingido por empilhadeira em manobra em madeireira de Lages (SC)",
+    resumo: "Um trabalhador de 56 anos, conhecido como Bugio, morreu na segunda-feira (28) após ser atingido por uma empilhadeira durante o expediente na Madeireira Borges, no bairro Ferrovia, em Lages, na Serra catarinense, segundo o ND Mais. A empilhadeira fazia uma manobra quando o atingiu, conforme o portal Notícia no Ato, citado pelo ND Mais. O Corpo de Bombeiros Militar de Santa Catarina prestou atendimento, mas o trabalhador, encontrado com ferimentos graves, morreu no local. Segundo o veículo, a empresa presta apoio à família. O caso é o risco clássico da NR-11: movimentação de cargas com pedestre na área de manobra exige segregação de rotas, sinalização e controle de acesso — sem isso, a manobra vira atropelamento.",
+    fonte: "Vitrine do Sul, com ND Mais e Corpo de Bombeiros Militar de SC",
+    url: "https://www.vitrinedosul.com.br/noticia/7505/lages-trabalhador-morre-atropelado-por-empilhadeira-em-madeireira-cn-83050"
+  },
+  {
+    data: "2026-12-28",
+    categoria: "Saúde do trabalhador",
+    titulo: "Gari de 51 anos passa mal sob calor forte e morre durante coleta em Marizópolis (PB); causa ainda é suspeita",
+    resumo: "José Andrade da Silva, de 51 anos, conhecido como Dé Gari, morreu na manhã de segunda-feira (28) durante a coleta de lixo em Marizópolis, no Sertão da Paraíba. Por volta das 11h, no bairro Queimadas, sob temperaturas elevadas, ele se sentiu mal e desmaiou em via pública, segundo testemunhas e colegas. O SAMU fez manobras de ressuscitação por vários minutos, mas o óbito foi constatado no local. A principal suspeita clínica relatada é mal súbito desencadeado pela exposição ao calor severo combinada ao esforço físico intenso — causa ainda não confirmada oficialmente. Ele era prestador de serviços da Prefeitura havia mais de 20 anos. Para a SST, o episódio reforça o estresse térmico na limpeza urbana (NR-38 e NR-15): hidratação, pausas, sombra e reorganização do horário de coleta em onda de calor não são conforto, são controle de risco.",
+    fonte: "PBAlerta",
+    url: "https://www.pbalerta.com.br/noticia/gari-passa-mal-sob-forte-calor-e-morre-durante-expediente-de-trabalho-em-marizopolis"
+  },
+  {
+    data: "2026-12-28",
+    categoria: "Internacional",
+    titulo: "OSHA propõe protocolo mais curto de ensaio de vedação de respirador e abre comentários até 26 de fevereiro de 2027",
+    resumo: "A OSHA, agência de segurança e saúde ocupacional dos Estados Unidos, publicou em 28 de dezembro de 2026, no Federal Register (91 FR 86093), proposta para acrescentar um protocolo quantitativo adicional de ensaio de vedação de respirador — o CNP REDON modificado — ao padrão de proteção respiratória (29 CFR 1910.134), válido para indústria geral, setor marítimo e construção. A variação elimina as esperas de 30 segundos antes dos dois primeiros exercícios (olhar para frente e inclinar-se), reduzindo o teste em um minuto, e torna opcional a segunda recolocação do respirador, ponto que a própria agência ainda avalia manter como obrigatório na regra final. Não substitui os protocolos existentes: é alternativa. A OSHA afirma preliminarmente que a proteção é comparável e que o ganho é de tempo de cumprimento. Comentários vão até 26 de fevereiro de 2027 (dossiê OSHA-2026-0199); ainda é proposta, sem vigência. Para a SST brasileira, interessa como referência técnica de ensaio de vedação, tema da proteção respiratória e do PPR.",
+    fonte: "Federal Register (OSHA)",
+    url: "https://www.federalregister.gov/documents/2026/12/28/2026-26294/additional-controlled-negative-pressure-redon-fit-testing-protocol-respiratory-protection-standard"
+  },
+  {
+    data: "2026-12-29",
     categoria: "Profissão e regulamentação",
     titulo: "Confea regulamenta o exercício profissional dos tecnólogos: registro no Crea, atribuições pela formação e ART",
     resumo: "O Confea aprovou por unanimidade, na Sessão Plenária nº 1.767, em 10 de dezembro de 2026, a Resolução nº 1.173/2026, publicada no Diário Oficial da União em 18 de dezembro e já em vigor. Ela revoga a regra de 1986 e define que o tecnólogo exerce as atividades da Resolução nº 1.073/2016 que estiverem no campo da sua formação, conforme projeto pedagógico e matriz curricular, concedidas integral ou parcialmente pela câmara especializada do Crea. Valem anuidade, ética, penalidades e a Lei nº 6.496/1977, a lei da ART. Quem já é registrado pode atualizar as atribuições sem redução. Para o tecnólogo em Segurança do Trabalho, é reconhecimento com registro no Crea — gestão, consultoria, laudo, parecer e auditoria podem entrar se a formação comprovar. Mas não transforma tecnólogo em técnico de segurança (o SESMT da NR-4 continua exigindo o técnico com registro no Ministério do Trabalho, pela Lei nº 7.410/1985) nem em engenheiro de segurança.",

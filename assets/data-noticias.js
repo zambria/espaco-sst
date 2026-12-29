@@ -4,6 +4,30 @@
 window.NOTICIAS = [
   {
     data: "2026-12-29",
+    categoria: "Saúde do trabalhador",
+    titulo: "Calor extremo: Nova Iguaçu (RJ) libera bermudas para servidores e trabalhadores do transporte até 31 de março, sem afrouxar EPI",
+    resumo: "A Prefeitura de Nova Iguaçu autorizou, a partir desta terça-feira (29), o uso de bermudas e bermudões por servidores municipais, motoristas e trocadores de ônibus, motoristas de vans e kombis credenciadas e taxistas, por decreto publicado no Diário Oficial do Município e válido até 31 de março de 2027. Segundo a Defesa Civil Municipal, a previsão é de 39°C nesta terça, 42°C na quarta (30) e 44°C na quinta (31), com umidade relativa podendo cair para 30%, e de temperaturas acima da média no Sudeste nos três primeiros meses de 2027. As peças devem ter comprimento na altura dos joelhos. O ponto de SST está expresso no decreto: a flexibilização da vestimenta não altera as normas de segurança do trabalho e o uso de equipamentos de proteção individual (EPIs) e uniformes de proteção continua obrigatório nas atividades em que são exigidos. Vestimenta mais leve ajuda no conforto térmico, mas não substitui água, sombra, pausas e avaliação do risco de calor no PGR.",
+    fonte: "Prefeitura de Nova Iguaçu",
+    url: "https://novaiguacu.rj.gov.br/2026/12/29/calor-extremo-nova-iguacu-libera-uso-de-bermudas-para-servidores-municipais-e-trabalhadores-do-transporte-de-passageiros/"
+  },
+  {
+    data: "2026-12-28",
+    categoria: "Prevenção",
+    titulo: "Inmet amplia alerta vermelho de onda de calor para quarta (30): 2.387 municípios, 15 estados e o DF",
+    resumo: "O Instituto Nacional de Meteorologia (Inmet) emitiu um novo alerta vermelho, de grande perigo, para a onda de calor, válido durante toda a quarta-feira (30), abrangendo 2.387 municípios de 15 estados e do Distrito Federal, segundo reportagem atualizada em 28 de dezembro. O aviso anterior, com 1.940 municípios de dez estados e do DF, segue até as 23h59 desta terça (29); Ceará, Espírito Santo, Maranhão, Paraíba e Pernambuco voltam à área vermelha, sem que isso signifique todos os municípios desses estados sob o mesmo risco. Vermelho é o nível mais alto do Inmet e indica risco à saúde com temperaturas pelo menos 5°C acima da média por mais de cinco dias. Há divergência entre fontes sobre o momento exato da emissão do aviso de quarta — reportagens falam em segunda (28) e um registro do aviso aponta publicação na noite de domingo (27) —, mas cobertura, nível e validade coincidem. Para quem trabalha ao ar livre ou em ambiente quente, a ampliação pede reforço imediato de hidratação, sombra, pausas e reorganização das tarefas mais pesadas fora dos horários críticos; a previsão de calor até o início de janeiro não é, por si, prorrogação oficial do alerta.",
+    fonte: "NC News, com dados do Inmet",
+    url: "http://ncnews.com.br/2026/12/28/onda-de-calor-inmet-alerta-vermelho/"
+  },
+  {
+    data: "2026-12-28",
+    categoria: "Internacional",
+    titulo: "OSHA envia revisão do bloqueio e etiquetagem (LOTO) para análise da Casa Branca; regra atual continua valendo",
+    resumo: "Duas propostas da Occupational Safety and Health Administration (OSHA), a agência federal de segurança e saúde ocupacional dos Estados Unidos, chegaram em 28 de dezembro ao Office of Management and Budget (OMB), o órgão de orçamento e gestão da Casa Branca: a norma de trabalho em árvores e a atualização do lockout/tagout (LOTO), o bloqueio e etiquetagem de energias perigosas em manutenção, segundo a J.J. Keller. A análise do OMB costuma levar de 90 a 120 dias, o que pode empurrar a publicação da proposta para março ou abril de 2027; a agenda regulatória da OSHA previa novembro de 2026. O debate de fundo, registrado na agenda oficial, é se controles computadorizados podem servir como dispositivos de isolamento de energia — hoje a norma exige isolamento físico e exclui botões e chaves seletoras como dispositivo isolador. Nada mudou ainda: sem texto proposto publicado, vale a regra atual. Para a SST brasileira, o tema conversa direto com NR-10, NR-12 e com a comissão de estudo de bloqueio e etiquetagem do ABNT/CB-032: tecnologia de controle não é, por si, energia isolada.",
+    fonte: "J.J. Keller, com agenda regulatória da OSHA",
+    url: "https://www.jjkeller.com/news/article/Three-OSHA-proposed-rules-on-the-horizon_id-75fc3da5-bc5e-43ed-e805-beb970ec8c0e"
+  },
+  {
+    data: "2026-12-29",
     categoria: "Acidentes",
     titulo: "Caminhão-tanque pega fogo após colisão na BR-381, em Belo Oriente (MG), e motorista morre carbonizado",
     resumo: "Um caminhão-tanque colidiu na traseira de outro caminhão no fim da noite de segunda-feira (28) na BR-381, em Belo Oriente, no Vale do Aço (MG), pegou fogo e o condutor morreu carbonizado, segundo o Corpo de Bombeiros Militar de Minas Gerais. Os dois sentidos da rodovia ficaram interditados por horas; concessionária, Polícia Rodoviária Federal e bombeiros atuaram na ocorrência, com combate às chamas por volta das 23h no sentido Governador Valadares. A Polícia Civil de Minas Gerais investigará as causas. Há divergência entre fontes sobre o quilômetro exato e a dinâmica completa do sinistro, ainda sem confirmação oficial. Para a SST, o caso junta transporte rodoviário de inflamáveis e jornada do motorista profissional: fadiga, distância de segurança e plano de emergência decidem o tamanho do dano quando a colisão acontece.",

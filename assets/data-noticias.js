@@ -3,6 +3,14 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-29",
+    categoria: "Profissão e regulamentação",
+    titulo: "Confea regulamenta o exercício profissional dos tecnólogos: registro no Crea, atribuições pela formação e ART",
+    resumo: "O Confea aprovou por unanimidade, na Sessão Plenária nº 1.767, em 10 de dezembro de 2026, a Resolução nº 1.173/2026, publicada no Diário Oficial da União em 18 de dezembro e já em vigor. Ela revoga a regra de 1986 e define que o tecnólogo exerce as atividades da Resolução nº 1.073/2016 que estiverem no campo da sua formação, conforme projeto pedagógico e matriz curricular, concedidas integral ou parcialmente pela câmara especializada do Crea. Valem anuidade, ética, penalidades e a Lei nº 6.496/1977, a lei da ART. Quem já é registrado pode atualizar as atribuições sem redução. Para o tecnólogo em Segurança do Trabalho, é reconhecimento com registro no Crea — gestão, consultoria, laudo, parecer e auditoria podem entrar se a formação comprovar. Mas não transforma tecnólogo em técnico de segurança (o SESMT da NR-4 continua exigindo o técnico com registro no Ministério do Trabalho, pela Lei nº 7.410/1985) nem em engenheiro de segurança.",
+    fonte: "Confea e Diário Oficial da União",
+    url: "https://www.in.gov.br/web/dou/-/resolucao-n-1.173-de-10-de-dezembro-de-2026-750747532"
+  },
+  {
     data: "2026-12-28",
     categoria: "Incêndios",
     titulo: "Vila Curuçá (SP): morre a segunda idosa do incêndio na casa de repouso sem AVCB; três seguem internadas",

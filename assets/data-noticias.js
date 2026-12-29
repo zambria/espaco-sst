@@ -5,6 +5,54 @@ window.NOTICIAS = [
   {
     data: "2026-12-29",
     categoria: "Saúde do trabalhador",
+    titulo: "MTE orienta trabalho a céu aberto no calor extremo: água, sombra, pausas e reorganização de horários são dever do empregador",
+    resumo: "O Ministério do Trabalho e Emprego divulgou nesta terça-feira (29) orientações para atividades a céu aberto em temperaturas extremas, mirando construção civil, agricultura, limpeza urbana, coleta de resíduos, entregas, manutenção de redes e infraestrutura. Ao trabalhador, o MTE recomenda beber água mesmo sem sede, pausar em local sombreado e ventilado, usar roupas leves, proteger cabeça, pescoço e ombros, aplicar protetor solar, evitar esforço intenso no pico de calor e comunicar qualquer mal-estar. Ao empregador cabe organizar a proteção: água potável fresca perto do posto, local protegido do sol para descanso e recuperação térmica, atividades pesadas em horários amenos, pausas adequadas à exposição e à intensidade, orientação sobre riscos e sinais de alerta e procedimento de emergência — não basta recomendar que a pessoa beba água. Dor de cabeça, tontura, fraqueza, náusea, cãibras, suor intenso, confusão mental ou desmaio exigem interromper a atividade e buscar local fresco e assistência; em caso grave, acionar o SAMU 192. O alerta dialoga com a NR-21, de trabalho a céu aberto, e com o Anexo III da NR-9, que trata da avaliação da exposição ocupacional ao calor.",
+    fonte: "Ministério do Trabalho e Emprego, reproduzido pelo Panorama MT",
+    url: "https://panoramamt.com.br/noticias/mte-orienta-trabalhadores-e-empregadores-sobre-cuidados-nas-atividades-a-ceu-aberto-5f774f"
+  },
+  {
+    data: "2026-12-29",
+    categoria: "Acidentes",
+    titulo: "Trabalhador de 32 anos morre puxado por misturador industrial durante manutenção em cerâmica de Itaúna (MG)",
+    resumo: "Um trabalhador de 32 anos morreu na tarde desta terça-feira (29) em uma indústria de cerâmica no povoado de Brejo Alegre, zona rural de Itaúna, no Centro-Oeste de Minas Gerais. Segundo o Corpo de Bombeiros, ele exercia a função de marombeiro, no preparo da matéria-prima cerâmica, e fazia reparo por soldagem em um misturador industrial quando foi puxado pelo equipamento, sofrendo ferimentos graves e morrendo no local; o Samu constatou a morte. As circunstâncias ainda não foram esclarecidas e a perícia da Polícia Civil deve apurar a dinâmica e as condições de funcionamento da máquina durante a manutenção. O caso levanta o ponto central da NR-12 em serviços de manutenção: bloqueio e isolamento das fontes de energia, procedimentos seguros e capacitação antes de intervir em máquina — a reportagem não informa se havia bloqueio, e isso é justamente o que a investigação precisa estabelecer.",
+    fonte: "Portal G37",
+    url: "https://portalg37.com.br/policia/trabalhador-de-32-anos-morre-apos-ser-puxado-por-maquina-industrial-durante-servico-de-manutencao-em-itauna/"
+  },
+  {
+    data: "2026-12-29",
+    categoria: "Acidentes",
+    titulo: "Mecânico de 22 anos morre 11 dias após queda em oficina de Vargem Grande do Sul (SP); família doa órgãos",
+    resumo: "João Pedro Taú Bonadia, de 22 anos, mecânico automotivo em Vargem Grande do Sul (SP), teve a morte cerebral constatada no domingo (27), 11 dias após um acidente de trabalho em uma oficina mecânica, e foi enterrado nesta terça-feira (29); a família autorizou a doação de órgãos. Segundo a reportagem, ele trabalhava em um carro quando teria sofrido uma queda e batido a cabeça, com traumatismo craniano, permanecendo internado no Hospital Unimed de São João da Boa Vista. As circunstâncias e causas do acidente ainda são desconhecidas e não foram divulgadas. Sem a apuração, não cabe atribuir falha: o que o caso expõe é o risco de queda e impacto em oficina — trabalho sob ou sobre veículo, plataformas, escadas e organização do posto precisam entrar na avaliação de riscos mesmo em oficinas pequenas.",
+    fonte: "g1 São Carlos e Araraquara, republicado pela Rádio Web Paulo Batista",
+    url: "https://radiowebpaulobatista.suamidia.net/news/viewAuto/jovem-de-22-anos-morre-apos-acidente-de-trabalho-e-familia-doa-orgaos-no-interior-de-sp"
+  },
+  {
+    data: "2026-12-29",
+    categoria: "Incêndios",
+    titulo: "Celular de camareira causa princípio de incêndio em rouparia de hotel em Belo Horizonte; brigada controla e portas corta-fogo contêm a fumaça",
+    resumo: "Um princípio de incêndio atingiu, no fim da manhã desta terça-feira (29), a rouparia do 5º andar do Hotel Ouro Minas, na região Nordeste de Belo Horizonte, sem feridos. Segundo a administração do hotel, as chamas começaram após curto-circuito no celular de uma camareira, em local de estoque de capas de colchão; o tenente Bruno César Mendes Fonseca, do Corpo de Bombeiros, explicou que o carregador pode ter iniciado o fogo, que se propagou rápido pelo material de espuma. A brigada do próprio hotel controlou o incêndio antes da chegada dos bombeiros, e as quatro portas corta-fogo fechadas do andar interromperam a passagem da fumaça para áreas sociais e outros andares. É o sistema funcionando: brigada treinada e compartimentação fizeram a diferença, como pede a NR-23. O outro lado é preventivo: carregamento de celular junto a material combustível de espuma, em depósito/rouparia, é risco que precisa de regra clara e fiscalização interna.",
+    fonte: "g1 Minas, republicado pela FM Comunidade",
+    url: "https://fmcomunidade.az.net.br/news/viewAuto/curto-circuito-em-celular-de-camareira-causa-principio-de-incendio-em-hotel-de-belo-horizonte"
+  },
+  {
+    data: "2026-12-29",
+    categoria: "Acidentes",
+    titulo: "Cuiabá (MT): vistoria acha novas rachaduras e risco de desmoronamento na Igreja São Gonçalo após queda da torre; funcionário se feriu",
+    resumo: "A Igreja São Gonçalo do Porto, em Cuiabá, passou por avaliação técnica nesta terça-feira (29), um dia após o desabamento da torre de 36 metros durante a chuva de segunda-feira (28). A vistoria, da Prefeitura com o Governo do Estado e especialistas da Universidade Federal de Mato Grosso (UFMT), identificou novas trincas e fissuras que indicam risco de novos desabamentos, e a área segue isolada pela Defesa Civil, com escoramento emergencial anunciado. Segundo o Corpo de Bombeiros, cinco pessoas estavam próximas ao local no desabamento e uma — funcionária da igreja, conforme a Arquidiocese — inalou poeira, sofreu ferimentos leves, foi atendida no Hospital Municipal de Cuiabá e recebeu alta. A torre, com mais de 100 anos, era de tijolos cozidos, sem ferro ou concreto armado. Para SST, o ponto imediato é o trabalho de recuperação: isolamento, escoramento e avaliação estrutural antes de qualquer equipe entrar na área de risco.",
+    fonte: "g1 MT, republicado pela Web Rádio Maryna",
+    url: "https://www.webradiomaryna.com.br/news/viewAuto/vistoria-identifica-novas-rachaduras-e-risco-de-desmoronamento-na-igreja-sao-goncalo-em-cuiaba-apos-torre-desabar"
+  },
+  {
+    data: "2026-12-28",
+    categoria: "Fiscalização",
+    titulo: "FPSO Bacalhau retoma produção após incidente de queda de objeto; ANP exigiu medidas para reinício seguro",
+    resumo: "A Galp informou em comunicado de segunda-feira (28) que a produção do FPSO Bacalhau, no pré-sal da Bacia de Santos, foi retomada em 17 de dezembro, após suspensão temporária por um incidente de queda de objeto (dropped object), sem feridos. Segundo a empresa, a operadora Equinor, com os parceiros Galp, ExxonMobil e Pré-Sal Petróleo (PPSA), implementou as medidas necessárias para um reinício seguro e cumpriu as exigências da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP). O comunicado não detalha o objeto, a altura da queda nem as medidas adotadas. Ainda assim, o episódio é referência prática de segurança offshore: queda de objeto é um dos riscos clássicos de plataforma, tratado na NR-37, e a retomada condicionada a exigências do regulador mostra a fiscalização setorial atuando sobre o reinício da operação.",
+    fonte: "Galp",
+    url: "https://www.galp.com/corp/en/investors/publications-and-announcements/investor-announcements/investor-announcement/id/1739"
+  },
+  {
+    data: "2026-12-29",
+    categoria: "Saúde do trabalhador",
     titulo: "Calor extremo: Nova Iguaçu (RJ) libera bermudas para servidores e trabalhadores do transporte até 31 de março, sem afrouxar EPI",
     resumo: "A Prefeitura de Nova Iguaçu autorizou, a partir desta terça-feira (29), o uso de bermudas e bermudões por servidores municipais, motoristas e trocadores de ônibus, motoristas de vans e kombis credenciadas e taxistas, por decreto publicado no Diário Oficial do Município e válido até 31 de março de 2027. Segundo a Defesa Civil Municipal, a previsão é de 39°C nesta terça, 42°C na quarta (30) e 44°C na quinta (31), com umidade relativa podendo cair para 30%, e de temperaturas acima da média no Sudeste nos três primeiros meses de 2027. As peças devem ter comprimento na altura dos joelhos. O ponto de SST está expresso no decreto: a flexibilização da vestimenta não altera as normas de segurança do trabalho e o uso de equipamentos de proteção individual (EPIs) e uniformes de proteção continua obrigatório nas atividades em que são exigidos. Vestimenta mais leve ajuda no conforto térmico, mas não substitui água, sombra, pausas e avaliação do risco de calor no PGR.",
     fonte: "Prefeitura de Nova Iguaçu",

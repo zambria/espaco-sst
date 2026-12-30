@@ -3,6 +3,22 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-30",
+    categoria: "Legislação",
+    titulo: "Lei nº 15.618/2026: especificação do fabricante vira parâmetro de segurança e saúde do motorista profissional, sem afastar as NRs",
+    resumo: "A Lei nº 15.618/2026, sancionada em 29 de dezembro e publicada no Diário Oficial da União desta quarta-feira (30), com vigência imediata, acrescenta ao Código de Trânsito Brasileiro a regra de que os padrões de segurança e de saúde dos motoristas profissionais, quanto às características construtivas e técnicas dos veículos que conduzem, terão por parâmetro as especificações dos fabricantes, conforme homologado pela autoridade competente — preservadas as demais normas de segurança e saúde no trabalho. Na prática, itens como posto de condução, assento, frenagem, limites operacionais e componentes ganham referência legal explícita na avaliação das condições oferecidas ao condutor de ônibus, caminhões e outros veículos profissionais. O texto não dispensa o empregador: manutenção preventiva e corretiva, treinamento, identificação de riscos e cumprimento da NR-1 (gerenciamento de riscos ocupacionais) e da NR-17 (ergonomia) continuam exigíveis, e veículo mal conservado não se torna adequado só porque o projeto original foi homologado. A proposta nasceu de projeto apresentado em março de 2025 pelo deputado federal Reginaldo Lopes (PT-MG) e foi aprovada no Senado em 8 de dezembro de 2026, com parecer do senador Laércio Oliveira (PP-SE); na tramitação, houve divergência sobre critérios técnicos para veículos profissionais e máquinas em propriedades rurais, e a preservação das normas de SST foi mantida expressamente.",
+    fonte: "Diário do Transporte, sobre a Lei nº 15.618/2026 publicada no Diário Oficial da União de 30/12/2026",
+    url: "https://diariodotransporte.com.br/2026/12/30/nova-lei-estabelece-especificacoes-dos-fabricantes-de-onibus-caminhoes-e-outros-veiculos-como-parametros-para-seguranca-e-saude-dos-motoristas-profissionais/"
+  },
+  {
+    data: "2026-12-30",
+    categoria: "Incêndios",
+    titulo: "Porto Belo (SC): Ministério Público amplia investigação do incêndio na casa de repouso e cobra equipe da noite, vistorias e documentos dos Bombeiros",
+    resumo: "O Ministério Público de Santa Catarina (MPSC) ampliou a investigação sobre o incêndio que deixou 14 mortos em uma casa de repouso em Porto Belo, no Litoral Norte catarinense, informou o SCTODODIA nesta quarta-feira (30). A proprietária foi notificada e terá cinco dias para esclarecer quantos funcionários e cuidadores trabalhavam na noite da tragédia, apresentar a relação dos idosos acolhidos, dizer onde estão os sobreviventes e detalhar a assistência prestada a eles e aos familiares e as medidas para garantir a continuidade dos cuidados. A Vigilância Sanitária terá até dez dias para entregar o histórico de vistorias do último ano, informações sobre o alvará sanitário e possíveis infrações; o Corpo de Bombeiros deverá encaminhar os registros da vistoria preventiva e do atendimento à ocorrência. Segundo a reportagem, a documentação apresentada até agora indica licenças e autorizações válidas na data do incêndio, mas o MPSC quer aprofundar a apuração das condições de funcionamento, em paralelo ao inquérito da Polícia Civil e aos laudos da Polícia Científica. Para a SST, o foco recai sobre dimensionamento e preparo da equipe noturna, plano de evacuação e fiscalização preventiva em instituições com pessoas vulneráveis — pontos que a investigação ainda precisa esclarecer, sem conclusão sobre a causa do fogo.",
+    fonte: "SCTODODIA",
+    url: "https://sctd.com.br/seguranca/incendio-em-porto-belo-dona-de-casa-de-repouso-tera-que-explicar-equipe-na-noite-da-tragedia/"
+  },
+  {
     data: "2026-12-29",
     categoria: "Saúde do trabalhador",
     titulo: "MTE orienta trabalho a céu aberto no calor extremo: água, sombra, pausas e reorganização de horários são dever do empregador",

@@ -3,6 +3,14 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2026-12-31",
+    categoria: "Acidentes",
+    titulo: "Eletricista morre após descarga elétrica em horas extras em obra em Belém (PA); sindicato cobra apuração",
+    resumo: "O eletricista Raimundo das Graças Bentes Amador, conhecido como Seu Raimundo, morreu na noite de quarta-feira (30) após, segundo informações preliminares, sofrer uma descarga elétrica enquanto realizava horas extras no canteiro da obra Maramelo, do Grupo Leal Moreira, em Belém, informou o Sindicato dos Trabalhadores nas Indústrias da Construção e do Mobiliário de Belém e Ananindeua (STICMB-PA) em nota de pesar divulgada nesta quinta-feira (31). O sindicato afirmou que as circunstâncias ainda precisam ser esclarecidas, que buscará apurar o ocorrido, tomar as providências cabíveis e prestar apoio à família. Até a nota, não foram divulgados idade da vítima, tensão envolvida, tarefa executada, condições de energização, medidas de proteção adotadas nem posicionamento da empresa ou de órgãos de fiscalização e perícia. Para a SST, morte por choque elétrico em canteiro exige apuração do ponto central da NR-10 e da NR-18: se o circuito estava energizado, se havia desenergização, bloqueio e aterramento, quem autorizou o serviço em horas extras e quais proteções coletivas e individuais estavam em uso — nada disso pode ser presumido antes da investigação.",
+    fonte: "STICMB-PA (nota de pesar de 31/12/2026)",
+    url: "https://sticmbpa.com.br/2026/12/31/nota-de-pesar-raimundo-das-gracas-bentes-amador/"
+  },
+  {
     data: "2026-12-30",
     categoria: "Acidentes",
     titulo: "Reboquista de 31 anos morre atingido por caminhonete durante remoção de carro na MG-010, em Santa Luzia (MG); motorista é preso",

@@ -3,6 +3,14 @@
 // Campos: data "AAAA-MM-DD", categoria, titulo, resumo, fonte, url (link da fonte)
 window.NOTICIAS = [
   {
+    data: "2027-01-01",
+    categoria: "Acidentes",
+    titulo: "Estrutura de escada desaba em festa de Réveillon em Salvador (BA), mata uma pessoa e fere dez; bar já era alvo de ação por segurança contra incêndio",
+    resumo: "Parte da estrutura do Blue Praia Bar, no Rio Vermelho, em Salvador, desabou por volta das 23h40 de quinta-feira (31), minutos antes da virada do ano, durante festa de Réveillon. Segundo a Defesa Civil de Salvador (Codesal), a estrutura era formada por dois platôs de escada e o platô superior cedeu sobre o inferior, onde clientes se abrigavam da chuva. O Corpo de Bombeiros Militar da Bahia atendeu 11 pessoas: uma morreu no local, em parada cardiorrespiratória, e dez feridos foram levados a unidades de saúde; balanços iniciais da Prefeitura e de parte da imprensa divergiram no número de feridos, e a identidade da vítima fatal foi divulgada depois como a médica Maria Luisa Gama de Andrade, de 27 anos. Na avaliação preliminar, a Codesal apontou sobrecarga como principal hipótese e identificou sinais de deterioração do concreto e oxidação da parte metálica; a causa definitiva depende do laudo do Departamento de Polícia Técnica (DPT). O bar foi interditado e a reabertura depende de vistorias e comprovação de segurança do imóvel. Em outubro de 2026, o Ministério Público da Bahia já havia ajuizado ação civil pública pedindo a suspensão das atividades até a correção de problemas de segurança contra incêndio, condições sanitárias, acessibilidade e direitos dos consumidores, sem informação oficial ligando esses pontos à causa do desabamento. Para a SST, o caso expõe o risco de estruturas de circulação e permanência em estabelecimentos com grande público, onde funcionários e clientes dividem o mesmo espaço: inspeção periódica, manutenção contra corrosão e deterioração, controle de lotação e de sobrecarga e cumprimento das exigências de prevenção de incêndio são barreiras que precisam funcionar antes do evento, não depois.",
+    fonte: "UOL Notícias",
+    url: "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/desabamento-em-festa-de-reveillon-deixa-ao-menos-um-morto-e-feridos-em-salvador.ghtm"
+  },
+  {
     data: "2026-12-31",
     categoria: "Acidentes",
     titulo: "Funcionário de 72 anos morre prensado por elevador interno que travou com sete trabalhadores em supermercado de Varginha (MG)",
